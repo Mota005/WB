@@ -1,0 +1,566 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix spdx: <http://spdx.org/rdf/terms#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix ws: <https://w3id.org/ws-megsi-g7/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ws:catalogo a dcat:Catalog ;
+    dct:description "Catálogo académico de 12 conjuntos de dados originais da DGAL, organizados pelo Grupo 7 em quatro séries temáticas de 2017 a 2019."@pt ;
+    dct:language <http://publications.europa.eu/resource/authority/language/POR> ;
+    dct:publisher <https://w3id.org/ws-megsi-g7/agente/grupo-7> ;
+    dct:title "Catálogo DGAL — seleção Grupo 7 (2017–2019)"@pt ;
+    dcat:dataset <https://dados.gov.pt/datasets/despesas-municipais-2017>,
+        <https://dados.gov.pt/datasets/despesas-municipais-2018-1>,
+        <https://dados.gov.pt/datasets/despesas-municipais-2019>,
+        <https://dados.gov.pt/datasets/qualidade-gestao-publica-2017-1>,
+        <https://dados.gov.pt/datasets/qualidade-gestao-publica-2018-1>,
+        <https://dados.gov.pt/datasets/qualidade-gestao-publica-2019>,
+        <https://dados.gov.pt/datasets/receitas-municipais-2017>,
+        <https://dados.gov.pt/datasets/receitas-municipais-2018-1>,
+        <https://dados.gov.pt/datasets/receitas-municipais-2019>,
+        <https://dados.gov.pt/datasets/recursos-humanos-2017>,
+        <https://dados.gov.pt/datasets/recursos-humanos-2018-1>,
+        <https://dados.gov.pt/datasets/recursos-humanos-2019> ;
+    dcat:themeTaxonomy <http://publications.europa.eu/resource/authority/data-theme> .
+
+<https://w3id.org/ws-megsi-g7/checksum/dgal-despesas-municipais-2017-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "1efdc5b45f0f720422d53066bf0271682af4012d1aea470d99b185b0e2f20e35"^^xsd:hexBinary .
+
+<https://w3id.org/ws-megsi-g7/checksum/dgal-despesas-municipais-2018-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "fe0f411ec6f5f2d004e5076b41d66e3ea6c570d76702f1e79a7e17fdfdffad07"^^xsd:hexBinary .
+
+<https://w3id.org/ws-megsi-g7/checksum/dgal-despesas-municipais-2019-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "603ae57585d2f6c570499ffb682460efb968fca48f04d1ef224e9dea01378657"^^xsd:hexBinary .
+
+<https://w3id.org/ws-megsi-g7/checksum/dgal-qualidade-gestao-publica-2017-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "e554ab492f9751f157e8b12c4cf2f0e5c1dcac18f6f7237b0426d2cb244d0d63"^^xsd:hexBinary .
+
+<https://w3id.org/ws-megsi-g7/checksum/dgal-qualidade-gestao-publica-2018-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "681d5145f7d309d0949de3f25b68d016ec1a7eb614b269f0e4879ac50526dec3"^^xsd:hexBinary .
+
+<https://w3id.org/ws-megsi-g7/checksum/dgal-qualidade-gestao-publica-2019-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "9ceb45965d7473e9541953f95289af85a709603a6468287ef8fe139604bc4cde"^^xsd:hexBinary .
+
+<https://w3id.org/ws-megsi-g7/checksum/dgal-receitas-municipais-2017-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "e4df171d261499f425b0da564e25cd601df17a4be221fb5aa9b2d814c24a6ce8"^^xsd:hexBinary .
+
+<https://w3id.org/ws-megsi-g7/checksum/dgal-receitas-municipais-2018-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "5a8f48e823d5d9abdc71afbb812dcfc5a1cbbdbaa4bbba691898fd0a16d30f90"^^xsd:hexBinary .
+
+<https://w3id.org/ws-megsi-g7/checksum/dgal-receitas-municipais-2019-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "db08cf8e0ab12201a37e625dda9478c8520a7185c323690bff50cd78bf139ceb"^^xsd:hexBinary .
+
+<https://w3id.org/ws-megsi-g7/checksum/dgal-recursos-humanos-2017-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "7e3bca2ae3d6b943674900a6454e29d8e08bb09699e70d5d6f75f7a7c71b2467"^^xsd:hexBinary .
+
+<https://w3id.org/ws-megsi-g7/checksum/dgal-recursos-humanos-2018-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "18e3e01036e25ff31688867e10eaa3f653aea027f7b83ccf723b307c7359a2b1"^^xsd:hexBinary .
+
+<https://w3id.org/ws-megsi-g7/checksum/dgal-recursos-humanos-2019-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "c854d0ae01840a8a33c04d2364ff346abfab78103a3aa337e416c300ab4ecdfc"^^xsd:hexBinary .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-despesas-municipais-2017-csv> a dcat:Distribution ;
+    dct:description "Ficheiro original CSV de Despesas Municipais 2017, disponibilizado pela DGAL."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:issued "2018-05-10"^^xsd:date ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+    dct:title "AIIIDM2017.csv"@pt ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/dgal-despesas-municipais-2017-sha256> ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/e0d4ca61-f71a-4e17-a880-2a9476dd3a00> ;
+    dcat:byteSize "192022"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/e0d4ca61-f71a-4e17-a880-2a9476dd3a00> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-despesas-municipais-2018-csv> a dcat:Distribution ;
+    dct:description "Ficheiro original CSV de Despesas Municipais 2018, disponibilizado pela DGAL."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:issued "2020-12-28"^^xsd:date ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+    dct:title "despesasmunicipais-2018.csv"@pt ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/dgal-despesas-municipais-2018-sha256> ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/5a8f604d-d9b5-4628-a4b3-016b4a8ae095> ;
+    dcat:byteSize "246534"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/5a8f604d-d9b5-4628-a4b3-016b4a8ae095> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-despesas-municipais-2019-csv> a dcat:Distribution ;
+    dct:description "Ficheiro original CSV de Despesas Municipais 2019, disponibilizado pela DGAL."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:issued "2020-12-28"^^xsd:date ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+    dct:title "despesasmunicipais-2019.csv"@pt ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/dgal-despesas-municipais-2019-sha256> ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/c8381a50-808f-495f-af3c-932a37d60c52> ;
+    dcat:byteSize "247353"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/c8381a50-808f-495f-af3c-932a37d60c52> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-qualidade-gestao-publica-2017-xlsx> a dcat:Distribution ;
+    dct:description "Ficheiro original XLSX de Qualidade da Gestão Pública e Sustentabilidade Financeira 2017, disponibilizado pela DGAL."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/XLSX> ;
+    dct:issued "2021-10-29"^^xsd:date ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+    dct:title "aiqgp2017.xlsx"@pt ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/dgal-qualidade-gestao-publica-2017-sha256> ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/b7fcb49a-1fcd-45a0-a35b-6e85d241062a> ;
+    dcat:byteSize "202488"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/b7fcb49a-1fcd-45a0-a35b-6e85d241062a> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-qualidade-gestao-publica-2018-xlsx> a dcat:Distribution ;
+    dct:description "Ficheiro original XLSX de Qualidade da Gestão Pública e Sustentabilidade Financeira 2018, disponibilizado pela DGAL."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/XLSX> ;
+    dct:issued "2021-10-29"^^xsd:date ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+    dct:title "aiqgp2018.xlsx"@pt ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/dgal-qualidade-gestao-publica-2018-sha256> ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/5b70a071-d088-4908-9990-a3f4495176e7> ;
+    dcat:byteSize "200764"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/5b70a071-d088-4908-9990-a3f4495176e7> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-qualidade-gestao-publica-2019-xlsx> a dcat:Distribution ;
+    dct:description "Ficheiro original XLSX de Qualidade da Gestão Pública e Sustentabilidade Financeira 2019, disponibilizado pela DGAL."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/XLSX> ;
+    dct:issued "2021-10-29"^^xsd:date ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+    dct:title "aiqgp2019.xlsx"@pt ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/dgal-qualidade-gestao-publica-2019-sha256> ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/41f1f224-4372-4a55-bf94-5a47435d8d0f> ;
+    dcat:byteSize "201782"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/41f1f224-4372-4a55-bf94-5a47435d8d0f> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-receitas-municipais-2017-csv> a dcat:Distribution ;
+    dct:description "Ficheiro original CSV de Receitas Municipais 2017, disponibilizado pela DGAL."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:issued "2018-05-10"^^xsd:date ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+    dct:title "AIIRM2017.csv"@pt ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/dgal-receitas-municipais-2017-sha256> ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/c86a8476-5b0f-4cfd-84f0-70746d56b982> ;
+    dcat:byteSize "174991"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/c86a8476-5b0f-4cfd-84f0-70746d56b982> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-receitas-municipais-2018-csv> a dcat:Distribution ;
+    dct:description "Ficheiro original CSV de Receitas Municipais 2018, disponibilizado pela DGAL."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:issued "2020-12-28"^^xsd:date ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+    dct:title "aiirmano-anual-2018.csv"@pt ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/dgal-receitas-municipais-2018-sha256> ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/0a08e931-f7d1-4923-b115-0c741b4078bd> ;
+    dcat:byteSize "215989"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/0a08e931-f7d1-4923-b115-0c741b4078bd> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-receitas-municipais-2019-csv> a dcat:Distribution ;
+    dct:description "Ficheiro original CSV de Receitas Municipais 2019, disponibilizado pela DGAL."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:issued "2020-12-28"^^xsd:date ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+    dct:title "aiirmano-anual-2019.csv"@pt ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/dgal-receitas-municipais-2019-sha256> ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/13a1d379-448d-46cd-980f-5230ad78cf82> ;
+    dcat:byteSize "216821"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/13a1d379-448d-46cd-980f-5230ad78cf82> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-recursos-humanos-2017-xlsx> a dcat:Distribution ;
+    dct:description "Ficheiro original XLSX de Recursos Humanos dos Municípios 2017, disponibilizado pela DGAL."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/XLSX> ;
+    dct:issued "2018-05-10"^^xsd:date ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+    dct:title "AIVRH2017.xlsx"@pt ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/dgal-recursos-humanos-2017-sha256> ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/43e9f0c8-c00a-4708-afdc-fbc094e45c28> ;
+    dcat:byteSize "27130"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/43e9f0c8-c00a-4708-afdc-fbc094e45c28> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-recursos-humanos-2018-xlsx> a dcat:Distribution ;
+    dct:description "Ficheiro original XLSX de Recursos Humanos dos Municípios 2018, disponibilizado pela DGAL."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/XLSX> ;
+    dct:issued "2021-10-29"^^xsd:date ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+    dct:title "Recursos Humanos"@pt ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/dgal-recursos-humanos-2018-sha256> ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/6097cef5-ad43-41e2-9c46-3e54165dc0ff> ;
+    dcat:byteSize "122249"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/6097cef5-ad43-41e2-9c46-3e54165dc0ff> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-recursos-humanos-2019-xlsx> a dcat:Distribution ;
+    dct:description "Ficheiro original XLSX de Recursos Humanos dos Municípios 2019, disponibilizado pela DGAL."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/XLSX> ;
+    dct:issued "2021-10-29"^^xsd:date ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+    dct:title "Recursos Humanos 2019"@pt ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/dgal-recursos-humanos-2019-sha256> ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/c7b98edd-21fd-4218-87da-ec195674d2f2> ;
+    dcat:byteSize "122187"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/c7b98edd-21fd-4218-87da-ec195674d2f2> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> .
+
+<https://dados.gov.pt/datasets/despesas-municipais-2017> a dcat:Dataset ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:description "Despesas municipais de 2017 com informação trimestral; o ficheiro original não apresenta linhas anuais."@pt ;
+    dct:identifier "5aec25a9c8d8c9292ff09779"^^xsd:string ;
+    dct:issued "2018-05-04"^^xsd:date ;
+    dct:modified "2018-05-14"^^xsd:date ;
+    dct:publisher <https://dados.gov.pt/organizations/direccao-geral-das-autarquias-locais> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2017> ;
+    dct:title "Despesas Municipais 2017"@pt ;
+    dcat:contactPoint <https://w3id.org/ws-megsi-g7/contacto/dgal> ;
+    dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-despesas-municipais-2017-csv> ;
+    dcat:inSeries <https://w3id.org/ws-megsi-g7/dataset/serie-despesas-municipais> ;
+    dcat:keyword "despesas"@pt,
+        "encargos"@pt,
+        "investimentos"@pt,
+        "juros"@pt ;
+    dcat:landingPage <https://dados.gov.pt/datasets/despesas-municipais-2017> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON> .
+
+<https://dados.gov.pt/datasets/despesas-municipais-2018-1> a dcat:Dataset ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:description "Despesas municipais do ano de 2018 com trimestres e anual"@pt ;
+    dct:identifier "5fe9ea0a454ae335feb99666"^^xsd:string ;
+    dct:issued "2020-12-28"^^xsd:date ;
+    dct:modified "2020-12-28"^^xsd:date ;
+    dct:publisher <https://dados.gov.pt/organizations/direccao-geral-das-autarquias-locais> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2018> ;
+    dct:title "Despesas Municipais 2018"@pt ;
+    dcat:contactPoint <https://w3id.org/ws-megsi-g7/contacto/dgal> ;
+    dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-despesas-municipais-2018-csv> ;
+    dcat:inSeries <https://w3id.org/ws-megsi-g7/dataset/serie-despesas-municipais> ;
+    dcat:keyword "despesas"@pt,
+        "encargos"@pt,
+        "investimentos"@pt,
+        "juros"@pt ;
+    dcat:landingPage <https://dados.gov.pt/datasets/despesas-municipais-2018-1> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON> .
+
+<https://dados.gov.pt/datasets/despesas-municipais-2019> a dcat:Dataset ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:description "Despesas municipais do ano de 2019 com trimestres e anual"@pt ;
+    dct:identifier "5fe9ee8f454ae3460ab772cb"^^xsd:string ;
+    dct:issued "2020-12-28"^^xsd:date ;
+    dct:modified "2020-12-28"^^xsd:date ;
+    dct:publisher <https://dados.gov.pt/organizations/direccao-geral-das-autarquias-locais> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2019> ;
+    dct:title "Despesas Municipais 2019"@pt ;
+    dcat:contactPoint <https://w3id.org/ws-megsi-g7/contacto/dgal> ;
+    dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-despesas-municipais-2019-csv> ;
+    dcat:inSeries <https://w3id.org/ws-megsi-g7/dataset/serie-despesas-municipais> ;
+    dcat:keyword "despesas"@pt,
+        "encargos"@pt,
+        "investimentos"@pt,
+        "juros"@pt ;
+    dcat:landingPage <https://dados.gov.pt/datasets/despesas-municipais-2019> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON> .
+
+<https://dados.gov.pt/datasets/qualidade-gestao-publica-2017-1> a dcat:Dataset ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:description "Qualidade da gestão pública e sustentabilidade financeira 2017 com trimestres e anual"@pt ;
+    dct:identifier "617c04a5078190e07b27b0ac"^^xsd:string ;
+    dct:issued "2021-10-29"^^xsd:date ;
+    dct:modified "2021-10-29"^^xsd:date ;
+    dct:publisher <https://dados.gov.pt/organizations/direccao-geral-das-autarquias-locais> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2017> ;
+    dct:title "Qualidade da Gestão Pública e Sustentabilidade Financeira 2017"@pt ;
+    dcat:contactPoint <https://w3id.org/ws-megsi-g7/contacto/dgal> ;
+    dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-qualidade-gestao-publica-2017-xlsx> ;
+    dcat:inSeries <https://w3id.org/ws-megsi-g7/dataset/serie-qualidade-gestao-publica> ;
+    dcat:keyword "assistência"@pt,
+        "dívida"@pt,
+        "endividamento"@pt,
+        "execução"@pt,
+        "independência financeira"@pt,
+        "pagamentos em atraso"@pt ;
+    dcat:landingPage <https://dados.gov.pt/datasets/qualidade-gestao-publica-2017-1> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>,
+        <http://publications.europa.eu/resource/authority/data-theme/GOVE> .
+
+<https://dados.gov.pt/datasets/qualidade-gestao-publica-2018-1> a dcat:Dataset ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:description "Qualidade da gestão pública e sustentabilidade financeira 2018 com trimestres e anual"@pt ;
+    dct:identifier "617c0529078190e2f46d892b"^^xsd:string ;
+    dct:issued "2021-10-29"^^xsd:date ;
+    dct:modified "2021-10-29"^^xsd:date ;
+    dct:publisher <https://dados.gov.pt/organizations/direccao-geral-das-autarquias-locais> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2018> ;
+    dct:title "Qualidade da Gestão Pública e Sustentabilidade Financeira 2018"@pt ;
+    dcat:contactPoint <https://w3id.org/ws-megsi-g7/contacto/dgal> ;
+    dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-qualidade-gestao-publica-2018-xlsx> ;
+    dcat:inSeries <https://w3id.org/ws-megsi-g7/dataset/serie-qualidade-gestao-publica> ;
+    dcat:keyword "assistência"@pt,
+        "dívida"@pt,
+        "endividamento"@pt,
+        "execução"@pt,
+        "independência financeira"@pt,
+        "pagamentos em atraso"@pt ;
+    dcat:landingPage <https://dados.gov.pt/datasets/qualidade-gestao-publica-2018-1> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>,
+        <http://publications.europa.eu/resource/authority/data-theme/GOVE> .
+
+<https://dados.gov.pt/datasets/qualidade-gestao-publica-2019> a dcat:Dataset ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:description "Qualidade da gestão pública e sustentabilidade financeira 2019 com trimestres e anual"@pt ;
+    dct:identifier "617c057e078190e466b678bd"^^xsd:string ;
+    dct:issued "2021-10-29"^^xsd:date ;
+    dct:modified "2021-10-29"^^xsd:date ;
+    dct:publisher <https://dados.gov.pt/organizations/direccao-geral-das-autarquias-locais> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2019> ;
+    dct:title "Qualidade da Gestão Pública e Sustentabilidade Financeira 2019"@pt ;
+    dcat:contactPoint <https://w3id.org/ws-megsi-g7/contacto/dgal> ;
+    dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-qualidade-gestao-publica-2019-xlsx> ;
+    dcat:inSeries <https://w3id.org/ws-megsi-g7/dataset/serie-qualidade-gestao-publica> ;
+    dcat:keyword "assistência"@pt,
+        "dívida"@pt,
+        "endividamento"@pt,
+        "execução"@pt,
+        "independência financeira"@pt,
+        "pagamentos em atraso"@pt ;
+    dcat:landingPage <https://dados.gov.pt/datasets/qualidade-gestao-publica-2019> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>,
+        <http://publications.europa.eu/resource/authority/data-theme/GOVE> .
+
+<https://dados.gov.pt/datasets/receitas-municipais-2017> a dcat:Dataset ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:description "Receitas municipais de 2017 com informação trimestral; o ficheiro original não fornece valores nas linhas anuais."@pt ;
+    dct:identifier "5aec2cbcc8d8c9402d2ea187"^^xsd:string ;
+    dct:issued "2018-05-04"^^xsd:date ;
+    dct:modified "2018-05-14"^^xsd:date ;
+    dct:publisher <https://dados.gov.pt/organizations/direccao-geral-das-autarquias-locais> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2017> ;
+    dct:title "Receitas Municipais 2017"@pt ;
+    dcat:contactPoint <https://w3id.org/ws-megsi-g7/contacto/dgal> ;
+    dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-receitas-municipais-2017-csv> ;
+    dcat:inSeries <https://w3id.org/ws-megsi-g7/dataset/serie-receitas-municipais> ;
+    dcat:keyword "IMI"@pt,
+        "IMT"@pt,
+        "IRC"@pt,
+        "IUC"@pt,
+        "derrama"@pt,
+        "financiamento"@pt,
+        "receitas"@pt,
+        "transferências"@pt ;
+    dcat:landingPage <https://dados.gov.pt/datasets/receitas-municipais-2017> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON> .
+
+<https://dados.gov.pt/datasets/receitas-municipais-2018-1> a dcat:Dataset ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:description "Receitas municipais do ano de 2018 com trimestres e anual"@pt ;
+    dct:identifier "5fe9e3c5454ae31c789fcdaa"^^xsd:string ;
+    dct:issued "2020-12-28"^^xsd:date ;
+    dct:modified "2020-12-28"^^xsd:date ;
+    dct:publisher <https://dados.gov.pt/organizations/direccao-geral-das-autarquias-locais> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2018> ;
+    dct:title "Receitas Municipais 2018"@pt ;
+    dcat:contactPoint <https://w3id.org/ws-megsi-g7/contacto/dgal> ;
+    dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-receitas-municipais-2018-csv> ;
+    dcat:inSeries <https://w3id.org/ws-megsi-g7/dataset/serie-receitas-municipais> ;
+    dcat:keyword "IMI"@pt,
+        "IMT"@pt,
+        "IRC"@pt,
+        "IUC"@pt,
+        "derrama"@pt,
+        "financiamento"@pt,
+        "receitas"@pt,
+        "transferências"@pt ;
+    dcat:landingPage <https://dados.gov.pt/datasets/receitas-municipais-2018-1> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON> .
+
+<https://dados.gov.pt/datasets/receitas-municipais-2019> a dcat:Dataset ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:description "Receitas municipais do ano de 2019 com trimestres e anual"@pt ;
+    dct:identifier "5fe9ef45454ae348df31c464"^^xsd:string ;
+    dct:issued "2020-12-28"^^xsd:date ;
+    dct:modified "2020-12-28"^^xsd:date ;
+    dct:publisher <https://dados.gov.pt/organizations/direccao-geral-das-autarquias-locais> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2019> ;
+    dct:title "Receitas Municipais 2019"@pt ;
+    dcat:contactPoint <https://w3id.org/ws-megsi-g7/contacto/dgal> ;
+    dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-receitas-municipais-2019-csv> ;
+    dcat:inSeries <https://w3id.org/ws-megsi-g7/dataset/serie-receitas-municipais> ;
+    dcat:keyword "IMI"@pt,
+        "IMT"@pt,
+        "IRC"@pt,
+        "IUC"@pt,
+        "derrama"@pt,
+        "financiamento"@pt,
+        "receitas"@pt,
+        "transferências"@pt ;
+    dcat:landingPage <https://dados.gov.pt/datasets/receitas-municipais-2019> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON> .
+
+<https://dados.gov.pt/datasets/recursos-humanos-2017> a dcat:Dataset ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:description "Recursos humanos municipais em 2017, com informação anual."@pt ;
+    dct:identifier "5aec2c20c8d8c93e678127b3"^^xsd:string ;
+    dct:issued "2018-05-04"^^xsd:date ;
+    dct:modified "2018-05-14"^^xsd:date ;
+    dct:publisher <https://dados.gov.pt/organizations/direccao-geral-das-autarquias-locais> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2017> ;
+    dct:title "Recursos Humanos dos Municípios 2017"@pt ;
+    dcat:contactPoint <https://w3id.org/ws-megsi-g7/contacto/dgal> ;
+    dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-recursos-humanos-2017-xlsx> ;
+    dcat:inSeries <https://w3id.org/ws-megsi-g7/dataset/serie-recursos-humanos> ;
+    dcat:keyword "cargos"@pt,
+        "comissão de serviço"@pt,
+        "dirigentes"@pt,
+        "eleitos"@pt,
+        "funcionários"@pt,
+        "técnicos"@pt,
+        "vínculo"@pt ;
+    dcat:landingPage <https://dados.gov.pt/datasets/recursos-humanos-2017> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/GOVE> .
+
+<https://dados.gov.pt/datasets/recursos-humanos-2018-1> a dcat:Dataset ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:description "Recursos Humanos de 2018 com trimestres e anual"@pt ;
+    dct:identifier "617c129b0781901f38f5f8f9"^^xsd:string ;
+    dct:issued "2021-10-29"^^xsd:date ;
+    dct:modified "2021-12-13"^^xsd:date ;
+    dct:publisher <https://dados.gov.pt/organizations/direccao-geral-das-autarquias-locais> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2018> ;
+    dct:title "Recursos Humanos dos Municípios 2018"@pt ;
+    dcat:contactPoint <https://w3id.org/ws-megsi-g7/contacto/dgal> ;
+    dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-recursos-humanos-2018-xlsx> ;
+    dcat:inSeries <https://w3id.org/ws-megsi-g7/dataset/serie-recursos-humanos> ;
+    dcat:keyword "cargos"@pt,
+        "comissão de serviço"@pt,
+        "dirigentes"@pt,
+        "eleitos"@pt,
+        "funcionários"@pt,
+        "técnicos"@pt,
+        "vínculo"@pt ;
+    dcat:landingPage <https://dados.gov.pt/datasets/recursos-humanos-2018-1> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/GOVE> .
+
+<https://dados.gov.pt/datasets/recursos-humanos-2019> a dcat:Dataset ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:description "Recursos Humanos de 2019 com trimestres e anual"@pt ;
+    dct:identifier "617c134e078190226b638f7d"^^xsd:string ;
+    dct:issued "2021-10-29"^^xsd:date ;
+    dct:modified "2021-12-13"^^xsd:date ;
+    dct:publisher <https://dados.gov.pt/organizations/direccao-geral-das-autarquias-locais> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2019> ;
+    dct:title "Recursos Humanos dos Municípios 2019"@pt ;
+    dcat:contactPoint <https://w3id.org/ws-megsi-g7/contacto/dgal> ;
+    dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-recursos-humanos-2019-xlsx> ;
+    dcat:inSeries <https://w3id.org/ws-megsi-g7/dataset/serie-recursos-humanos> ;
+    dcat:keyword "cargos"@pt,
+        "comissão de serviço"@pt,
+        "dirigentes"@pt,
+        "eleitos"@pt,
+        "funcionários"@pt,
+        "técnicos"@pt,
+        "vínculo"@pt ;
+    dcat:landingPage <https://dados.gov.pt/datasets/recursos-humanos-2019> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/GOVE> .
+
+<http://publications.europa.eu/resource/authority/data-theme> a skos:ConceptScheme .
+
+<https://w3id.org/ws-megsi-g7/dataset/serie-despesas-municipais> a dcat:DatasetSeries ;
+    dct:description "Dados de despesas municipais entre 2017 e 2019."@pt ;
+    dct:publisher <https://w3id.org/ws-megsi-g7/agente/grupo-7> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2017-2019> ;
+    dct:title "Despesas Municipais"@pt ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON> .
+
+<https://w3id.org/ws-megsi-g7/dataset/serie-qualidade-gestao-publica> a dcat:DatasetSeries ;
+    dct:description "Dados de qualidade da gestão pública e sustentabilidade financeira entre 2017 e 2019."@pt ;
+    dct:publisher <https://w3id.org/ws-megsi-g7/agente/grupo-7> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2017-2019> ;
+    dct:title "Qualidade da Gestão Pública e Sustentabilidade Financeira"@pt ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>,
+        <http://publications.europa.eu/resource/authority/data-theme/GOVE> .
+
+<https://w3id.org/ws-megsi-g7/dataset/serie-receitas-municipais> a dcat:DatasetSeries ;
+    dct:description "Dados de receitas municipais entre 2017 e 2019."@pt ;
+    dct:publisher <https://w3id.org/ws-megsi-g7/agente/grupo-7> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2017-2019> ;
+    dct:title "Receitas Municipais"@pt ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON> .
+
+<https://w3id.org/ws-megsi-g7/dataset/serie-recursos-humanos> a dcat:DatasetSeries ;
+    dct:description "Dados de recursos humanos dos municípios entre 2017 e 2019."@pt ;
+    dct:publisher <https://w3id.org/ws-megsi-g7/agente/grupo-7> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2017-2019> ;
+    dct:title "Recursos Humanos dos Municípios"@pt ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/GOVE> .
+
+<https://w3id.org/ws-megsi-g7/intervalo/2017> a dct:PeriodOfTime ;
+    dcat:endDate "2017-12-31"^^xsd:date ;
+    dcat:startDate "2017-01-01"^^xsd:date .
+
+<https://w3id.org/ws-megsi-g7/intervalo/2017-2019> a dct:PeriodOfTime ;
+    dcat:endDate "2019-12-31"^^xsd:date ;
+    dcat:startDate "2017-01-01"^^xsd:date .
+
+<https://w3id.org/ws-megsi-g7/intervalo/2018> a dct:PeriodOfTime ;
+    dcat:endDate "2018-12-31"^^xsd:date ;
+    dcat:startDate "2018-01-01"^^xsd:date .
+
+<https://w3id.org/ws-megsi-g7/intervalo/2019> a dct:PeriodOfTime ;
+    dcat:endDate "2019-12-31"^^xsd:date ;
+    dcat:startDate "2019-01-01"^^xsd:date .
+
+<https://w3id.org/ws-megsi-g7/agente/grupo-7> a foaf:Agent ;
+    foaf:name "Grupo 7"@pt .
+
+<http://publications.europa.eu/resource/authority/data-theme/GOVE> a skos:Concept ;
+    skos:inScheme <http://publications.europa.eu/resource/authority/data-theme> ;
+    skos:notation "GOVE" ;
+    skos:prefLabel "Governo e Setor Público"@pt .
+
+<http://publications.europa.eu/resource/authority/data-theme/ECON> a skos:Concept ;
+    skos:inScheme <http://publications.europa.eu/resource/authority/data-theme> ;
+    skos:notation "ECON" ;
+    skos:prefLabel "Economia e Finanças"@pt .
+
+<http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> a dct:LicenseDocument .
+
+<https://dados.gov.pt/organizations/direccao-geral-das-autarquias-locais> a foaf:Agent ;
+    dct:type <http://purl.org/adms/publishertype/NationalAuthority> ;
+    foaf:homepage <https://portalautarquico.dgal.gov.pt/pt-PT/> ;
+    foaf:name "Direção-Geral das Autarquias Locais"@pt .
+
+<https://w3id.org/ws-megsi-g7/contacto/dgal> a vcard:Kind ;
+    vcard:fn "Contacto institucional geral da DGAL"@pt ;
+    vcard:hasEmail <mailto:comunicacoes@dgal.gov.pt> ;
+    vcard:hasURL <https://portalautarquico.dgal.gov.pt/pt-PT/contactos/> .
+

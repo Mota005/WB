@@ -112,7 +112,6 @@ def make_graph(rows):
 
 
     g.add((group,RDF.type,FOAF.Agent));text(g,group,FOAF.name,'Grupo 7')
-    g.add((group,DCT.type,ADMS_PUBLISHER_TYPE['Academia-ScientificOrganisation']))
     g.add((dgal,RDF.type,FOAF.Agent));text(g,dgal,FOAF.name,'Direção-Geral das Autarquias Locais')
     g.add((dgal,DCT.type,ADMS_PUBLISHER_TYPE.NationalAuthority))
     g.add((dgal,FOAF.homepage,DGAL_HOMEPAGE))
@@ -154,7 +153,6 @@ def make_graph(rows):
         g.add((series,DCT.publisher,group))  # Série construída pelo Grupo 7, não publicada pela DGAL
         g.add((series,DCT.spatial,EU_COUNTRY.PRT))
         g.add((series,DCT.temporal,t))
-        g.add((series,DCT.accrualPeriodicity,URIRef('http://publications.europa.eu/resource/authority/frequency/ANNUAL')))
         for concept in sorted({c for r in rows if r['serie']==key for c in r['temas_ue'].split('|')}):
             g.add((series,DCAT.theme,EU_THEME[concept]))
     period(g, BASE['intervalo/2017-2019'], '2017-01-01','2019-12-31')
@@ -183,12 +181,11 @@ def make_graph(rows):
         g.add((dataset,DCAT.distribution,distrib))
         g.add((dataset,DCAT.landingPage,URIRef(r['dataset_landing_page'])))
         g.add((dataset,DCT.accessRights,EU_ACCESS.PUBLIC))
-        g.add((dataset,DCT.accrualPeriodicity,URIRef('http://publications.europa.eu/resource/authority/frequency/NEVER')))
         for concept in r['temas_ue'].split('|'):
             g.add((dataset,DCAT.theme,EU_THEME[concept]))
         for kw in r['palavras_chave_normalizadas'].split('|'):
             text(g,dataset,DCAT.keyword,kw)
-        # accrualPeriodicity = NEVER segue o relatório (portal: Desconhecida). Não preencher creator ou relation sem fonte.
+        # Não preencher accrualPeriodicity (portal: Desconhecida), creator ou relation sem fonte.
 
         g.add((distrib,RDF.type,DCAT.Distribution))
         text(g,distrib,DCT.title,r['distribuicao_titulo_portal'])
@@ -199,7 +196,6 @@ def make_graph(rows):
         media = 'text/csv' if r['formato']=='CSV' else 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'
         g.add((distrib,DCAT.mediaType,IANA_MEDIA[media]))
         g.add((distrib,DCT.license,URIRef(r['licenca_uri'])))
-        g.add((distrib,URIRef('http://www.w3.org/ns/adms#status'),URIRef('http://publications.europa.eu/resource/authority/distribution-status/COMPLETED')))
         g.add((distrib,DCAT.byteSize,Literal(int(r['tamanho_bytes_verificado']),datatype=XSD.nonNegativeInteger)))
         g.add((distrib,DCT.issued,Literal(r['distribuicao_criacao'],datatype=XSD.date)))
         g.add((distrib,SPDX.checksum,checksum))

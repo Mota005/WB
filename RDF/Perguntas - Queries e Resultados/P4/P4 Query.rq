@@ -1,0 +1,405 @@
+# Grupo 7 — P4: Maiores e menores receitas/despesas municipais por habitante (2017–2019)
+# Fontes: DGAL (T4) e INE (populacao residente do ano respetivo).
+# Resultado: Top 10 e Bottom 10 em cada ano para cada indicador: 120 linhas.
+# Não inventa valores em falta: um indicador ausente não entra no respetivo ranking.
+# Executar no repositorio ws-g7-v2 depois de importar o enriquecimento.
+
+PREFIX ws:   <https://w3id.org/ws-megsi-g7/>
+PREFIX rec:  <https://w3id.org/ws-megsi-g7/indicador/receitas-municipais/>
+PREFIX desp: <https://w3id.org/ws-megsi-g7/indicador/despesas-municipais/>
+PREFIX demo: <https://w3id.org/ws-megsi-g7/indicador/demografia/>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX wdt:  <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?ano ?indicador ?ranking ?codigoINE ?municipio
+       ?populacao ?valorTotalEUR ?eurosPorHabitante
+WHERE {
+  # 2017: receitas por habitante — 10 maiores
+  {
+    SELECT ?ano ?indicador ?ranking ?codigoINE ?municipio
+           ?populacao ?valorTotalEUR ?eurosPorHabitante ?chaveOrdenacao
+    WHERE {
+      ?regDemografico a ws:RegistoDemografico ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2017"^^xsd:gYear ;
+            demo:populacao_residente ?populacao .
+
+      ?regFinanceiro dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2017> ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2017"^^xsd:gYear ;
+            ws:periodo "T4" ;
+            rec:receitas_totais ?valorTotalEUR .
+
+      ?municipioURI owl:sameAs ?entidadeWikidata .
+      ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                       rdfs:label ?municipio .
+      FILTER(LANG(?municipio) = "pt" && ?populacao > 0)
+
+      BIND("2017" AS ?ano)
+      BIND("Receitas" AS ?indicador)
+      BIND("Maiores" AS ?ranking)
+      BIND(?valorTotalEUR / ?populacao AS ?valorExatoPorHabitante)
+      BIND(ROUND(?valorExatoPorHabitante * 100) / 100 AS ?eurosPorHabitante)
+      BIND(-?valorExatoPorHabitante AS ?chaveOrdenacao)
+    }
+    ORDER BY DESC(?valorExatoPorHabitante) ?codigoINE
+    LIMIT 10
+  }
+  UNION
+  # 2017: receitas por habitante — 10 menores
+  {
+    SELECT ?ano ?indicador ?ranking ?codigoINE ?municipio
+           ?populacao ?valorTotalEUR ?eurosPorHabitante ?chaveOrdenacao
+    WHERE {
+      ?regDemografico a ws:RegistoDemografico ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2017"^^xsd:gYear ;
+            demo:populacao_residente ?populacao .
+
+      ?regFinanceiro dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2017> ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2017"^^xsd:gYear ;
+            ws:periodo "T4" ;
+            rec:receitas_totais ?valorTotalEUR .
+
+      ?municipioURI owl:sameAs ?entidadeWikidata .
+      ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                       rdfs:label ?municipio .
+      FILTER(LANG(?municipio) = "pt" && ?populacao > 0)
+
+      BIND("2017" AS ?ano)
+      BIND("Receitas" AS ?indicador)
+      BIND("Menores" AS ?ranking)
+      BIND(?valorTotalEUR / ?populacao AS ?valorExatoPorHabitante)
+      BIND(ROUND(?valorExatoPorHabitante * 100) / 100 AS ?eurosPorHabitante)
+      BIND(?valorExatoPorHabitante AS ?chaveOrdenacao)
+    }
+    ORDER BY ASC(?valorExatoPorHabitante) ?codigoINE
+    LIMIT 10
+  }
+  UNION
+  # 2017: despesas por habitante — 10 maiores
+  {
+    SELECT ?ano ?indicador ?ranking ?codigoINE ?municipio
+           ?populacao ?valorTotalEUR ?eurosPorHabitante ?chaveOrdenacao
+    WHERE {
+      ?regDemografico a ws:RegistoDemografico ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2017"^^xsd:gYear ;
+            demo:populacao_residente ?populacao .
+
+      ?regFinanceiro dct:isPartOf <https://dados.gov.pt/datasets/despesas-municipais-2017> ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2017"^^xsd:gYear ;
+            ws:periodo "T4" ;
+            desp:despesa_total ?valorTotalEUR .
+
+      ?municipioURI owl:sameAs ?entidadeWikidata .
+      ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                       rdfs:label ?municipio .
+      FILTER(LANG(?municipio) = "pt" && ?populacao > 0)
+
+      BIND("2017" AS ?ano)
+      BIND("Despesas" AS ?indicador)
+      BIND("Maiores" AS ?ranking)
+      BIND(?valorTotalEUR / ?populacao AS ?valorExatoPorHabitante)
+      BIND(ROUND(?valorExatoPorHabitante * 100) / 100 AS ?eurosPorHabitante)
+      BIND(-?valorExatoPorHabitante AS ?chaveOrdenacao)
+    }
+    ORDER BY DESC(?valorExatoPorHabitante) ?codigoINE
+    LIMIT 10
+  }
+  UNION
+  # 2017: despesas por habitante — 10 menores
+  {
+    SELECT ?ano ?indicador ?ranking ?codigoINE ?municipio
+           ?populacao ?valorTotalEUR ?eurosPorHabitante ?chaveOrdenacao
+    WHERE {
+      ?regDemografico a ws:RegistoDemografico ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2017"^^xsd:gYear ;
+            demo:populacao_residente ?populacao .
+
+      ?regFinanceiro dct:isPartOf <https://dados.gov.pt/datasets/despesas-municipais-2017> ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2017"^^xsd:gYear ;
+            ws:periodo "T4" ;
+            desp:despesa_total ?valorTotalEUR .
+
+      ?municipioURI owl:sameAs ?entidadeWikidata .
+      ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                       rdfs:label ?municipio .
+      FILTER(LANG(?municipio) = "pt" && ?populacao > 0)
+
+      BIND("2017" AS ?ano)
+      BIND("Despesas" AS ?indicador)
+      BIND("Menores" AS ?ranking)
+      BIND(?valorTotalEUR / ?populacao AS ?valorExatoPorHabitante)
+      BIND(ROUND(?valorExatoPorHabitante * 100) / 100 AS ?eurosPorHabitante)
+      BIND(?valorExatoPorHabitante AS ?chaveOrdenacao)
+    }
+    ORDER BY ASC(?valorExatoPorHabitante) ?codigoINE
+    LIMIT 10
+  }
+  UNION
+  # 2018: receitas por habitante — 10 maiores
+  {
+    SELECT ?ano ?indicador ?ranking ?codigoINE ?municipio
+           ?populacao ?valorTotalEUR ?eurosPorHabitante ?chaveOrdenacao
+    WHERE {
+      ?regDemografico a ws:RegistoDemografico ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2018"^^xsd:gYear ;
+            demo:populacao_residente ?populacao .
+
+      ?regFinanceiro dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2018-1> ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2018"^^xsd:gYear ;
+            ws:periodo "T4" ;
+            rec:receitas_totais ?valorTotalEUR .
+
+      ?municipioURI owl:sameAs ?entidadeWikidata .
+      ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                       rdfs:label ?municipio .
+      FILTER(LANG(?municipio) = "pt" && ?populacao > 0)
+
+      BIND("2018" AS ?ano)
+      BIND("Receitas" AS ?indicador)
+      BIND("Maiores" AS ?ranking)
+      BIND(?valorTotalEUR / ?populacao AS ?valorExatoPorHabitante)
+      BIND(ROUND(?valorExatoPorHabitante * 100) / 100 AS ?eurosPorHabitante)
+      BIND(-?valorExatoPorHabitante AS ?chaveOrdenacao)
+    }
+    ORDER BY DESC(?valorExatoPorHabitante) ?codigoINE
+    LIMIT 10
+  }
+  UNION
+  # 2018: receitas por habitante — 10 menores
+  {
+    SELECT ?ano ?indicador ?ranking ?codigoINE ?municipio
+           ?populacao ?valorTotalEUR ?eurosPorHabitante ?chaveOrdenacao
+    WHERE {
+      ?regDemografico a ws:RegistoDemografico ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2018"^^xsd:gYear ;
+            demo:populacao_residente ?populacao .
+
+      ?regFinanceiro dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2018-1> ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2018"^^xsd:gYear ;
+            ws:periodo "T4" ;
+            rec:receitas_totais ?valorTotalEUR .
+
+      ?municipioURI owl:sameAs ?entidadeWikidata .
+      ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                       rdfs:label ?municipio .
+      FILTER(LANG(?municipio) = "pt" && ?populacao > 0)
+
+      BIND("2018" AS ?ano)
+      BIND("Receitas" AS ?indicador)
+      BIND("Menores" AS ?ranking)
+      BIND(?valorTotalEUR / ?populacao AS ?valorExatoPorHabitante)
+      BIND(ROUND(?valorExatoPorHabitante * 100) / 100 AS ?eurosPorHabitante)
+      BIND(?valorExatoPorHabitante AS ?chaveOrdenacao)
+    }
+    ORDER BY ASC(?valorExatoPorHabitante) ?codigoINE
+    LIMIT 10
+  }
+  UNION
+  # 2018: despesas por habitante — 10 maiores
+  {
+    SELECT ?ano ?indicador ?ranking ?codigoINE ?municipio
+           ?populacao ?valorTotalEUR ?eurosPorHabitante ?chaveOrdenacao
+    WHERE {
+      ?regDemografico a ws:RegistoDemografico ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2018"^^xsd:gYear ;
+            demo:populacao_residente ?populacao .
+
+      ?regFinanceiro dct:isPartOf <https://dados.gov.pt/datasets/despesas-municipais-2018-1> ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2018"^^xsd:gYear ;
+            ws:periodo "T4" ;
+            desp:despesa_total ?valorTotalEUR .
+
+      ?municipioURI owl:sameAs ?entidadeWikidata .
+      ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                       rdfs:label ?municipio .
+      FILTER(LANG(?municipio) = "pt" && ?populacao > 0)
+
+      BIND("2018" AS ?ano)
+      BIND("Despesas" AS ?indicador)
+      BIND("Maiores" AS ?ranking)
+      BIND(?valorTotalEUR / ?populacao AS ?valorExatoPorHabitante)
+      BIND(ROUND(?valorExatoPorHabitante * 100) / 100 AS ?eurosPorHabitante)
+      BIND(-?valorExatoPorHabitante AS ?chaveOrdenacao)
+    }
+    ORDER BY DESC(?valorExatoPorHabitante) ?codigoINE
+    LIMIT 10
+  }
+  UNION
+  # 2018: despesas por habitante — 10 menores
+  {
+    SELECT ?ano ?indicador ?ranking ?codigoINE ?municipio
+           ?populacao ?valorTotalEUR ?eurosPorHabitante ?chaveOrdenacao
+    WHERE {
+      ?regDemografico a ws:RegistoDemografico ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2018"^^xsd:gYear ;
+            demo:populacao_residente ?populacao .
+
+      ?regFinanceiro dct:isPartOf <https://dados.gov.pt/datasets/despesas-municipais-2018-1> ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2018"^^xsd:gYear ;
+            ws:periodo "T4" ;
+            desp:despesa_total ?valorTotalEUR .
+
+      ?municipioURI owl:sameAs ?entidadeWikidata .
+      ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                       rdfs:label ?municipio .
+      FILTER(LANG(?municipio) = "pt" && ?populacao > 0)
+
+      BIND("2018" AS ?ano)
+      BIND("Despesas" AS ?indicador)
+      BIND("Menores" AS ?ranking)
+      BIND(?valorTotalEUR / ?populacao AS ?valorExatoPorHabitante)
+      BIND(ROUND(?valorExatoPorHabitante * 100) / 100 AS ?eurosPorHabitante)
+      BIND(?valorExatoPorHabitante AS ?chaveOrdenacao)
+    }
+    ORDER BY ASC(?valorExatoPorHabitante) ?codigoINE
+    LIMIT 10
+  }
+  UNION
+  # 2019: receitas por habitante — 10 maiores
+  {
+    SELECT ?ano ?indicador ?ranking ?codigoINE ?municipio
+           ?populacao ?valorTotalEUR ?eurosPorHabitante ?chaveOrdenacao
+    WHERE {
+      ?regDemografico a ws:RegistoDemografico ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2019"^^xsd:gYear ;
+            demo:populacao_residente ?populacao .
+
+      ?regFinanceiro dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019> ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2019"^^xsd:gYear ;
+            ws:periodo "T4" ;
+            rec:receitas_totais ?valorTotalEUR .
+
+      ?municipioURI owl:sameAs ?entidadeWikidata .
+      ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                       rdfs:label ?municipio .
+      FILTER(LANG(?municipio) = "pt" && ?populacao > 0)
+
+      BIND("2019" AS ?ano)
+      BIND("Receitas" AS ?indicador)
+      BIND("Maiores" AS ?ranking)
+      BIND(?valorTotalEUR / ?populacao AS ?valorExatoPorHabitante)
+      BIND(ROUND(?valorExatoPorHabitante * 100) / 100 AS ?eurosPorHabitante)
+      BIND(-?valorExatoPorHabitante AS ?chaveOrdenacao)
+    }
+    ORDER BY DESC(?valorExatoPorHabitante) ?codigoINE
+    LIMIT 10
+  }
+  UNION
+  # 2019: receitas por habitante — 10 menores
+  {
+    SELECT ?ano ?indicador ?ranking ?codigoINE ?municipio
+           ?populacao ?valorTotalEUR ?eurosPorHabitante ?chaveOrdenacao
+    WHERE {
+      ?regDemografico a ws:RegistoDemografico ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2019"^^xsd:gYear ;
+            demo:populacao_residente ?populacao .
+
+      ?regFinanceiro dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019> ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2019"^^xsd:gYear ;
+            ws:periodo "T4" ;
+            rec:receitas_totais ?valorTotalEUR .
+
+      ?municipioURI owl:sameAs ?entidadeWikidata .
+      ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                       rdfs:label ?municipio .
+      FILTER(LANG(?municipio) = "pt" && ?populacao > 0)
+
+      BIND("2019" AS ?ano)
+      BIND("Receitas" AS ?indicador)
+      BIND("Menores" AS ?ranking)
+      BIND(?valorTotalEUR / ?populacao AS ?valorExatoPorHabitante)
+      BIND(ROUND(?valorExatoPorHabitante * 100) / 100 AS ?eurosPorHabitante)
+      BIND(?valorExatoPorHabitante AS ?chaveOrdenacao)
+    }
+    ORDER BY ASC(?valorExatoPorHabitante) ?codigoINE
+    LIMIT 10
+  }
+  UNION
+  # 2019: despesas por habitante — 10 maiores
+  {
+    SELECT ?ano ?indicador ?ranking ?codigoINE ?municipio
+           ?populacao ?valorTotalEUR ?eurosPorHabitante ?chaveOrdenacao
+    WHERE {
+      ?regDemografico a ws:RegistoDemografico ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2019"^^xsd:gYear ;
+            demo:populacao_residente ?populacao .
+
+      ?regFinanceiro dct:isPartOf <https://dados.gov.pt/datasets/despesas-municipais-2019> ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2019"^^xsd:gYear ;
+            ws:periodo "T4" ;
+            desp:despesa_total ?valorTotalEUR .
+
+      ?municipioURI owl:sameAs ?entidadeWikidata .
+      ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                       rdfs:label ?municipio .
+      FILTER(LANG(?municipio) = "pt" && ?populacao > 0)
+
+      BIND("2019" AS ?ano)
+      BIND("Despesas" AS ?indicador)
+      BIND("Maiores" AS ?ranking)
+      BIND(?valorTotalEUR / ?populacao AS ?valorExatoPorHabitante)
+      BIND(ROUND(?valorExatoPorHabitante * 100) / 100 AS ?eurosPorHabitante)
+      BIND(-?valorExatoPorHabitante AS ?chaveOrdenacao)
+    }
+    ORDER BY DESC(?valorExatoPorHabitante) ?codigoINE
+    LIMIT 10
+  }
+  UNION
+  # 2019: despesas por habitante — 10 menores
+  {
+    SELECT ?ano ?indicador ?ranking ?codigoINE ?municipio
+           ?populacao ?valorTotalEUR ?eurosPorHabitante ?chaveOrdenacao
+    WHERE {
+      ?regDemografico a ws:RegistoDemografico ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2019"^^xsd:gYear ;
+            demo:populacao_residente ?populacao .
+
+      ?regFinanceiro dct:isPartOf <https://dados.gov.pt/datasets/despesas-municipais-2019> ;
+            ws:municipio ?municipioURI ;
+            ws:ano "2019"^^xsd:gYear ;
+            ws:periodo "T4" ;
+            desp:despesa_total ?valorTotalEUR .
+
+      ?municipioURI owl:sameAs ?entidadeWikidata .
+      ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                       rdfs:label ?municipio .
+      FILTER(LANG(?municipio) = "pt" && ?populacao > 0)
+
+      BIND("2019" AS ?ano)
+      BIND("Despesas" AS ?indicador)
+      BIND("Menores" AS ?ranking)
+      BIND(?valorTotalEUR / ?populacao AS ?valorExatoPorHabitante)
+      BIND(ROUND(?valorExatoPorHabitante * 100) / 100 AS ?eurosPorHabitante)
+      BIND(?valorExatoPorHabitante AS ?chaveOrdenacao)
+    }
+    ORDER BY ASC(?valorExatoPorHabitante) ?codigoINE
+    LIMIT 10
+  }
+}
+# Ordenar pelos valores exatos (sem empates artificiais por arredondamento).
+ORDER BY ?ano ?indicador ?ranking ?chaveOrdenacao ?codigoINE

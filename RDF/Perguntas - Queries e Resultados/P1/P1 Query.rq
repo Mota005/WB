@@ -1,0 +1,112 @@
+# P1: Evolucao das receitas, despesas e saldo orcamental (2017–2019)
+# Periodo comparado: T4 nos tres anos (nao substituir ausencias por zero).
+# Resultado esperado: 308 linhas, uma por municipio.
+
+PREFIX ws:   <https://w3id.org/ws-megsi-g7/>
+PREFIX rec:  <https://w3id.org/ws-megsi-g7/indicador/receitas-municipais/>
+PREFIX desp: <https://w3id.org/ws-megsi-g7/indicador/despesas-municipais/>
+PREFIX qgp:  <https://w3id.org/ws-megsi-g7/indicador/qualidade-gestao-publica/>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX wdt:  <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?codigoINE ?municipio
+       ?receitas2017 ?receitas2018 ?receitas2019
+       ?despesas2017 ?despesas2018 ?despesas2019
+       ?saldo2017 ?saldo2018 ?saldo2019
+       ?variacaoReceitasEUR ?variacaoReceitasPct
+       ?variacaoDespesasEUR ?variacaoDespesasPct
+       ?variacaoSaldoEUR
+WHERE {
+  # Os codigos INE e nomes permitem distinguir municipios homonimos.
+  ?municipioURI owl:sameAs ?entidadeWikidata .
+  ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                   rdfs:label ?municipio .
+  FILTER(LANG(?municipio) = "pt")
+  # Para testar apenas Braga, descomentar a linha seguinte:
+  # FILTER(?codigoINE = "0303")
+
+  # Registos T4 da DGAL, ligados aos datasets originais.
+  OPTIONAL {
+    ?regReceitas2017 dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2017> ;
+              ws:municipio ?municipioURI ;
+              ws:ano "2017"^^xsd:gYear ;
+              ws:periodo "T4" ;
+              rec:receitas_totais ?receitas2017 .
+  }
+
+  OPTIONAL {
+    ?regDespesas2017 dct:isPartOf <https://dados.gov.pt/datasets/despesas-municipais-2017> ;
+              ws:municipio ?municipioURI ;
+              ws:ano "2017"^^xsd:gYear ;
+              ws:periodo "T4" ;
+              desp:despesa_total ?despesas2017 .
+  }
+
+  OPTIONAL {
+    ?regSaldo2017 dct:isPartOf <https://dados.gov.pt/datasets/qualidade-gestao-publica-2017-1> ;
+              ws:municipio ?municipioURI ;
+              ws:ano "2017"^^xsd:gYear ;
+              ws:periodo "T4" ;
+              qgp:saldo_orcamental ?saldo2017 .
+  }
+
+  OPTIONAL {
+    ?regReceitas2018 dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2018-1> ;
+              ws:municipio ?municipioURI ;
+              ws:ano "2018"^^xsd:gYear ;
+              ws:periodo "T4" ;
+              rec:receitas_totais ?receitas2018 .
+  }
+
+  OPTIONAL {
+    ?regDespesas2018 dct:isPartOf <https://dados.gov.pt/datasets/despesas-municipais-2018-1> ;
+              ws:municipio ?municipioURI ;
+              ws:ano "2018"^^xsd:gYear ;
+              ws:periodo "T4" ;
+              desp:despesa_total ?despesas2018 .
+  }
+
+  OPTIONAL {
+    ?regSaldo2018 dct:isPartOf <https://dados.gov.pt/datasets/qualidade-gestao-publica-2018-1> ;
+              ws:municipio ?municipioURI ;
+              ws:ano "2018"^^xsd:gYear ;
+              ws:periodo "T4" ;
+              qgp:saldo_orcamental ?saldo2018 .
+  }
+
+  OPTIONAL {
+    ?regReceitas2019 dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019> ;
+              ws:municipio ?municipioURI ;
+              ws:ano "2019"^^xsd:gYear ;
+              ws:periodo "T4" ;
+              rec:receitas_totais ?receitas2019 .
+  }
+
+  OPTIONAL {
+    ?regDespesas2019 dct:isPartOf <https://dados.gov.pt/datasets/despesas-municipais-2019> ;
+              ws:municipio ?municipioURI ;
+              ws:ano "2019"^^xsd:gYear ;
+              ws:periodo "T4" ;
+              desp:despesa_total ?despesas2019 .
+  }
+
+  OPTIONAL {
+    ?regSaldo2019 dct:isPartOf <https://dados.gov.pt/datasets/qualidade-gestao-publica-2019> ;
+              ws:municipio ?municipioURI ;
+              ws:ano "2019"^^xsd:gYear ;
+              ws:periodo "T4" ;
+              qgp:saldo_orcamental ?saldo2019 .
+  }
+
+  # Variacoes entre 2017 e 2019. BIND deixa valores vazios
+  # quando faltar uma das observacoes (ou o denominador for zero).
+  BIND(?receitas2019 - ?receitas2017 AS ?variacaoReceitasEUR)
+  BIND(ROUND(10000 * (?receitas2019 - ?receitas2017) / ?receitas2017) / 100 AS ?variacaoReceitasPct)
+  BIND(?despesas2019 - ?despesas2017 AS ?variacaoDespesasEUR)
+  BIND(ROUND(10000 * (?despesas2019 - ?despesas2017) / ?despesas2017) / 100 AS ?variacaoDespesasPct)
+  BIND(?saldo2019 - ?saldo2017 AS ?variacaoSaldoEUR)
+}
+ORDER BY ?codigoINE

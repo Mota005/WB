@@ -1,0 +1,110 @@
+# P8
+# Pergunta: Como se distribuem, pelos diferentes distritos portugueses, os
+# municipios com os valores mais elevados de divida por habitante, e como
+# evoluiu essa distribuicao entre 2017 e 2019?
+# Criterio operacional: TOP 30 municipios com mais divida por habitante
+# EM CADA ANO (~10% dos 308 municipios). Os tres rankings sao independentes.
+# Formula: total_divida (DGAL, periodo anual A) / populacao_residente (INE).
+# Territorio: dct:spatial, criado na correcao do enriquecimento territorial.
+# As 18 divisoes distritais e as 2 regioes autonomas aparecem separadamente.
+# O resultado lista os territorios com pelo menos um municipio no Top 30.
+# Territorios ausentes num ano correspondem a zero municipios nesse ano.
+# Resultado esperado com WB(2).zip: 41 linhas, 7 colunas.
+# A soma de municipios deve ser 30 em cada ano.
+
+
+PREFIX ws:   <https://w3id.org/ws-megsi-g7/>
+PREFIX qgp:  <https://w3id.org/ws-megsi-g7/indicador/qualidade-gestao-publica/>
+PREFIX demo: <https://w3id.org/ws-megsi-g7/indicador/demografia/>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?ano ?nomeTerritorio ?territorio
+       (COUNT(DISTINCT ?municipioTop) AS ?municipiosTop30)
+       (ROUND(COUNT(DISTINCT ?municipioTop) * 10000 / 30) / 100 AS ?percentagemTop30)
+       (ROUND(AVG(?dividaPorHabitante) * 100) / 100 AS ?mediaEURporHabitante)
+       (GROUP_CONCAT(DISTINCT ?nomeMunicipioCodigo; separator="; ") AS ?municipios)
+WHERE {
+  # Top 30 independente de cada ano (2017, 2018 e 2019).
+  {
+      {
+        SELECT ?municipioTop ?anoTop ?dividaPorHabitante
+        WHERE {
+          ?regDivida a ws:RegistoMunicipal ;
+            dct:isPartOf <https://dados.gov.pt/datasets/qualidade-gestao-publica-2017-1> ;
+            ws:municipio ?municipioTop ;
+            ws:ano "2017"^^xsd:gYear ;
+            ws:periodo "A" ;
+            qgp:total_divida ?dividaTotal .
+
+          ?regPop a ws:RegistoDemografico ;
+            ws:municipio ?municipioTop ;
+            ws:ano "2017"^^xsd:gYear ;
+            demo:populacao_residente ?populacao .
+
+          FILTER(?populacao > 0)
+          BIND(?dividaTotal / ?populacao AS ?dividaPorHabitante)
+          BIND("2017"^^xsd:gYear AS ?anoTop)
+        }
+        ORDER BY DESC(?dividaPorHabitante) ?municipioTop
+        LIMIT 30
+      }
+      UNION
+      {
+        SELECT ?municipioTop ?anoTop ?dividaPorHabitante
+        WHERE {
+          ?regDivida a ws:RegistoMunicipal ;
+            dct:isPartOf <https://dados.gov.pt/datasets/qualidade-gestao-publica-2018-1> ;
+            ws:municipio ?municipioTop ;
+            ws:ano "2018"^^xsd:gYear ;
+            ws:periodo "A" ;
+            qgp:total_divida ?dividaTotal .
+
+          ?regPop a ws:RegistoDemografico ;
+            ws:municipio ?municipioTop ;
+            ws:ano "2018"^^xsd:gYear ;
+            demo:populacao_residente ?populacao .
+
+          FILTER(?populacao > 0)
+          BIND(?dividaTotal / ?populacao AS ?dividaPorHabitante)
+          BIND("2018"^^xsd:gYear AS ?anoTop)
+        }
+        ORDER BY DESC(?dividaPorHabitante) ?municipioTop
+        LIMIT 30
+      }
+      UNION
+      {
+        SELECT ?municipioTop ?anoTop ?dividaPorHabitante
+        WHERE {
+          ?regDivida a ws:RegistoMunicipal ;
+            dct:isPartOf <https://dados.gov.pt/datasets/qualidade-gestao-publica-2019> ;
+            ws:municipio ?municipioTop ;
+            ws:ano "2019"^^xsd:gYear ;
+            ws:periodo "A" ;
+            qgp:total_divida ?dividaTotal .
+
+          ?regPop a ws:RegistoDemografico ;
+            ws:municipio ?municipioTop ;
+            ws:ano "2019"^^xsd:gYear ;
+            demo:populacao_residente ?populacao .
+
+          FILTER(?populacao > 0)
+          BIND(?dividaTotal / ?populacao AS ?dividaPorHabitante)
+          BIND("2019"^^xsd:gYear AS ?anoTop)
+        }
+        ORDER BY DESC(?dividaPorHabitante) ?municipioTop
+        LIMIT 30
+      }
+  }
+
+  ?municipioTop dct:spatial ?territorio ;
+                rdfs:label ?nomeMunicipio .
+  ?territorio rdfs:label ?nomeTerritorio .
+  FILTER(LANG(?nomeMunicipio) = "pt")
+  FILTER(LANG(?nomeTerritorio) = "pt")
+  BIND(CONCAT(STR(?nomeMunicipio), " [", STRAFTER(STR(?municipioTop), "/municipio/"), "]") AS ?nomeMunicipioCodigo)
+  BIND(?anoTop AS ?ano)
+}
+GROUP BY ?ano ?nomeTerritorio ?territorio
+ORDER BY ?ano DESC(?municipiosTop30) ?nomeTerritorio

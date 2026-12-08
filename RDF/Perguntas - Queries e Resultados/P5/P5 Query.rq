@@ -1,0 +1,84 @@
+# P5: Como evoluiu o número de trabalhadores municipais por
+# 1 000 habitantes entre 2017 e 2019, considerando a população residente?
+# Unidade: trabalhadores por 1 000 residentes (não percentagem).
+# Resultado esperado: 308 linhas, uma por município, 13 colunas.
+# A variação percentual refere-se à TAXA por 1 000 habitantes, não ao número
+# absoluto de trabalhadores. Os cálculos usam taxas não arredondadas.
+
+PREFIX ws:   <https://w3id.org/ws-megsi-g7/>
+PREFIX rh:   <https://w3id.org/ws-megsi-g7/indicador/recursos-humanos/>
+PREFIX demo: <https://w3id.org/ws-megsi-g7/indicador/demografia/>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX wdt:  <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?codigoINE ?municipio
+       ?trabalhadores2017 ?populacao2017 ?porMil2017
+       ?trabalhadores2018 ?populacao2018 ?porMil2018
+       ?trabalhadores2019 ?populacao2019 ?porMil2019
+       ?variacaoPorMil2017a2019 ?variacaoPercentual2017a2019
+WHERE {
+  # Município identificado por código INE (evita confundir nomes iguais).
+  ?municipioURI owl:sameAs ?entidadeWikidata .
+  ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                   rdfs:label ?municipio .
+  FILTER(LANG(?municipio) = "pt")
+
+  # Teste apenas Braga: retirar o # da linha seguinte.
+  # FILTER(?codigoINE = "0303")
+
+  # 2017 — total anual de trabalhadores e população desse mesmo ano.
+  ?rh2017 dct:isPartOf <https://dados.gov.pt/datasets/recursos-humanos-2017> ;
+          ws:municipio ?municipioURI ;
+          ws:ano "2017"^^xsd:gYear ;
+          ws:periodo "A" ;
+          rh:totalrh ?trabalhadores2017 .
+  ?dem2017 a ws:RegistoDemografico ;
+           ws:municipio ?municipioURI ;
+           ws:ano "2017"^^xsd:gYear ;
+           demo:populacao_residente ?populacao2017 .
+
+  # 2018
+  ?rh2018 dct:isPartOf <https://dados.gov.pt/datasets/recursos-humanos-2018-1> ;
+          ws:municipio ?municipioURI ;
+          ws:ano "2018"^^xsd:gYear ;
+          ws:periodo "A" ;
+          rh:totalrh ?trabalhadores2018 .
+  ?dem2018 a ws:RegistoDemografico ;
+           ws:municipio ?municipioURI ;
+           ws:ano "2018"^^xsd:gYear ;
+           demo:populacao_residente ?populacao2018 .
+
+  # 2019
+  ?rh2019 dct:isPartOf <https://dados.gov.pt/datasets/recursos-humanos-2019> ;
+          ws:municipio ?municipioURI ;
+          ws:ano "2019"^^xsd:gYear ;
+          ws:periodo "A" ;
+          rh:totalrh ?trabalhadores2019 .
+  ?dem2019 a ws:RegistoDemografico ;
+           ws:municipio ?municipioURI ;
+           ws:ano "2019"^^xsd:gYear ;
+           demo:populacao_residente ?populacao2019 .
+
+  # Não se calculam rácios com população zero.
+  FILTER(?populacao2017 > 0 && ?populacao2018 > 0 && ?populacao2019 > 0)
+
+  BIND(1000.0 * ?trabalhadores2017 / ?populacao2017 AS ?taxaExata2017)
+  BIND(1000.0 * ?trabalhadores2018 / ?populacao2018 AS ?taxaExata2018)
+  BIND(1000.0 * ?trabalhadores2019 / ?populacao2019 AS ?taxaExata2019)
+
+  # Apresentação dos três rácios, arredondados a duas casas decimais.
+  BIND(ROUND(?taxaExata2017 * 100) / 100 AS ?porMil2017)
+  BIND(ROUND(?taxaExata2018 * 100) / 100 AS ?porMil2018)
+  BIND(ROUND(?taxaExata2019 * 100) / 100 AS ?porMil2019)
+
+  # Evolução 2017–2019 calculada ANTES do arredondamento.
+  BIND(ROUND((?taxaExata2019 - ?taxaExata2017) * 100) / 100
+       AS ?variacaoPorMil2017a2019)
+  # Se a taxa inicial for zero, a divisão não é definida; a célula fica vazia.
+  BIND(ROUND((?taxaExata2019 - ?taxaExata2017) * 10000 / ?taxaExata2017) / 100
+       AS ?variacaoPercentual2017a2019)
+}
+ORDER BY ?codigoINE

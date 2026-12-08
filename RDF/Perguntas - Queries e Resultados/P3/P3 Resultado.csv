@@ -1,0 +1,21 @@
+indicador,codigoINE,municipio,valor2017,valor2018,valor2019,variacaoAbsoluta,variacaoPercentual,sentido
+Dívida total (€),1106,Lisboa,483600555.29,439011076.58,373407486.04,-110193069.25,-22.79,Diminuição
+Dívida total (€),0816,Vila Real de Santo António,76931151.92,75025868.29,136334724.61,59403572.69,77.22,Aumento
+Dívida total (€),1312,Porto,57570022.81,36207894.17,21494545.89,-36075476.92,-62.66,Diminuição
+Dívida total (€),1317,Vila Nova de Gaia,145639313.25,128213703.43,115176596.95,-30462716.3,-20.92,Diminuição
+Dívida total (€),1306,Maia,78962498.9,65078288.29,50933853.46,-28028645.44,-35.5,Diminuição
+Dívida total (€),0105,Aveiro,116777503.56,102105360.35,94200498.61,-22577004.95,-19.33,Diminuição
+Dívida total (€),1304,Gondomar,100338002.57,95461292.53,80025763.11,-20312239.46,-20.24,Diminuição
+Dívida total (€),3103,Funchal,53138479.52,33442741.11,33788971.97,-19349507.55,-36.41,Diminuição
+Dívida total (€),1110,Oeiras,40399414.0,34891276.75,21102263.75,-19297150.25,-47.77,Diminuição
+Dívida total (€),1311,Penafiel,35605144.09,24024968.14,16699192.41,-18905951.68,-53.1,Diminuição
+Prazo médio de pagamento (dias),1011,Nazaré,821.0,841.0,135.0,-686.0,-83.56,Diminuição
+Prazo médio de pagamento (dias),1309,Paços de Ferreira,512.0,41.0,14.0,-498.0,-97.27,Diminuição
+Prazo médio de pagamento (dias),0811,Portimão,413.0,40.0,33.0,-380.0,-92.01,Diminuição
+Prazo médio de pagamento (dias),0711,Reguengos de Monsaraz,359.0,49.0,31.0,-328.0,-91.36,Diminuição
+Prazo médio de pagamento (dias),3201,Porto Santo,248.0,62.0,13.0,-235.0,-94.76,Diminuição
+Prazo médio de pagamento (dias),0105,Aveiro,242.0,21.0,12.0,-230.0,-95.04,Diminuição
+Prazo médio de pagamento (dias),0903,Celorico da Beira,274.0,556.0,86.0,-188.0,-68.61,Diminuição
+Prazo médio de pagamento (dias),0816,Vila Real de Santo António,392.0,409.0,211.0,-181.0,-46.17,Diminuição
+Prazo médio de pagamento (dias),1815,São João da Pesqueira,264.0,253.0,141.0,-123.0,-46.59,Diminuição
+Prazo médio de pagamento (dias),0617,Vila Nova de Poiares,122.0,7.0,2.0,-120.0,-98.36,Diminuição

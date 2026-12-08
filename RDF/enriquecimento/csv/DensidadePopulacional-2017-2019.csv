@@ -1,0 +1,925 @@
+ANO;CODIGOINE;MUNICIPIO;DENSIDADE_POP_HAB_KM2
+2017;0101;Águeda;137.5
+2017;0102;Albergaria-a-Velha;155.8
+2017;0103;Anadia;127.8
+2017;0104;Arouca;65.2
+2017;0105;Aveiro;404.5
+2017;0106;Castelo de Paiva;137.7
+2017;0107;Espinho;1482.9
+2017;0108;Estarreja;241.5
+2017;0109;Santa Maria da Feira;631.6
+2017;0110;Ílhavo;522.7
+2017;0111;Mealhada;176.4
+2017;0112;Murtosa;140.9
+2017;0113;Oliveira de Azeméis;410.8
+2017;0114;Oliveira do Bairro;260.4
+2017;0115;Ovar;369.2
+2017;0116;São João da Madeira;2755.5
+2017;0117;Sever do Vouga;87.2
+2017;0118;Vagos;136.6
+2017;0119;Vale de Cambra;145.8
+2017;0201;Aljustrel;19.4
+2017;0202;Almodôvar;8.8
+2017;0203;Alvito;8.7
+2017;0204;Barrancos;9.6
+2017;0205;Beja;29.8
+2017;0206;Castro Verde;12.4
+2017;0207;Cuba;26.3
+2017;0208;Ferreira do Alentejo;11.9
+2017;0209;Mértola;5
+2017;0210;Moura;14.3
+2017;0211;Odemira;15.7
+2017;0212;Ourique;7.5
+2017;0213;Serpa;12.8
+2017;0214;Vidigueira;16.9
+2017;0301;Amares;224.2
+2017;0302;Barcelos;307.9
+2017;0303;Braga;1021
+2017;0304;Cabeceiras de Basto;65
+2017;0305;Celorico de Basto;99.9
+2017;0306;Esposende;360.9
+2017;0307;Fafe;222.6
+2017;0308;Guimarães;648.7
+2017;0309;Póvoa de Lanhoso;158.4
+2017;0310;Terras de Bouro;23.6
+2017;0311;Vieira do Minho;56.5
+2017;0312;Vila Nova de Famalicão;655.8
+2017;0313;Vila Verde;201.2
+2017;0314;Vizela;953.7
+2017;0401;Alfândega da Fé;14
+2017;0402;Bragança;29.7
+2017;0403;Carrazeda de Ansiães;20.3
+2017;0404;Freixo de Espada à Cinta;14
+2017;0405;Macedo de Cavaleiros;20.8
+2017;0406;Miranda do Douro;13.8
+2017;0407;Mirandela;33.5
+2017;0408;Mogadouro;11.4
+2017;0409;Torre de Moncorvo;13.6
+2017;0410;Vila Flor;23.3
+2017;0411;Vimioso;8.8
+2017;0412;Vinhais;11.6
+2017;0501;Belmonte;52.9
+2017;0502;Castelo Branco;37
+2017;0503;Covilhã;86
+2017;0504;Fundão;38.4
+2017;0505;Idanha-a-Nova;6.1
+2017;0506;Oleiros;10.5
+2017;0507;Penamacor;8.7
+2017;0508;Proença-a-Nova;18.7
+2017;0509;Sertã;33.2
+2017;0510;Vila de Rei;17.2
+2017;0511;Vila Velha de Ródão;9.8
+2017;0601;Arganil;33.9
+2017;0602;Cantanhede;88.6
+2017;0603;Coimbra;444.7
+2017;0604;Condeixa-a-Nova;121.2
+2017;0605;Figueira da Foz;156.2
+2017;0606;Góis;14.9
+2017;0607;Lousã;123.1
+2017;0608;Mira;97.3
+2017;0609;Miranda do Corvo;97.6
+2017;0610;Montemor-o-Velho;108.1
+2017;0611;Oliveira do Hospital;83.8
+2017;0612;Pampilhosa da Serra;10.4
+2017;0613;Penacova;63.1
+2017;0614;Penela;41
+2017;0615;Soure;66.6
+2017;0616;Tábua;56.7
+2017;0617;Vila Nova de Poiares;81.8
+2017;0701;Alandroal;9.6
+2017;0702;Arraiolos;9.8
+2017;0703;Borba;46.1
+2017;0704;Estremoz;25.4
+2017;0705;Évora;41.7
+2017;0706;Montemor-o-Novo;13.1
+2017;0707;Mora;9.9
+2017;0708;Mourão;8.7
+2017;0709;Portel;9.6
+2017;0710;Redondo;17.6
+2017;0711;Reguengos de Monsaraz;21.7
+2017;0712;Vendas Novas;50.9
+2017;0713;Viana do Alentejo;13.8
+2017;0714;Vila Viçosa;39.2
+2017;0801;Albufeira;306.3
+2017;0802;Alcoutim;4.6
+2017;0803;Aljezur;17.7
+2017;0804;Castro Marim;21.4
+2017;0805;Faro;329.3
+2017;0806;Lagoa;261.1
+2017;0807;Lagos;150.3
+2017;0808;Loulé;92.6
+2017;0809;Monchique;13.9
+2017;0810;Olhão;337.4
+2017;0811;Portimão;317.4
+2017;0812;São Brás de Alportel;70.8
+2017;0813;Silves;53.8
+2017;0814;Tavira;44
+2017;0815;Vila do Bispo;30.1
+2017;0816;Vila Real de Santo António;306.3
+2017;0901;Aguiar da Beira;26.4
+2017;0902;Almeida;12.1
+2017;0903;Celorico da Beira;27.6
+2017;0904;Figueira de Castelo Rodrigo;10.8
+2017;0905;Fornos de Algodres;35.1
+2017;0906;Gouveia;42.1
+2017;0907;Guarda;57.2
+2017;0908;Manteigas;25.3
+2017;0909;Mêda;16.4
+2017;0910;Pinhel;17.7
+2017;0911;Sabugal;14
+2017;0912;Seia;51.9
+2017;0913;Trancoso;24.2
+2017;0914;Vila Nova de Foz Côa;16.5
+2017;1001;Alcobaça;133.7
+2017;1002;Alvaiázere;40.1
+2017;1003;Ansião;68.1
+2017;1004;Batalha;148.4
+2017;1005;Bombarral;136.9
+2017;1006;Caldas da Rainha;197.9
+2017;1007;Castanheira de Pêra;41.8
+2017;1008;Figueiró dos Vinhos;31.8
+2017;1009;Leiria;224.5
+2017;1010;Marinha Grande;205.6
+2017;1011;Nazaré;180.4
+2017;1012;Óbidos;82.4
+2017;1013;Pedrógão Grande;27.2
+2017;1014;Peniche;343.5
+2017;1015;Pombal;82.6
+2017;1016;Porto de Mós;88.4
+2017;1101;Alenquer;142
+2017;1102;Arruda dos Vinhos;174.6
+2017;1103;Azambuja;80.8
+2017;1104;Cadaval;76.5
+2017;1105;Cascais;2175.4
+2017;1106;Lisboa;5524.5
+2017;1107;Loures;1199.8
+2017;1108;Lourinhã;174.1
+2017;1109;Mafra;282
+2017;1110;Oeiras;3751
+2017;1111;Sintra;1190.8
+2017;1112;Sobral de Monte Agraço;197.2
+2017;1113;Torres Vedras;198.2
+2017;1114;Vila Franca de Xira;430
+2017;1115;Amadora;7246.6
+2017;1116;Odivelas;5571.3
+2017;1201;Alter do Chão;8.9
+2017;1202;Arronches;9.4
+2017;1203;Avis;6.5
+2017;1204;Campo Maior;33.2
+2017;1205;Castelo de Vide;12.1
+2017;1206;Crato;8.5
+2017;1207;Elvas;33.8
+2017;1208;Fronteira;12.3
+2017;1209;Gavião;12.2
+2017;1210;Marvão;20.5
+2017;1211;Monforte;7.2
+2017;1212;Nisa;11
+2017;1213;Ponte de Sor;18.5
+2017;1214;Portalegre;51.5
+2017;1215;Sousel;16.2
+2017;1301;Amarante;175.5
+2017;1302;Baião;104.5
+2017;1303;Felgueiras;486.9
+2017;1304;Gondomar;1248.2
+2017;1305;Lousada;488.7
+2017;1306;Maia;1622.9
+2017;1307;Marco de Canaveses;248.2
+2017;1308;Matosinhos;2780.8
+2017;1309;Paços de Ferreira;783.9
+2017;1310;Paredes;538.5
+2017;1311;Penafiel;329.4
+2017;1312;Porto;5659.9
+2017;1313;Póvoa de Varzim;771.6
+2017;1314;Santo Tirso;501.7
+2017;1315;Valongo;1247.6
+2017;1316;Vila do Conde;536.6
+2017;1317;Vila Nova de Gaia;1791.8
+2017;1318;Trofa;533.6
+2017;1401;Abrantes;49.9
+2017;1402;Alcanena;100.3
+2017;1403;Almeirim;100.4
+2017;1404;Alpiarça;74
+2017;1405;Benavente;55.5
+2017;1406;Cartaxo;146.7
+2017;1407;Chamusca;11.9
+2017;1408;Constância;48
+2017;1409;Coruche;16.2
+2017;1410;Entroncamento;1447.9
+2017;1411;Ferreira do Zêzere;41.5
+2017;1412;Golegã;65.4
+2017;1413;Mação;16.4
+2017;1414;Rio Maior;76.1
+2017;1415;Salvaterra de Magos;87.5
+2017;1416;Santarém;106.4
+2017;1417;Sardoal;39.4
+2017;1418;Tomar;106.2
+2017;1419;Torres Novas;128.6
+2017;1420;Vila Nova da Barquinha;141.5
+2017;1421;Ourém;106.1
+2017;1501;Alcácer do Sal;7.8
+2017;1502;Alcochete;144.9
+2017;1503;Almada;2513
+2017;1504;Barreiro;2144.3
+2017;1505;Grândola;17
+2017;1506;Moita;1178
+2017;1507;Montijo;153.3
+2017;1508;Palmela;142.1
+2017;1509;Santiago do Cacém;26.5
+2017;1510;Seixal;1696.5
+2017;1511;Sesimbra;260.4
+2017;1512;Setúbal;530.7
+2017;1513;Sines;69.7
+2017;1601;Arcos de Valdevez;46.9
+2017;1602;Caminha;116.4
+2017;1603;Melgaço;34.4
+2017;1604;Monção;85.2
+2017;1605;Paredes de Coura;62.8
+2017;1606;Ponte da Barca;62
+2017;1607;Ponte de Lima;129.7
+2017;1608;Valença;115.6
+2017;1609;Viana do Castelo;269.1
+2017;1610;Vila Nova de Cerveira;81.2
+2017;1701;Alijó;36.4
+2017;1702;Boticas;16.2
+2017;1703;Chaves;64.8
+2017;1704;Mesão Frio;141
+2017;1705;Mondim de Basto;38.6
+2017;1706;Montalegre;11.8
+2017;1707;Murça;28.7
+2017;1708;Peso da Régua;160.3
+2017;1709;Ribeira de Pena;27.8
+2017;1710;Sabrosa;36.1
+2017;1711;Santa Marta de Penaguião;92.5
+2017;1712;Valpaços;27.7
+2017;1713;Vila Pouca de Aguiar;27.5
+2017;1714;Vila Real;132.1
+2017;1801;Armamar;49.6
+2017;1802;Carregal do Sal;78.8
+2017;1803;Castro Daire;37.2
+2017;1804;Cinfães;77
+2017;1805;Lamego;150.6
+2017;1806;Mangualde;84.7
+2017;1807;Moimenta da Beira;43
+2017;1808;Mortágua;36
+2017;1809;Nelas;105.6
+2017;1810;Oliveira de Frades;66
+2017;1811;Penalva do Castelo;55.1
+2017;1812;Penedono;20.8
+2017;1813;Resende;84.3
+2017;1814;Santa Comba Dão;96.4
+2017;1815;São João da Pesqueira;26.5
+2017;1816;São Pedro do Sul;44
+2017;1817;Sátão;55.9
+2017;1818;Sernancelhe;24
+2017;1819;Tabuaço;38.9
+2017;1820;Tarouca;73.6
+2017;1821;Tondela;71.1
+2017;1822;Vila Nova de Paiva;27.1
+2017;1823;Viseu;194.8
+2017;1824;Vouzela;49.8
+2017;3101;Calheta;95.9
+2017;3102;Câmara de Lobos;620.7
+2017;3103;Funchal;1393.2
+2017;3104;Machico;292.7
+2017;3105;Ponta do Sol;179.1
+2017;3106;Porto Moniz;30.2
+2017;3107;Ribeira Brava;191.9
+2017;3108;Santa Cruz;511.7
+2017;3109;Santana;70.8
+2017;3110;São Vicente;62.3
+2017;3201;Porto Santo;122
+2017;4101;Vila do Porto;56
+2017;4201;Lagoa;310.5
+2017;4202;Nordeste;45.2
+2017;4203;Ponta Delgada;290.9
+2017;4204;Povoação;55.4
+2017;4205;Ribeira Grande;175.1
+2017;4206;Vila Franca do Campo;135.3
+2017;4301;Angra do Heroísmo;143.3
+2017;4302;Vila da Praia da Vitória;122.9
+2017;4401;Santa Cruz da Graciosa;68.4
+2017;4501;Calheta;27.9
+2017;4502;Velas;43.3
+2017;4601;Lajes do Pico;28.5
+2017;4602;Madalena;42.1
+2017;4603;São Roque do Pico;22.9
+2017;4701;Horta;83.4
+2017;4801;Lajes das Flores;20.5
+2017;4802;Santa Cruz das Flores;29.4
+2017;4901;Corvo;22.7
+2018;0101;Águeda;137
+2018;0102;Albergaria-a-Velha;155.8
+2018;0103;Anadia;127.1
+2018;0104;Arouca;64.9
+2018;0105;Aveiro;407.6
+2018;0106;Castelo de Paiva;136.8
+2018;0107;Espinho;1482.8
+2018;0108;Estarreja;241.7
+2018;0109;Santa Maria da Feira;631.8
+2018;0110;Ílhavo;523.7
+2018;0111;Mealhada;175.3
+2018;0112;Murtosa;141.1
+2018;0113;Oliveira de Azeméis;410.6
+2018;0114;Oliveira do Bairro;261.3
+2018;0115;Ovar;369.4
+2018;0116;São João da Madeira;2776.1
+2018;0117;Sever do Vouga;86.4
+2018;0118;Vagos;137.2
+2018;0119;Vale de Cambra;145
+2018;0201;Aljustrel;19.3
+2018;0202;Almodôvar;8.8
+2018;0203;Alvito;8.6
+2018;0204;Barrancos;9.4
+2018;0205;Beja;29.6
+2018;0206;Castro Verde;12.3
+2018;0207;Cuba;25.8
+2018;0208;Ferreira do Alentejo;11.8
+2018;0209;Mértola;4.9
+2018;0210;Moura;14.1
+2018;0211;Odemira;16.1
+2018;0212;Ourique;7.4
+2018;0213;Serpa;12.6
+2018;0214;Vidigueira;16.7
+2018;0301;Amares;224.4
+2018;0302;Barcelos;307.8
+2018;0303;Braga;1033
+2018;0304;Cabeceiras de Basto;64.7
+2018;0305;Celorico de Basto;98.7
+2018;0306;Esposende;362.4
+2018;0307;Fafe;221.8
+2018;0308;Guimarães;649.8
+2018;0309;Póvoa de Lanhoso;158.6
+2018;0310;Terras de Bouro;23.3
+2018;0311;Vieira do Minho;55.9
+2018;0312;Vila Nova de Famalicão;657.4
+2018;0313;Vila Verde;200.8
+2018;0314;Vizela;957.6
+2018;0401;Alfândega da Fé;13.9
+2018;0402;Bragança;29.7
+2018;0403;Carrazeda de Ansiães;20.1
+2018;0404;Freixo de Espada à Cinta;13.8
+2018;0405;Macedo de Cavaleiros;20.7
+2018;0406;Miranda do Douro;13.6
+2018;0407;Mirandela;33.1
+2018;0408;Mogadouro;11.3
+2018;0409;Torre de Moncorvo;13.3
+2018;0410;Vila Flor;23.1
+2018;0411;Vimioso;8.8
+2018;0412;Vinhais;11.5
+2018;0501;Belmonte;52.3
+2018;0502;Castelo Branco;36.8
+2018;0503;Covilhã;85.2
+2018;0504;Fundão;38.1
+2018;0505;Idanha-a-Nova;6.1
+2018;0506;Oleiros;10.4
+2018;0507;Penamacor;8.6
+2018;0508;Proença-a-Nova;18.4
+2018;0509;Sertã;33
+2018;0510;Vila de Rei;17
+2018;0511;Vila Velha de Ródão;9.8
+2018;0601;Arganil;33.6
+2018;0602;Cantanhede;88.2
+2018;0603;Coimbra;444.9
+2018;0604;Condeixa-a-Nova;120.8
+2018;0605;Figueira da Foz;155.5
+2018;0606;Góis;14.7
+2018;0607;Lousã;122.6
+2018;0608;Mira;97
+2018;0609;Miranda do Corvo;96.4
+2018;0610;Montemor-o-Velho;107.4
+2018;0611;Oliveira do Hospital;83.1
+2018;0612;Pampilhosa da Serra;10.3
+2018;0613;Penacova;62.2
+2018;0614;Penela;40.7
+2018;0615;Soure;65.9
+2018;0616;Tábua;56.1
+2018;0617;Vila Nova de Poiares;81
+2018;0701;Alandroal;9.5
+2018;0702;Arraiolos;9.8
+2018;0703;Borba;45.4
+2018;0704;Estremoz;25.2
+2018;0705;Évora;41.5
+2018;0706;Montemor-o-Novo;13
+2018;0707;Mora;9.7
+2018;0708;Mourão;8.6
+2018;0709;Portel;9.5
+2018;0710;Redondo;17.4
+2018;0711;Reguengos de Monsaraz;21.6
+2018;0712;Vendas Novas;50.4
+2018;0713;Viana do Alentejo;13.7
+2018;0714;Vila Viçosa;38.8
+2018;0801;Albufeira;310.3
+2018;0802;Alcoutim;4.5
+2018;0803;Aljezur;17.9
+2018;0804;Castro Marim;21.3
+2018;0805;Faro;331.9
+2018;0806;Lagoa;262.5
+2018;0807;Lagos;152
+2018;0808;Loulé;93.3
+2018;0809;Monchique;13.8
+2018;0810;Olhão;337.5
+2018;0811;Portimão;321.5
+2018;0812;São Brás de Alportel;71.3
+2018;0813;Silves;54.1
+2018;0814;Tavira;44.4
+2018;0815;Vila do Bispo;30.5
+2018;0816;Vila Real de Santo António;307.4
+2018;0901;Aguiar da Beira;26.2
+2018;0902;Almeida;11.8
+2018;0903;Celorico da Beira;27.2
+2018;0904;Figueira de Castelo Rodrigo;10.6
+2018;0905;Fornos de Algodres;34.4
+2018;0906;Gouveia;41.5
+2018;0907;Guarda;56.9
+2018;0908;Manteigas;24.9
+2018;0909;Mêda;16.2
+2018;0910;Pinhel;17.4
+2018;0911;Sabugal;13.8
+2018;0912;Seia;51.1
+2018;0913;Trancoso;23.8
+2018;0914;Vila Nova de Foz Côa;16.2
+2018;1001;Alcobaça;133.2
+2018;1002;Alvaiázere;39.5
+2018;1003;Ansião;67.1
+2018;1004;Batalha;148.4
+2018;1005;Bombarral;136.3
+2018;1006;Caldas da Rainha;197.7
+2018;1007;Castanheira de Pêra;41.3
+2018;1008;Figueiró dos Vinhos;31.2
+2018;1009;Leiria;224.8
+2018;1010;Marinha Grande;206
+2018;1011;Nazaré;180.2
+2018;1012;Óbidos;82.4
+2018;1013;Pedrógão Grande;26.9
+2018;1014;Peniche;341.8
+2018;1015;Pombal;81.9
+2018;1016;Porto de Mós;87.9
+2018;1101;Alenquer;142.4
+2018;1102;Arruda dos Vinhos;174.9
+2018;1103;Azambuja;80.9
+2018;1104;Cadaval;75.7
+2018;1105;Cascais;2184.7
+2018;1106;Lisboa;5550.7
+2018;1107;Loures;1202.2
+2018;1108;Lourinhã;174.3
+2018;1109;Mafra;285.6
+2018;1110;Oeiras;3757
+2018;1111;Sintra;1194.3
+2018;1112;Sobral de Monte Agraço;197.9
+2018;1113;Torres Vedras;199
+2018;1114;Vila Franca de Xira;430.7
+2018;1115;Amadora;7251.6
+2018;1116;Odivelas;5589.8
+2018;1201;Alter do Chão;8.8
+2018;1202;Arronches;9.3
+2018;1203;Avis;6.4
+2018;1204;Campo Maior;33.1
+2018;1205;Castelo de Vide;12
+2018;1206;Crato;8.4
+2018;1207;Elvas;33.5
+2018;1208;Fronteira;12.1
+2018;1209;Gavião;11.9
+2018;1210;Marvão;20.1
+2018;1211;Monforte;7.1
+2018;1212;Nisa;10.8
+2018;1213;Ponte de Sor;18.3
+2018;1214;Portalegre;51.1
+2018;1215;Sousel;15.9
+2018;1301;Amarante;174.4
+2018;1302;Baião;103.2
+2018;1303;Felgueiras;486.1
+2018;1304;Gondomar;1247.1
+2018;1305;Lousada;489.6
+2018;1306;Maia;1625.7
+2018;1307;Marco de Canaveses;246.5
+2018;1308;Matosinhos;2783.6
+2018;1309;Paços de Ferreira;784.4
+2018;1310;Paredes;537.8
+2018;1311;Penafiel;329
+2018;1312;Porto;5681.7
+2018;1313;Póvoa de Varzim;775.3
+2018;1314;Santo Tirso;499.7
+2018;1315;Valongo;1251.1
+2018;1316;Vila do Conde;538.4
+2018;1317;Vila Nova de Gaia;1797.7
+2018;1318;Trofa;533.8
+2018;1401;Abrantes;49.3
+2018;1402;Alcanena;99.4
+2018;1403;Almeirim;99.6
+2018;1404;Alpiarça;73
+2018;1405;Benavente;55.6
+2018;1406;Cartaxo;145.6
+2018;1407;Chamusca;11.7
+2018;1408;Constância;47.7
+2018;1409;Coruche;15.9
+2018;1410;Entroncamento;1446.6
+2018;1411;Ferreira do Zêzere;41.2
+2018;1412;Golegã;64.6
+2018;1413;Mação;16.1
+2018;1414;Rio Maior;76.3
+2018;1415;Salvaterra de Magos;87
+2018;1416;Santarém;105.9
+2018;1417;Sardoal;38.8
+2018;1418;Tomar;105
+2018;1419;Torres Novas;127.6
+2018;1420;Vila Nova da Barquinha;140.6
+2018;1421;Ourém;105.7
+2018;1501;Alcácer do Sal;7.7
+2018;1502;Alcochete;146
+2018;1503;Almada;2519.4
+2018;1504;Barreiro;2147.9
+2018;1505;Grândola;16.8
+2018;1506;Moita;1178
+2018;1507;Montijo;154.7
+2018;1508;Palmela;142.9
+2018;1509;Santiago do Cacém;26.3
+2018;1510;Seixal;1705.5
+2018;1511;Sesimbra;261.8
+2018;1512;Setúbal;532.5
+2018;1513;Sines;69.7
+2018;1601;Arcos de Valdevez;46.6
+2018;1602;Caminha;116.1
+2018;1603;Melgaço;33.9
+2018;1604;Monção;84.7
+2018;1605;Paredes de Coura;62.7
+2018;1606;Ponte da Barca;61.6
+2018;1607;Ponte de Lima;129.3
+2018;1608;Valença;115.4
+2018;1609;Viana do Castelo;268.6
+2018;1610;Vila Nova de Cerveira;81.3
+2018;1701;Alijó;36
+2018;1702;Boticas;16
+2018;1703;Chaves;64.3
+2018;1704;Mesão Frio;137.6
+2018;1705;Mondim de Basto;38.2
+2018;1706;Montalegre;11.7
+2018;1707;Murça;28.5
+2018;1708;Peso da Régua;157.9
+2018;1709;Ribeira de Pena;27.5
+2018;1710;Sabrosa;35.6
+2018;1711;Santa Marta de Penaguião;90.8
+2018;1712;Valpaços;27.4
+2018;1713;Vila Pouca de Aguiar;27.3
+2018;1714;Vila Real;131.7
+2018;1801;Armamar;49.1
+2018;1802;Carregal do Sal;78.3
+2018;1803;Castro Daire;36.8
+2018;1804;Cinfães;76.1
+2018;1805;Lamego;149.4
+2018;1806;Mangualde;84
+2018;1807;Moimenta da Beira;42.7
+2018;1808;Mortágua;35.9
+2018;1809;Nelas;104.8
+2018;1810;Oliveira de Frades;65.6
+2018;1811;Penalva do Castelo;54.6
+2018;1812;Penedono;20.7
+2018;1813;Resende;83.3
+2018;1814;Santa Comba Dão;95.5
+2018;1815;São João da Pesqueira;26.2
+2018;1816;São Pedro do Sul;43.6
+2018;1817;Sátão;55
+2018;1818;Sernancelhe;24.2
+2018;1819;Tabuaço;38
+2018;1820;Tarouca;73.2
+2018;1821;Tondela;70.5
+2018;1822;Vila Nova de Paiva;26.8
+2018;1823;Viseu;195.1
+2018;1824;Vouzela;49.3
+2018;3101;Calheta;96.2
+2018;3102;Câmara de Lobos;617
+2018;3103;Funchal;1390.2
+2018;3104;Machico;289.5
+2018;3105;Ponta do Sol;179.2
+2018;3106;Porto Moniz;30.1
+2018;3107;Ribeira Brava;192.6
+2018;3108;Santa Cruz;512.2
+2018;3109;Santana;70
+2018;3110;São Vicente;61.9
+2018;3201;Porto Santo;121
+2018;4101;Vila do Porto;55.7
+2018;4201;Lagoa;310
+2018;4202;Nordeste;44.6
+2018;4203;Ponta Delgada;290.1
+2018;4204;Povoação;55
+2018;4205;Ribeira Grande;174.5
+2018;4206;Vila Franca do Campo;134
+2018;4301;Angra do Heroísmo;142.6
+2018;4302;Vila da Praia da Vitória;121.9
+2018;4401;Santa Cruz da Graciosa;67.9
+2018;4501;Calheta;27.6
+2018;4502;Velas;43
+2018;4601;Lajes do Pico;28.2
+2018;4602;Madalena;42.2
+2018;4603;São Roque do Pico;22.7
+2018;4701;Horta;83
+2018;4801;Lajes das Flores;20.3
+2018;4802;Santa Cruz das Flores;28.9
+2018;4901;Corvo;22.6
+2019;0101;Águeda;137.8
+2019;0102;Albergaria-a-Velha;156.4
+2019;0103;Anadia;127.1
+2019;0104;Arouca;64.7
+2019;0105;Aveiro;412.8
+2019;0106;Castelo de Paiva;136.2
+2019;0107;Espinho;1484.6
+2019;0108;Estarreja;242.9
+2019;0109;Santa Maria da Feira;633.2
+2019;0110;Ílhavo;528.6
+2019;0111;Mealhada;175.2
+2019;0112;Murtosa;142.7
+2019;0113;Oliveira de Azeméis;410.5
+2019;0114;Oliveira do Bairro;264.4
+2019;0115;Ovar;371.5
+2019;0116;São João da Madeira;2800.6
+2019;0117;Sever do Vouga;86
+2019;0118;Vagos;138.2
+2019;0119;Vale de Cambra;144.7
+2019;0201;Aljustrel;19.3
+2019;0202;Almodôvar;8.7
+2019;0203;Alvito;8.5
+2019;0204;Barrancos;9.2
+2019;0205;Beja;29.6
+2019;0206;Castro Verde;12.3
+2019;0207;Cuba;25.6
+2019;0208;Ferreira do Alentejo;11.8
+2019;0209;Mértola;4.9
+2019;0210;Moura;13.9
+2019;0211;Odemira;16.8
+2019;0212;Ourique;7.4
+2019;0213;Serpa;12.5
+2019;0214;Vidigueira;16.6
+2019;0301;Amares;225.4
+2019;0302;Barcelos;308.6
+2019;0303;Braga;1050.6
+2019;0304;Cabeceiras de Basto;64.6
+2019;0305;Celorico de Basto;97.8
+2019;0306;Esposende;365.3
+2019;0307;Fafe;221.7
+2019;0308;Guimarães;651.7
+2019;0309;Póvoa de Lanhoso;159.5
+2019;0310;Terras de Bouro;23.1
+2019;0311;Vieira do Minho;55.7
+2019;0312;Vila Nova de Famalicão;660.7
+2019;0313;Vila Verde;201.2
+2019;0314;Vizela;960.9
+2019;0401;Alfândega da Fé;13.8
+2019;0402;Bragança;29.8
+2019;0403;Carrazeda de Ansiães;20.1
+2019;0404;Freixo de Espada à Cinta;13.7
+2019;0405;Macedo de Cavaleiros;20.6
+2019;0406;Miranda do Douro;13.5
+2019;0407;Mirandela;32.9
+2019;0408;Mogadouro;11.2
+2019;0409;Torre de Moncorvo;13.1
+2019;0410;Vila Flor;23
+2019;0411;Vimioso;8.8
+2019;0412;Vinhais;11.3
+2019;0501;Belmonte;51.9
+2019;0502;Castelo Branco;36.7
+2019;0503;Covilhã;84.8
+2019;0504;Fundão;38
+2019;0505;Idanha-a-Nova;6
+2019;0506;Oleiros;10.3
+2019;0507;Penamacor;8.5
+2019;0508;Proença-a-Nova;18.2
+2019;0509;Sertã;32.9
+2019;0510;Vila de Rei;16.9
+2019;0511;Vila Velha de Ródão;9.8
+2019;0601;Arganil;33.4
+2019;0602;Cantanhede;88.1
+2019;0603;Coimbra;447.3
+2019;0604;Condeixa-a-Nova;121
+2019;0605;Figueira da Foz;155.5
+2019;0606;Góis;14.6
+2019;0607;Lousã;122.4
+2019;0608;Mira;97.4
+2019;0609;Miranda do Corvo;95.7
+2019;0610;Montemor-o-Velho;107.1
+2019;0611;Oliveira do Hospital;83
+2019;0612;Pampilhosa da Serra;10.4
+2019;0613;Penacova;61.4
+2019;0614;Penela;40.5
+2019;0615;Soure;65.3
+2019;0616;Tábua;55.8
+2019;0617;Vila Nova de Poiares;80.7
+2019;0701;Alandroal;9.4
+2019;0702;Arraiolos;9.7
+2019;0703;Borba;44.8
+2019;0704;Estremoz;24.9
+2019;0705;Évora;41.5
+2019;0706;Montemor-o-Novo;12.9
+2019;0707;Mora;9.6
+2019;0708;Mourão;8.5
+2019;0709;Portel;9.5
+2019;0710;Redondo;17.3
+2019;0711;Reguengos de Monsaraz;21.4
+2019;0712;Vendas Novas;50.4
+2019;0713;Viana do Alentejo;13.7
+2019;0714;Vila Viçosa;38.3
+2019;0801;Albufeira;316.1
+2019;0802;Alcoutim;4.5
+2019;0803;Aljezur;18.3
+2019;0804;Castro Marim;21.4
+2019;0805;Faro;335.8
+2019;0806;Lagoa;265.5
+2019;0807;Lagos;155
+2019;0808;Loulé;94.4
+2019;0809;Monchique;13.8
+2019;0810;Olhão;339.4
+2019;0811;Portimão;327.2
+2019;0812;São Brás de Alportel;72.4
+2019;0813;Silves;54.8
+2019;0814;Tavira;45.1
+2019;0815;Vila do Bispo;31.2
+2019;0816;Vila Real de Santo António;308.7
+2019;0901;Aguiar da Beira;26
+2019;0902;Almeida;11.5
+2019;0903;Celorico da Beira;26.9
+2019;0904;Figueira de Castelo Rodrigo;10.4
+2019;0905;Fornos de Algodres;33.9
+2019;0906;Gouveia;41
+2019;0907;Guarda;56.8
+2019;0908;Manteigas;24.7
+2019;0909;Mêda;16.2
+2019;0910;Pinhel;17.2
+2019;0911;Sabugal;13.8
+2019;0912;Seia;50.5
+2019;0913;Trancoso;23.5
+2019;0914;Vila Nova de Foz Côa;16
+2019;1001;Alcobaça;133.7
+2019;1002;Alvaiázere;39.1
+2019;1003;Ansião;66.6
+2019;1004;Batalha;149.3
+2019;1005;Bombarral;136.4
+2019;1006;Caldas da Rainha;198.9
+2019;1007;Castanheira de Pêra;40.7
+2019;1008;Figueiró dos Vinhos;30.9
+2019;1009;Leiria;226.7
+2019;1010;Marinha Grande;207.4
+2019;1011;Nazaré;180.9
+2019;1012;Óbidos;82.7
+2019;1013;Pedrógão Grande;26.6
+2019;1014;Peniche;341.9
+2019;1015;Pombal;81.7
+2019;1016;Porto de Mós;87.9
+2019;1101;Alenquer;143.8
+2019;1102;Arruda dos Vinhos;177
+2019;1103;Azambuja;81.3
+2019;1104;Cadaval;75.6
+2019;1105;Cascais;2206.2
+2019;1106;Lisboa;5613
+2019;1107;Loures;1210
+2019;1108;Lourinhã;175.6
+2019;1109;Mafra;290.8
+2019;1110;Oeiras;3779.8
+2019;1111;Sintra;1203.7
+2019;1112;Sobral de Monte Agraço;199.5
+2019;1113;Torres Vedras;201.1
+2019;1114;Vila Franca de Xira;433.1
+2019;1115;Amadora;7292.4
+2019;1116;Odivelas;5631.8
+2019;1201;Alter do Chão;8.6
+2019;1202;Arronches;9.1
+2019;1203;Avis;6.3
+2019;1204;Campo Maior;33
+2019;1205;Castelo de Vide;11.9
+2019;1206;Crato;8.2
+2019;1207;Elvas;33.2
+2019;1208;Fronteira;11.9
+2019;1209;Gavião;11.6
+2019;1210;Marvão;19.8
+2019;1211;Monforte;7.1
+2019;1212;Nisa;10.6
+2019;1213;Ponte de Sor;18.2
+2019;1214;Portalegre;50.6
+2019;1215;Sousel;15.7
+2019;1301;Amarante;173.6
+2019;1302;Baião;102.1
+2019;1303;Felgueiras;485.6
+2019;1304;Gondomar;1249
+2019;1305;Lousada;491.2
+2019;1306;Maia;1630.9
+2019;1307;Marco de Canaveses;245.5
+2019;1308;Matosinhos;2792.4
+2019;1309;Paços de Ferreira;785.5
+2019;1310;Paredes;538
+2019;1311;Penafiel;328.8
+2019;1312;Porto;5721.9
+2019;1313;Póvoa de Varzim;781.5
+2019;1314;Santo Tirso;498.6
+2019;1315;Valongo;1256.9
+2019;1316;Vila do Conde;541.5
+2019;1317;Vila Nova de Gaia;1808.5
+2019;1318;Trofa;535.4
+2019;1401;Abrantes;48.9
+2019;1402;Alcanena;98.7
+2019;1403;Almeirim;99.4
+2019;1404;Alpiarça;72.4
+2019;1405;Benavente;55.9
+2019;1406;Cartaxo;145.3
+2019;1407;Chamusca;11.6
+2019;1408;Constância;47.5
+2019;1409;Coruche;15.8
+2019;1410;Entroncamento;1455.6
+2019;1411;Ferreira do Zêzere;41
+2019;1412;Golegã;63.9
+2019;1413;Mação;16
+2019;1414;Rio Maior;76.9
+2019;1415;Salvaterra de Magos;87.1
+2019;1416;Santarém;106
+2019;1417;Sardoal;38.5
+2019;1418;Tomar;104.4
+2019;1419;Torres Novas;127
+2019;1420;Vila Nova da Barquinha;140.2
+2019;1421;Ourém;106.2
+2019;1501;Alcácer do Sal;7.6
+2019;1502;Alcochete;147.9
+2019;1503;Almada;2539.7
+2019;1504;Barreiro;2165.3
+2019;1505;Grândola;16.8
+2019;1506;Moita;1184.2
+2019;1507;Montijo;157.5
+2019;1508;Palmela;144.8
+2019;1509;Santiago do Cacém;26.3
+2019;1510;Seixal;1721.3
+2019;1511;Sesimbra;263.8
+2019;1512;Setúbal;536.6
+2019;1513;Sines;69.9
+2019;1601;Arcos de Valdevez;46.6
+2019;1602;Caminha;116
+2019;1603;Melgaço;33.5
+2019;1604;Monção;84.6
+2019;1605;Paredes de Coura;62.9
+2019;1606;Ponte da Barca;61.4
+2019;1607;Ponte de Lima;128.9
+2019;1608;Valença;116
+2019;1609;Viana do Castelo;269
+2019;1610;Vila Nova de Cerveira;82.1
+2019;1701;Alijó;35.6
+2019;1702;Boticas;15.8
+2019;1703;Chaves;63.9
+2019;1704;Mesão Frio;134.3
+2019;1705;Mondim de Basto;37.7
+2019;1706;Montalegre;11.6
+2019;1707;Murça;28.2
+2019;1708;Peso da Régua;155.7
+2019;1709;Ribeira de Pena;27.4
+2019;1710;Sabrosa;35.3
+2019;1711;Santa Marta de Penaguião;89
+2019;1712;Valpaços;27.1
+2019;1713;Vila Pouca de Aguiar;27.2
+2019;1714;Vila Real;131.7
+2019;1801;Armamar;48.8
+2019;1802;Carregal do Sal;78.1
+2019;1803;Castro Daire;36.5
+2019;1804;Cinfães;75.1
+2019;1805;Lamego;148.5
+2019;1806;Mangualde;83.7
+2019;1807;Moimenta da Beira;42.6
+2019;1808;Mortágua;35.9
+2019;1809;Nelas;104.5
+2019;1810;Oliveira de Frades;65.8
+2019;1811;Penalva do Castelo;54.5
+2019;1812;Penedono;20.7
+2019;1813;Resende;82.4
+2019;1814;Santa Comba Dão;95.2
+2019;1815;São João da Pesqueira;25.9
+2019;1816;São Pedro do Sul;43.5
+2019;1817;Sátão;54.6
+2019;1818;Sernancelhe;24.6
+2019;1819;Tabuaço;37.3
+2019;1820;Tarouca;73.1
+2019;1821;Tondela;70.2
+2019;1822;Vila Nova de Paiva;26.6
+2019;1823;Viseu;196.5
+2019;1824;Vouzela;49.1
+2019;3101;Calheta;96.9
+2019;3102;Câmara de Lobos;615.5
+2019;3103;Funchal;1390.3
+2019;3104;Machico;287.7
+2019;3105;Ponta do Sol;181.2
+2019;3106;Porto Moniz;30.4
+2019;3107;Ribeira Brava;194.8
+2019;3108;Santa Cruz;514.8
+2019;3109;Santana;69.8
+2019;3110;São Vicente;61.6
+2019;3201;Porto Santo;120.8
+2019;4101;Vila do Porto;55.5
+2019;4201;Lagoa;309.5
+2019;4202;Nordeste;44
+2019;4203;Ponta Delgada;289.7
+2019;4204;Povoação;54.9
+2019;4205;Ribeira Grande;174.3
+2019;4206;Vila Franca do Campo;133
+2019;4301;Angra do Heroísmo;142
+2019;4302;Vila da Praia da Vitória;121.1
+2019;4401;Santa Cruz da Graciosa;67.7
+2019;4501;Calheta;27.5
+2019;4502;Velas;42.4
+2019;4601;Lajes do Pico;28.1
+2019;4602;Madalena;42.7
+2019;4603;São Roque do Pico;22.6
+2019;4701;Horta;82.9
+2019;4801;Lajes das Flores;20.2
+2019;4802;Santa Cruz das Flores;28.5
+2019;4901;Corvo;22.2

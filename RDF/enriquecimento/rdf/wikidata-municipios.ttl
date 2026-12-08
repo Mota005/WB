@@ -1,0 +1,2283 @@
+# Municípios portugueses na Wikidata (RDF obtido diretamente da Wikidata, sem conversão)
+# Fonte: Wikidata Query Service, https://query.wikidata.org/sparql
+# Consultas: CONSTRUCT em wikidata-construct.rq (municípios wd:Q13217644 com código do INE, P6324)
+#            e tipo das unidades P131 (distrito Q3032141 / região autónoma Q2914565)
+# Obtido em 2026-12-07; licença dos dados: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix wdt: <http://www.wikidata.org/prop/direct/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <http://schema.org/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+
+<https://pt.wikipedia.org/wiki/%C3%81gueda> schema:about wd:Q249906 .
+<https://pt.wikipedia.org/wiki/%C3%89vora> schema:about wd:Q179948 .
+<https://pt.wikipedia.org/wiki/%C3%8Dlhavo> schema:about wd:Q291745 .
+<https://pt.wikipedia.org/wiki/%C3%93bidos> schema:about wd:Q275862 .
+<https://pt.wikipedia.org/wiki/Abrantes> schema:about wd:Q331191 .
+<https://pt.wikipedia.org/wiki/Aguiar_da_Beira> schema:about wd:Q175373 .
+<https://pt.wikipedia.org/wiki/Alandroal> schema:about wd:Q726910 .
+<https://pt.wikipedia.org/wiki/Albergaria-a-Velha> schema:about wd:Q1870321 .
+<https://pt.wikipedia.org/wiki/Albufeira> schema:about wd:Q373813 .
+<https://pt.wikipedia.org/wiki/Alc%C3%A1cer_do_Sal> schema:about wd:Q850697 .
+<https://pt.wikipedia.org/wiki/Alcanena> schema:about wd:Q986107 .
+<https://pt.wikipedia.org/wiki/Alcoba%C3%A7a_(Portugal)> schema:about wd:Q651997 .
+<https://pt.wikipedia.org/wiki/Alcochete> schema:about wd:Q605319 .
+<https://pt.wikipedia.org/wiki/Alcoutim> schema:about wd:Q1000041 .
+<https://pt.wikipedia.org/wiki/Alenquer_(Portugal)> schema:about wd:Q988830 .
+<https://pt.wikipedia.org/wiki/Alf%C3%A2ndega_da_F%C3%A9> schema:about wd:Q551059 .
+<https://pt.wikipedia.org/wiki/Alij%C3%B3> schema:about wd:Q712064 .
+<https://pt.wikipedia.org/wiki/Aljezur> schema:about wd:Q986095 .
+<https://pt.wikipedia.org/wiki/Aljustrel> schema:about wd:Q939511 .
+<https://pt.wikipedia.org/wiki/Almada> schema:about wd:Q328015 .
+<https://pt.wikipedia.org/wiki/Almeida_(munic%C3%ADpio)> schema:about wd:Q617889 .
+<https://pt.wikipedia.org/wiki/Almeirim_(Portugal)> schema:about wd:Q841235 .
+<https://pt.wikipedia.org/wiki/Almod%C3%B4var> schema:about wd:Q936943 .
+<https://pt.wikipedia.org/wiki/Alpiar%C3%A7a> schema:about wd:Q999923 .
+<https://pt.wikipedia.org/wiki/Alter_do_Ch%C3%A3o> schema:about wd:Q438263 .
+<https://pt.wikipedia.org/wiki/Alvai%C3%A1zere> schema:about wd:Q448229 .
+<https://pt.wikipedia.org/wiki/Alvito> schema:about wd:Q449526 .
+<https://pt.wikipedia.org/wiki/Amadora> schema:about wd:Q189166 .
+<https://pt.wikipedia.org/wiki/Amarante_(Portugal)> schema:about wd:Q454875 .
+<https://pt.wikipedia.org/wiki/Amares> schema:about wd:Q455012 .
+<https://pt.wikipedia.org/wiki/Anadia_(Portugal)> schema:about wd:Q395919 .
+<https://pt.wikipedia.org/wiki/Angra_do_Hero%C3%ADsmo> schema:about wd:Q193677 .
+<https://pt.wikipedia.org/wiki/Ansi%C3%A3o> schema:about wd:Q569929 .
+<https://pt.wikipedia.org/wiki/Arcos_de_Valdevez> schema:about wd:Q490302 .
+<https://pt.wikipedia.org/wiki/Arganil> schema:about wd:Q426953 .
+<https://pt.wikipedia.org/wiki/Armamar> schema:about wd:Q558610 .
+<https://pt.wikipedia.org/wiki/Arouca> schema:about wd:Q565302 .
+<https://pt.wikipedia.org/wiki/Arraiolos> schema:about wd:Q699141 .
+<https://pt.wikipedia.org/wiki/Arronches> schema:about wd:Q700311 .
+<https://pt.wikipedia.org/wiki/Arruda_dos_Vinhos> schema:about wd:Q703854 .
+<https://pt.wikipedia.org/wiki/Aveiro> schema:about wd:Q485581 .
+<https://pt.wikipedia.org/wiki/Avis> schema:about wd:Q791134 .
+<https://pt.wikipedia.org/wiki/Azambuja> schema:about wd:Q634164 .
+<https://pt.wikipedia.org/wiki/Bai%C3%A3o_(Portugal)> schema:about wd:Q804064 .
+<https://pt.wikipedia.org/wiki/Barcelos> schema:about wd:Q213242 .
+<https://pt.wikipedia.org/wiki/Barrancos> schema:about wd:Q368867 .
+<https://pt.wikipedia.org/wiki/Barreiro> schema:about wd:Q217394 .
+<https://pt.wikipedia.org/wiki/Batalha_(Portugal)> schema:about wd:Q810715 .
+<https://pt.wikipedia.org/wiki/Beja> schema:about wd:Q213251 .
+<https://pt.wikipedia.org/wiki/Belmonte_(Portugal)> schema:about wd:Q816115 .
+<https://pt.wikipedia.org/wiki/Benavente> schema:about wd:Q571140 .
+<https://pt.wikipedia.org/wiki/Bombarral> schema:about wd:Q891820 .
+<https://pt.wikipedia.org/wiki/Borba_(Portugal)> schema:about wd:Q893339 .
+<https://pt.wikipedia.org/wiki/Boticas> schema:about wd:Q894746 .
+<https://pt.wikipedia.org/wiki/Braga> schema:about wd:Q83247 .
+<https://pt.wikipedia.org/wiki/Bragan%C3%A7a_(Portugal)> schema:about wd:Q768261 .
+<https://pt.wikipedia.org/wiki/C%C3%A2mara_de_Lobos> schema:about wd:Q623736 .
+<https://pt.wikipedia.org/wiki/Cabeceiras_de_Basto> schema:about wd:Q551048 .
+<https://pt.wikipedia.org/wiki/Cadaval> schema:about wd:Q33661928 .
+<https://pt.wikipedia.org/wiki/Caldas_da_Rainha> schema:about wd:Q275689 .
+<https://pt.wikipedia.org/wiki/Calheta_(A%C3%A7ores)> schema:about wd:Q1019047 .
+<https://pt.wikipedia.org/wiki/Calheta_(Madeira)> schema:about wd:Q757078 .
+<https://pt.wikipedia.org/wiki/Caminha> schema:about wd:Q1029544 .
+<https://pt.wikipedia.org/wiki/Campo_Maior_(Portugal)> schema:about wd:Q995297 .
+<https://pt.wikipedia.org/wiki/Cantanhede_(Portugal)> schema:about wd:Q426945 .
+<https://pt.wikipedia.org/wiki/Carrazeda_de_Ansi%C3%A3es> schema:about wd:Q551666 .
+<https://pt.wikipedia.org/wiki/Carregal_do_Sal> schema:about wd:Q796938 .
+<https://pt.wikipedia.org/wiki/Cartaxo> schema:about wd:Q841304 .
+<https://pt.wikipedia.org/wiki/Cascais> schema:about wd:Q273059 .
+<https://pt.wikipedia.org/wiki/Castanheira_de_Pera> schema:about wd:Q1013140 .
+<https://pt.wikipedia.org/wiki/Castelo_Branco> schema:about wd:Q373720 .
+<https://pt.wikipedia.org/wiki/Castelo_de_Paiva> schema:about wd:Q397379 .
+<https://pt.wikipedia.org/wiki/Castelo_de_Vide> schema:about wd:Q1000037 .
+<https://pt.wikipedia.org/wiki/Castro_Daire> schema:about wd:Q861199 .
+<https://pt.wikipedia.org/wiki/Castro_Marim> schema:about wd:Q986079 .
+<https://pt.wikipedia.org/wiki/Castro_Verde> schema:about wd:Q551696 .
+<https://pt.wikipedia.org/wiki/Celorico_da_Beira> schema:about wd:Q523596 .
+<https://pt.wikipedia.org/wiki/Celorico_de_Basto> schema:about wd:Q551653 .
+<https://pt.wikipedia.org/wiki/Chamusca> schema:about wd:Q1000093 .
+<https://pt.wikipedia.org/wiki/Chaves_(Portugal)> schema:about wd:Q504580 .
+<https://pt.wikipedia.org/wiki/Cinf%C3%A3es> schema:about wd:Q861464 .
+<https://pt.wikipedia.org/wiki/Coimbra> schema:about wd:Q45412 .
+<https://pt.wikipedia.org/wiki/Condeixa-a-Nova> schema:about wd:Q138830 .
+<https://pt.wikipedia.org/wiki/Const%C3%A2ncia_(Portugal)> schema:about wd:Q1003157 .
+<https://pt.wikipedia.org/wiki/Coruche> schema:about wd:Q1000052 .
+<https://pt.wikipedia.org/wiki/Covilh%C3%A3> schema:about wd:Q849026 .
+<https://pt.wikipedia.org/wiki/Crato_(Portugal)> schema:about wd:Q1005138 .
+<https://pt.wikipedia.org/wiki/Cuba_(Portugal)> schema:about wd:Q552580 .
+<https://pt.wikipedia.org/wiki/Elvas> schema:about wd:Q243849 .
+<https://pt.wikipedia.org/wiki/Entroncamento> schema:about wd:Q990422 .
+<https://pt.wikipedia.org/wiki/Espinho_(Portugal)> schema:about wd:Q13225053 .
+<https://pt.wikipedia.org/wiki/Esposende> schema:about wd:Q552011 .
+<https://pt.wikipedia.org/wiki/Estarreja> schema:about wd:Q381337 .
+<https://pt.wikipedia.org/wiki/Estremoz> schema:about wd:Q625157 .
+<https://pt.wikipedia.org/wiki/Fafe> schema:about wd:Q551080 .
+<https://pt.wikipedia.org/wiki/Faro> schema:about wd:Q159457 .
+<https://pt.wikipedia.org/wiki/Felgueiras> schema:about wd:Q936904 .
+<https://pt.wikipedia.org/wiki/Ferreira_do_Alentejo> schema:about wd:Q552015 .
+<https://pt.wikipedia.org/wiki/Ferreira_do_Z%C3%AAzere> schema:about wd:Q995202 .
+<https://pt.wikipedia.org/wiki/Figueir%C3%B3_dos_Vinhos> schema:about wd:Q679642 .
+<https://pt.wikipedia.org/wiki/Figueira_da_Foz> schema:about wd:Q428459 .
+<https://pt.wikipedia.org/wiki/Figueira_de_Castelo_Rodrigo> schema:about wd:Q644782 .
+<https://pt.wikipedia.org/wiki/Fornos_de_Algodres> schema:about wd:Q641715 .
+<https://pt.wikipedia.org/wiki/Freixo_de_Espada_%C3%A0_Cinta> schema:about wd:Q551684 .
+<https://pt.wikipedia.org/wiki/Fronteira_(Portugal)> schema:about wd:Q647467 .
+<https://pt.wikipedia.org/wiki/Funchal> schema:about wd:Q25444 .
+<https://pt.wikipedia.org/wiki/Fund%C3%A3o_(Portugal)> schema:about wd:Q1024927 .
+<https://pt.wikipedia.org/wiki/G%C3%B3is> schema:about wd:Q425410 .
+<https://pt.wikipedia.org/wiki/Gavi%C3%A3o_(Portugal)> schema:about wd:Q1005090 .
+<https://pt.wikipedia.org/wiki/Goleg%C3%A3> schema:about wd:Q1012522 .
+<https://pt.wikipedia.org/wiki/Gondomar> schema:about wd:Q983483 .
+<https://pt.wikipedia.org/wiki/Gouveia_(Portugal)> schema:about wd:Q599317 .
+<https://pt.wikipedia.org/wiki/Gr%C3%A2ndola> schema:about wd:Q986019 .
+<https://pt.wikipedia.org/wiki/Guarda> schema:about wd:Q750594 .
+<https://pt.wikipedia.org/wiki/Guimar%C3%A3es> schema:about wd:Q170903 .
+<https://pt.wikipedia.org/wiki/Horta> schema:about wd:Q990385 .
+<https://pt.wikipedia.org/wiki/Idanha-a-Nova> schema:about wd:Q999446 .
+<https://pt.wikipedia.org/wiki/Lagoa_(A%C3%A7ores)> schema:about wd:Q564759 .
+<https://pt.wikipedia.org/wiki/Lagoa_(Algarve)> schema:about wd:Q985519 .
+<https://pt.wikipedia.org/wiki/Lagos_(Portugal)> schema:about wd:Q732548 .
+<https://pt.wikipedia.org/wiki/Lajes_das_Flores> schema:about wd:Q1021452 .
+<https://pt.wikipedia.org/wiki/Lajes_do_Pico> schema:about wd:Q1019053 .
+<https://pt.wikipedia.org/wiki/Lamego> schema:about wd:Q117591 .
+<https://pt.wikipedia.org/wiki/Leiria> schema:about wd:Q206933 .
+<https://pt.wikipedia.org/wiki/Loul%C3%A9> schema:about wd:Q586722 .
+<https://pt.wikipedia.org/wiki/Loures> schema:about wd:Q917535 .
+<https://pt.wikipedia.org/wiki/Lourinh%C3%A3> schema:about wd:Q986017 .
+<https://pt.wikipedia.org/wiki/Lous%C3%A3> schema:about wd:Q1006413 .
+<https://pt.wikipedia.org/wiki/Lousada> schema:about wd:Q986741 .
+<https://pt.wikipedia.org/wiki/M%C3%A9rtola> schema:about wd:Q551056 .
+<https://pt.wikipedia.org/wiki/M%C3%AAda> schema:about wd:Q990335 .
+<https://pt.wikipedia.org/wiki/Ma%C3%A7%C3%A3o> schema:about wd:Q1012723 .
+<https://pt.wikipedia.org/wiki/Macedo_de_Cavaleiros> schema:about wd:Q551693 .
+<https://pt.wikipedia.org/wiki/Machico> schema:about wd:Q693243 .
+<https://pt.wikipedia.org/wiki/Madalena_(A%C3%A7ores)> schema:about wd:Q1002565 .
+<https://pt.wikipedia.org/wiki/Mafra_(Portugal)> schema:about wd:Q986419 .
+<https://pt.wikipedia.org/wiki/Maia> schema:about wd:Q990403 .
+<https://pt.wikipedia.org/wiki/Mangualde> schema:about wd:Q597789 .
+<https://pt.wikipedia.org/wiki/Manteigas> schema:about wd:Q986093 .
+<https://pt.wikipedia.org/wiki/Marco_de_Canaveses> schema:about wd:Q188050 .
+<https://pt.wikipedia.org/wiki/Marinha_Grande> schema:about wd:Q289852 .
+<https://pt.wikipedia.org/wiki/Marv%C3%A3o> schema:about wd:Q988863 .
+<https://pt.wikipedia.org/wiki/Matosinhos> schema:about wd:Q841299 .
+<https://pt.wikipedia.org/wiki/Mealhada> schema:about wd:Q381340 .
+<https://pt.wikipedia.org/wiki/Melga%C3%A7o_(Portugal)> schema:about wd:Q491888 .
+<https://pt.wikipedia.org/wiki/Mes%C3%A3o_Frio> schema:about wd:Q1006385 .
+<https://pt.wikipedia.org/wiki/Mira_(Portugal)> schema:about wd:Q1006418 .
+<https://pt.wikipedia.org/wiki/Miranda_do_Corvo> schema:about wd:Q370187 .
+<https://pt.wikipedia.org/wiki/Miranda_do_Douro> schema:about wd:Q373475 .
+<https://pt.wikipedia.org/wiki/Mirandela> schema:about wd:Q551502 .
+<https://pt.wikipedia.org/wiki/Mogadouro> schema:about wd:Q551680 .
+<https://pt.wikipedia.org/wiki/Moimenta_da_Beira> schema:about wd:Q862822 .
+<https://pt.wikipedia.org/wiki/Moita> schema:about wd:Q933912 .
+<https://pt.wikipedia.org/wiki/Mon%C3%A7%C3%A3o_(Portugal)> schema:about wd:Q425738 .
+<https://pt.wikipedia.org/wiki/Monchique> schema:about wd:Q957663 .
+<https://pt.wikipedia.org/wiki/Mondim_de_Basto> schema:about wd:Q932771 .
+<https://pt.wikipedia.org/wiki/Monforte> schema:about wd:Q769062 .
+<https://pt.wikipedia.org/wiki/Montalegre> schema:about wd:Q757860 .
+<https://pt.wikipedia.org/wiki/Montemor-o-Novo> schema:about wd:Q538407 .
+<https://pt.wikipedia.org/wiki/Montemor-o-Velho> schema:about wd:Q45815 .
+<https://pt.wikipedia.org/wiki/Montijo> schema:about wd:Q826511 .
+<https://pt.wikipedia.org/wiki/Mora_(Portugal)> schema:about wd:Q174800 .
+<https://pt.wikipedia.org/wiki/Mort%C3%A1gua> schema:about wd:Q861592 .
+<https://pt.wikipedia.org/wiki/Mour%C3%A3o> schema:about wd:Q1005121 .
+<https://pt.wikipedia.org/wiki/Moura> schema:about wd:Q551662 .
+<https://pt.wikipedia.org/wiki/Mur%C3%A7a> schema:about wd:Q513049 .
+<https://pt.wikipedia.org/wiki/Murtosa> schema:about wd:Q2142313 .
+<https://pt.wikipedia.org/wiki/Nazar%C3%A9_(Portugal)> schema:about wd:Q497179 .
+<https://pt.wikipedia.org/wiki/Nelas> schema:about wd:Q687790 .
+<https://pt.wikipedia.org/wiki/Nisa> schema:about wd:Q1013628 .
+<https://pt.wikipedia.org/wiki/Nordeste_(A%C3%A7ores)> schema:about wd:Q564762 .
+<https://pt.wikipedia.org/wiki/Odemira> schema:about wd:Q551669 .
+<https://pt.wikipedia.org/wiki/Odivelas> schema:about wd:Q850837 .
+<https://pt.wikipedia.org/wiki/Oeiras_(Portugal)> schema:about wd:Q926700 .
+<https://pt.wikipedia.org/wiki/Oleiros> schema:about wd:Q1012719 .
+<https://pt.wikipedia.org/wiki/Olh%C3%A3o> schema:about wd:Q740845 .
+<https://pt.wikipedia.org/wiki/Oliveira_de_Azem%C3%A9is> schema:about wd:Q405252 .
+<https://pt.wikipedia.org/wiki/Oliveira_de_Frades> schema:about wd:Q861584 .
+<https://pt.wikipedia.org/wiki/Oliveira_do_Bairro> schema:about wd:Q405241 .
+<https://pt.wikipedia.org/wiki/Oliveira_do_Hospital> schema:about wd:Q990381 .
+<https://pt.wikipedia.org/wiki/Our%C3%A9m_(Portugal)> schema:about wd:Q771546 .
+<https://pt.wikipedia.org/wiki/Ourique> schema:about wd:Q519052 .
+<https://pt.wikipedia.org/wiki/Ovar> schema:about wd:Q404261 .
+<https://pt.wikipedia.org/wiki/P%C3%B3voa_de_Lanhoso> schema:about wd:Q551689 .
+<https://pt.wikipedia.org/wiki/P%C3%B3voa_de_Varzim> schema:about wd:Q200459 .
+<https://pt.wikipedia.org/wiki/Pa%C3%A7os_de_Ferreira> schema:about wd:Q946398 .
+<https://pt.wikipedia.org/wiki/Palmela> schema:about wd:Q850855 .
+<https://pt.wikipedia.org/wiki/Pampilhosa_da_Serra> schema:about wd:Q1000099 .
+<https://pt.wikipedia.org/wiki/Paredes> schema:about wd:Q631788 .
+<https://pt.wikipedia.org/wiki/Paredes_de_Coura> schema:about wd:Q489105 .
+<https://pt.wikipedia.org/wiki/Pedr%C3%B3g%C3%A3o_Grande> schema:about wd:Q1013094 .
+<https://pt.wikipedia.org/wiki/Penacova> schema:about wd:Q1005038 .
+<https://pt.wikipedia.org/wiki/Penafiel> schema:about wd:Q984656 .
+<https://pt.wikipedia.org/wiki/Penalva_do_Castelo> schema:about wd:Q780374 .
+<https://pt.wikipedia.org/wiki/Penamacor> schema:about wd:Q995183 .
+<https://pt.wikipedia.org/wiki/Penedono> schema:about wd:Q861589 .
+<https://pt.wikipedia.org/wiki/Penela> schema:about wd:Q576924 .
+<https://pt.wikipedia.org/wiki/Peniche> schema:about wd:Q941967 .
+<https://pt.wikipedia.org/wiki/Peso_da_R%C3%A9gua> schema:about wd:Q757858 .
+<https://pt.wikipedia.org/wiki/Pinhel> schema:about wd:Q917335 .
+<https://pt.wikipedia.org/wiki/Pombal_(Portugal)> schema:about wd:Q966825 .
+<https://pt.wikipedia.org/wiki/Ponta_Delgada> schema:about wd:Q208149 .
+<https://pt.wikipedia.org/wiki/Ponta_do_Sol_(Madeira)> schema:about wd:Q943911 .
+<https://pt.wikipedia.org/wiki/Ponte_da_Barca> schema:about wd:Q491484 .
+<https://pt.wikipedia.org/wiki/Ponte_de_Lima> schema:about wd:Q490180 .
+<https://pt.wikipedia.org/wiki/Ponte_de_Sor> schema:about wd:Q990365 .
+<https://pt.wikipedia.org/wiki/Portalegre_(Portugal)> schema:about wd:Q622819 .
+<https://pt.wikipedia.org/wiki/Portel_(Portugal)> schema:about wd:Q591694 .
+<https://pt.wikipedia.org/wiki/Portim%C3%A3o> schema:about wd:Q543542 .
+<https://pt.wikipedia.org/wiki/Porto> schema:about wd:Q36433 .
+<https://pt.wikipedia.org/wiki/Porto_Moniz> schema:about wd:Q221412 .
+<https://pt.wikipedia.org/wiki/Porto_Santo> schema:about wd:Q27320 .
+<https://pt.wikipedia.org/wiki/Porto_de_M%C3%B3s> schema:about wd:Q1012710 .
+<https://pt.wikipedia.org/wiki/Povoa%C3%A7%C3%A3o_(A%C3%A7ores)> schema:about wd:Q565726 .
+<https://pt.wikipedia.org/wiki/Praia_da_Vit%C3%B3ria> schema:about wd:Q73046 .
+<https://pt.wikipedia.org/wiki/Proen%C3%A7a-a-Nova> schema:about wd:Q1003172 .
+<https://pt.wikipedia.org/wiki/Redondo> schema:about wd:Q997608 .
+<https://pt.wikipedia.org/wiki/Reguengos_de_Monsaraz> schema:about wd:Q990439 .
+<https://pt.wikipedia.org/wiki/Resende_(Portugal)> schema:about wd:Q863692 .
+<https://pt.wikipedia.org/wiki/Ribeira_Brava_(Madeira)> schema:about wd:Q250139 .
+<https://pt.wikipedia.org/wiki/Ribeira_Grande_(A%C3%A7ores)> schema:about wd:Q565312 .
+<https://pt.wikipedia.org/wiki/Ribeira_de_Pena> schema:about wd:Q1006378 .
+<https://pt.wikipedia.org/wiki/Rio_Maior> schema:about wd:Q941958 .
+<https://pt.wikipedia.org/wiki/S%C3%A1t%C3%A3o> schema:about wd:Q923784 .
+<https://pt.wikipedia.org/wiki/S%C3%A3o_Br%C3%A1s_de_Alportel> schema:about wd:Q988667 .
+<https://pt.wikipedia.org/wiki/S%C3%A3o_Jo%C3%A3o_da_Madeira> schema:about wd:Q565287 .
+<https://pt.wikipedia.org/wiki/S%C3%A3o_Jo%C3%A3o_da_Pesqueira> schema:about wd:Q1010466 .
+<https://pt.wikipedia.org/wiki/S%C3%A3o_Pedro_do_Sul_(Portugal)> schema:about wd:Q1484005 .
+<https://pt.wikipedia.org/wiki/S%C3%A3o_Roque_do_Pico> schema:about wd:Q1019042 .
+<https://pt.wikipedia.org/wiki/S%C3%A3o_Vicente_(Madeira)> schema:about wd:Q304464 .
+<https://pt.wikipedia.org/wiki/Sabrosa> schema:about wd:Q1006389 .
+<https://pt.wikipedia.org/wiki/Sabugal> schema:about wd:Q992645 .
+<https://pt.wikipedia.org/wiki/Salvaterra_de_Magos> schema:about wd:Q1027809 .
+<https://pt.wikipedia.org/wiki/Santa_Comba_D%C3%A3o> schema:about wd:Q861208 .
+<https://pt.wikipedia.org/wiki/Santa_Cruz_(Madeira)> schema:about wd:Q658823 .
+<https://pt.wikipedia.org/wiki/Santa_Cruz_da_Graciosa> schema:about wd:Q1010463 .
+<https://pt.wikipedia.org/wiki/Santa_Cruz_das_Flores> schema:about wd:Q1003134 .
+<https://pt.wikipedia.org/wiki/Santa_Maria_da_Feira> schema:about wd:Q564813 .
+<https://pt.wikipedia.org/wiki/Santa_Marta_de_Penagui%C3%A3o> schema:about wd:Q1006372 .
+<https://pt.wikipedia.org/wiki/Santana_(Madeira)> schema:about wd:Q752123 .
+<https://pt.wikipedia.org/wiki/Santar%C3%A9m_(Portugal)> schema:about wd:Q273877 .
+<https://pt.wikipedia.org/wiki/Santiago_do_Cac%C3%A9m> schema:about wd:Q990433 .
+<https://pt.wikipedia.org/wiki/Santo_Tirso> schema:about wd:Q917330 .
+<https://pt.wikipedia.org/wiki/Sardoal> schema:about wd:Q635165 .
+<https://pt.wikipedia.org/wiki/Seia> schema:about wd:Q76017 .
+<https://pt.wikipedia.org/wiki/Seixal> schema:about wd:Q990448 .
+<https://pt.wikipedia.org/wiki/Sernancelhe> schema:about wd:Q1003140 .
+<https://pt.wikipedia.org/wiki/Serpa> schema:about wd:Q550963 .
+<https://pt.wikipedia.org/wiki/Sert%C3%A3> schema:about wd:Q193402 .
+<https://pt.wikipedia.org/wiki/Sesimbra> schema:about wd:Q1006408 .
+<https://pt.wikipedia.org/wiki/Set%C3%BAbal> schema:about wd:Q173699 .
+<https://pt.wikipedia.org/wiki/Sever_do_Vouga> schema:about wd:Q337431 .
+<https://pt.wikipedia.org/wiki/Silves_(Portugal)> schema:about wd:Q749180 .
+<https://pt.wikipedia.org/wiki/Sines> schema:about wd:Q372922 .
+<https://pt.wikipedia.org/wiki/Sintra> schema:about wd:Q190187 .
+<https://pt.wikipedia.org/wiki/Sobral_de_Monte_Agra%C3%A7o> schema:about wd:Q1005105 .
+<https://pt.wikipedia.org/wiki/Soure_(Portugal)> schema:about wd:Q543993 .
+<https://pt.wikipedia.org/wiki/Sousel> schema:about wd:Q7565244 .
+<https://pt.wikipedia.org/wiki/T%C3%A1bua> schema:about wd:Q988846 .
+<https://pt.wikipedia.org/wiki/Tabua%C3%A7o> schema:about wd:Q1010659 .
+<https://pt.wikipedia.org/wiki/Tarouca> schema:about wd:Q990460 .
+<https://pt.wikipedia.org/wiki/Tavira> schema:about wd:Q372840 .
+<https://pt.wikipedia.org/wiki/Terras_de_Bouro> schema:about wd:Q551639 .
+<https://pt.wikipedia.org/wiki/Tomar> schema:about wd:Q622817 .
+<https://pt.wikipedia.org/wiki/Tondela> schema:about wd:Q796656 .
+<https://pt.wikipedia.org/wiki/Torre_de_Moncorvo> schema:about wd:Q551507 .
+<https://pt.wikipedia.org/wiki/Torres_Novas> schema:about wd:Q81139 .
+<https://pt.wikipedia.org/wiki/Torres_Vedras> schema:about wd:Q917319 .
+<https://pt.wikipedia.org/wiki/Trancoso> schema:about wd:Q686868 .
+<https://pt.wikipedia.org/wiki/Trofa> schema:about wd:Q987964 .
+<https://pt.wikipedia.org/wiki/Vagos> schema:about wd:Q404220 .
+<https://pt.wikipedia.org/wiki/Vale_de_Cambra> schema:about wd:Q395953 .
+<https://pt.wikipedia.org/wiki/Valen%C3%A7a_(Portugal)> schema:about wd:Q492475 .
+<https://pt.wikipedia.org/wiki/Valongo> schema:about wd:Q604262 .
+<https://pt.wikipedia.org/wiki/Valpa%C3%A7os> schema:about wd:Q757856 .
+<https://pt.wikipedia.org/wiki/Velas> schema:about wd:Q1010468 .
+<https://pt.wikipedia.org/wiki/Vendas_Novas> schema:about wd:Q990418 .
+<https://pt.wikipedia.org/wiki/Viana_do_Alentejo> schema:about wd:Q1022265 .
+<https://pt.wikipedia.org/wiki/Viana_do_Castelo> schema:about wd:Q208158 .
+<https://pt.wikipedia.org/wiki/Vidigueira> schema:about wd:Q551672 .
+<https://pt.wikipedia.org/wiki/Vieira_do_Minho> schema:about wd:Q551109 .
+<https://pt.wikipedia.org/wiki/Vila_Flor> schema:about wd:Q552556 .
+<https://pt.wikipedia.org/wiki/Vila_Franca_de_Xira> schema:about wd:Q917326 .
+<https://pt.wikipedia.org/wiki/Vila_Franca_do_Campo> schema:about wd:Q565290 .
+<https://pt.wikipedia.org/wiki/Vila_Nova_da_Barquinha> schema:about wd:Q995176 .
+<https://pt.wikipedia.org/wiki/Vila_Nova_de_Cerveira> schema:about wd:Q164434 .
+<https://pt.wikipedia.org/wiki/Vila_Nova_de_Famalic%C3%A3o> schema:about wd:Q551658 .
+<https://pt.wikipedia.org/wiki/Vila_Nova_de_Foz_C%C3%B4a> schema:about wd:Q537471 .
+<https://pt.wikipedia.org/wiki/Vila_Nova_de_Gaia> schema:about wd:Q191135 .
+<https://pt.wikipedia.org/wiki/Vila_Nova_de_Paiva> schema:about wd:Q1003146 .
+<https://pt.wikipedia.org/wiki/Vila_Nova_de_Poiares> schema:about wd:Q425817 .
+<https://pt.wikipedia.org/wiki/Vila_Pouca_de_Aguiar> schema:about wd:Q1006397 .
+<https://pt.wikipedia.org/wiki/Vila_Real> schema:about wd:Q503856 .
+<https://pt.wikipedia.org/wiki/Vila_Real_de_Santo_Ant%C3%B3nio> schema:about wd:Q750578 .
+<https://pt.wikipedia.org/wiki/Vila_Velha_de_R%C3%B3d%C3%A3o> schema:about wd:Q995188 .
+<https://pt.wikipedia.org/wiki/Vila_Verde> schema:about wd:Q551676 .
+<https://pt.wikipedia.org/wiki/Vila_Vi%C3%A7osa> schema:about wd:Q1013623 .
+<https://pt.wikipedia.org/wiki/Vila_de_Rei> schema:about wd:Q1003126 .
+<https://pt.wikipedia.org/wiki/Vila_do_Bispo> schema:about wd:Q206320 .
+<https://pt.wikipedia.org/wiki/Vila_do_Conde> schema:about wd:Q917313 .
+<https://pt.wikipedia.org/wiki/Vila_do_Corvo> schema:about wd:Q1006836 .
+<https://pt.wikipedia.org/wiki/Vila_do_Porto> schema:about wd:Q1003164 .
+<https://pt.wikipedia.org/wiki/Vimioso> schema:about wd:Q551649 .
+<https://pt.wikipedia.org/wiki/Vinhais_(Portugal)> schema:about wd:Q551103 .
+<https://pt.wikipedia.org/wiki/Viseu> schema:about wd:Q117676 .
+<https://pt.wikipedia.org/wiki/Vizela> schema:about wd:Q551955 .
+<https://pt.wikipedia.org/wiki/Vouzela> schema:about wd:Q1012714 .
+wd:Q1000037 wdt:P6324 "1205" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Castelo de Vide"@pt ;
+wdt:P625 "Point(-7.45 39.416666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q225189 .
+wd:Q1000041 wdt:P6324 "0802" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Alcoutim"@pt ;
+wdt:P625 "Point(-7.473111111 37.469972222)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26831 ;
+wdt:P131 wd:Q244521 .
+wd:Q1000052 wdt:P6324 "1409" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Coruche"@pt ;
+wdt:P625 "Point(-8.533333333 38.95)"^^geo:wktLiteral ;
+wdt:P131 wd:Q244510 ;
+wdt:P131 wd:Q1501301 .
+wd:Q1000093 wdt:P6324 "1407" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Chamusca"@pt ;
+wdt:P625 "Point(-8.483333333 39.35)"^^geo:wktLiteral ;
+wdt:P131 wd:Q244510 ;
+wdt:P131 wd:Q1501301 .
+wd:Q1000099 wdt:P6324 "0612" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Pampilhosa da Serra"@pt ;
+wdt:P625 "Point(-7.95 40.05)"^^geo:wktLiteral ;
+wdt:P131 wd:Q10358780 ;
+wdt:P131 wd:Q244517 .
+wd:Q1002565 wdt:P6324 "4602" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Madalena"@pt ;
+wdt:P625 "Point(-28.52343 38.53559)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q1003126 wdt:P6324 "0510" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila de Rei"@pt ;
+wdt:P625 "Point(-8.15 39.683333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q273529 ;
+wdt:P131 wd:Q747780 .
+wd:Q1003134 wdt:P6324 "4802" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Santa Cruz das Flores"@pt ;
+wdt:P625 "Point(-31.116666666 39.45)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q1003140 wdt:P6324 "1818" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Sernancelhe"@pt ;
+wdt:P625 "Point(-7.483333333 40.9)"^^geo:wktLiteral ;
+wdt:P131 wd:Q792092 ;
+wdt:P131 wd:Q273525 ;
+wdt:P131 wd:Q1252756 .
+wd:Q1003146 wdt:P6324 "1822" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila Nova de Paiva"@pt ;
+wdt:P625 "Point(-7.733333333 40.85)"^^geo:wktLiteral ;
+wdt:P131 wd:Q265402 ;
+wdt:P131 wd:Q273525 .
+wd:Q1003157 wdt:P6324 "1408" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Constância"@pt ;
+wdt:P625 "Point(-8.333333333 39.483333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q747780 ;
+wdt:P131 wd:Q244510 .
+wd:Q1003164 wdt:P6324 "4101" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila do Porto"@pt ;
+wdt:P625 "Point(-25.145 36.945)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q1003172 wdt:P6324 "0508" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Proença-a-Nova"@pt ;
+wdt:P625 "Point(-7.916666666 39.75)"^^geo:wktLiteral ;
+wdt:P131 wd:Q273529 ;
+wdt:P131 wd:Q17989472 .
+wd:Q1005038 wdt:P6324 "0613" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Penacova"@pt ;
+wdt:P625 "Point(-8.28333333 40.27055556)"^^geo:wktLiteral ;
+wdt:P131 wd:Q10358780 ;
+wdt:P131 wd:Q244517 .
+wd:Q1005090 wdt:P6324 "1209" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Gavião"@pt ;
+wdt:P625 "Point(-7.933333333 39.466666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q225189 ;
+wdt:P131 wd:Q443376 .
+wd:Q1005105 wdt:P6324 "1112" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Sobral de Monte Agraço"@pt ;
+wdt:P625 "Point(-9.15 39.01666667)"^^geo:wktLiteral ;
+wdt:P131 wd:Q207199 ;
+wdt:P131 wd:Q1500660 .
+wd:Q1005121 wdt:P6324 "0708" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Mourão"@pt ;
+wdt:P625 "Point(-7.366666666 38.333333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q274118 ;
+wdt:P131 wd:Q616008 .
+wd:Q1005138 wdt:P6324 "1206" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Crato"@pt ;
+wdt:P625 "Point(-7.65 39.283333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q443376 ;
+wdt:P131 wd:Q225189 .
+wd:Q1006372 wdt:P6324 "1711" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Santa Marta de Penaguião"@pt ;
+wdt:P625 "Point(-7.783333333 41.2)"^^geo:wktLiteral ;
+wdt:P131 wd:Q379372 ;
+wdt:P131 wd:Q1252756 ;
+wdt:P131 wd:Q369458 .
+wd:Q1006378 wdt:P6324 "1709" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Ribeira de Pena"@pt ;
+wdt:P625 "Point(-7.8 41.516666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q9608393 ;
+wdt:P131 wd:Q379372 ;
+wdt:P131 wd:Q369458 .
+wd:Q1006385 wdt:P6324 "1704" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Mesão Frio"@pt ;
+wdt:P625 "Point(-7.883333333 41.166666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q379372 ;
+wdt:P131 wd:Q1252756 ;
+wdt:P131 wd:Q369458 .
+wd:Q1006389 wdt:P6324 "1710" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Sabrosa"@pt ;
+wdt:P625 "Point(-7.575051666 41.265101944)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1252756 ;
+wdt:P131 wd:Q369458 ;
+wdt:P131 wd:Q379372 .
+wd:Q1006397 wdt:P6324 "1713" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila Pouca de Aguiar"@pt ;
+wdt:P625 "Point(-7.633333333 41.483333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q369458 ;
+wdt:P131 wd:Q9608393 ;
+wdt:P131 wd:Q379372 .
+wd:Q1006408 wdt:P6324 "1511" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Sesimbra"@pt ;
+wdt:P625 "Point(-9.099638888 38.443722222)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1503171 ;
+wdt:P131 wd:Q274109 .
+wd:Q1006413 wdt:P6324 "0607" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Lousã"@pt ;
+wdt:P625 "Point(-8.246888888 40.112527777)"^^geo:wktLiteral ;
+wdt:P131 wd:Q10358780 ;
+wdt:P131 wd:Q244517 .
+wd:Q1006418 wdt:P6324 "0608" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Mira"@pt ;
+wdt:P625 "Point(-8.73625 40.428472222)"^^geo:wktLiteral ;
+wdt:P131 wd:Q10358780 ;
+wdt:P131 wd:Q244517 .
+wd:Q1006836 wdt:P6324 "4901" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Município do Corvo"@pt ;
+wdt:P625 "Point(-31.1125 39.673055555)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q1010463 wdt:P6324 "4401" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Santa Cruz da Graciosa"@pt ;
+wdt:P625 "Point(-28.016666666 39.083333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q1010466 wdt:P6324 "1815" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "São João da Pesqueira"@pt ;
+wdt:P625 "Point(-7.4 41.133333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1252756 ;
+wdt:P131 wd:Q369458 ;
+wdt:P131 wd:Q273525 .
+wd:Q1010468 wdt:P6324 "4502" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Velas"@pt ;
+wdt:P625 "Point(-28.207944444 38.681722222)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q1010659 wdt:P6324 "1819" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Tabuaço"@pt ;
+wdt:P625 "Point(-7.566666666 41.116666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1252756 ;
+wdt:P131 wd:Q369458 ;
+wdt:P131 wd:Q273525 .
+wd:Q1012522 wdt:P6324 "1412" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Golegã"@pt ;
+wdt:P625 "Point(-8.483333333 39.4)"^^geo:wktLiteral ;
+wdt:P131 wd:Q244510 ;
+wdt:P131 wd:Q1501301 .
+wd:Q1012710 wdt:P6324 "1016" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Porto de Mós"@pt ;
+wdt:P625 "Point(-8.8175 39.60166667)"^^geo:wktLiteral ;
+wdt:P131 wd:Q22162581 ;
+wdt:P131 wd:Q244512 .
+wd:Q1012714 wdt:P6324 "1824" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vouzela"@pt ;
+wdt:P625 "Point(-8.116666666 40.7)"^^geo:wktLiteral ;
+wdt:P131 wd:Q273525 ;
+wdt:P131 wd:Q265402 .
+wd:Q1012719 wdt:P6324 "0506" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Oleiros"@pt ;
+wdt:P625 "Point(-7.916666666 39.916666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q17989472 ;
+wdt:P131 wd:Q273529 .
+wd:Q1012723 wdt:P6324 "1413" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Mação"@pt ;
+wdt:P625 "Point(-8.0 39.55)"^^geo:wktLiteral ;
+wdt:P131 wd:Q747780 ;
+wdt:P131 wd:Q244510 .
+wd:Q1013094 wdt:P6324 "1013" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Pedrógão Grande"@pt ;
+wdt:P625 "Point(-8.15 39.916666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q22162581 ;
+wdt:P131 wd:Q244512 .
+wd:Q1013140 wdt:P6324 "1007" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Castanheira de Pera"@pt ;
+wdt:P625 "Point(-8.216666666 40.0)"^^geo:wktLiteral ;
+wdt:P131 wd:Q22162581 ;
+wdt:P131 wd:Q244512 .
+wd:Q1013623 wdt:P6324 "0714" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila Viçosa"@pt ;
+wdt:P625 "Point(-7.433333333 38.75)"^^geo:wktLiteral ;
+wdt:P131 wd:Q274118 .
+wd:Q1013628 wdt:P6324 "1212" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Nisa"@pt ;
+wdt:P625 "Point(-7.65 39.516666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q225189 ;
+wdt:P131 wd:Q443376 .
+wd:Q1019042 wdt:P6324 "4603" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "São Roque do Pico"@pt ;
+wdt:P625 "Point(-28.316666666 38.516666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q1019047 wdt:P6324 "4501" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Calheta"@pt ;
+wdt:P625 "Point(-28.016666666 38.6)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q1019053 wdt:P6324 "4601" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Lajes do Pico"@pt ;
+wdt:P625 "Point(-28.25 38.4)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q1021452 wdt:P6324 "4801" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Lajes das Flores"@pt ;
+wdt:P625 "Point(-31.166666666 39.383333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q1022265 wdt:P6324 "0713" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Viana do Alentejo"@pt ;
+wdt:P625 "Point(-8.001361111 38.334166666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q274118 ;
+wdt:P131 wd:Q616008 .
+wd:Q1024927 wdt:P6324 "0504" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Fundão"@pt ;
+wdt:P625 "Point(-7.5 40.133333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q17989476 ;
+wdt:P131 wd:Q273529 .
+wd:Q1027809 wdt:P6324 "1415" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Salvaterra de Magos"@pt ;
+wdt:P625 "Point(-8.783333333 39.016666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q244510 ;
+wdt:P131 wd:Q1501301 .
+wd:Q1029544 wdt:P6324 "1602" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Caminha"@pt ;
+wdt:P625 "Point(-8.833333333 41.833333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q512317 ;
+wdt:P131 wd:Q326214 ;
+wdt:P131 wd:Q1248507 .
+wd:Q10358780 rdfs:label "Região Metropolitana de Coimbra"@pt .
+wd:Q1149837 rdfs:label "Cávado"@pt .
+wd:Q117591 wdt:P6324 "1805" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Lamego"@pt ;
+wdt:P625 "Point(-7.81 41.098330555)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1252756 ;
+wdt:P131 wd:Q369458 ;
+wdt:P131 wd:Q273525 .
+wd:Q117676 wdt:P6324 "1823" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Viseu"@pt ;
+wdt:P625 "Point(-7.913888888 40.6575)"^^geo:wktLiteral ;
+wdt:P131 wd:Q273525 .
+wd:Q1248507 rdfs:label "Alto Minho"@pt .
+wd:Q1252756 rdfs:label "Douro"@pt .
+wd:Q1269630 rdfs:label "Viseu Dão Lafões"@pt .
+wd:Q13225053 wdt:P6324 "0107" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Espinho"@pt ;
+wdt:P625 "Point(-8.64 41.01)"^^geo:wktLiteral ;
+wdt:P131 wd:Q210527 ;
+wdt:P131 wd:Q909420 ;
+wdt:P131 wd:Q2652989 .
+wd:Q138830 wdt:P6324 "0604" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Condeixa-a-Nova"@pt ;
+wdt:P625 "Point(-8.5 40.116666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q10358780 ;
+wdt:P131 wd:Q244517 .
+wd:Q1484005 wdt:P6324 "1816" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "São Pedro do Sul"@pt ;
+wdt:P625 "Point(-8.066666666 40.75)"^^geo:wktLiteral ;
+wdt:P131 wd:Q792092 ;
+wdt:P131 wd:Q1269630 ;
+wdt:P131 wd:Q273525 .
+wd:Q1500660 rdfs:label "Oeste"@pt .
+wd:Q1501301 rdfs:label "Lezíria do Tejo"@pt .
+wd:Q1503171 rdfs:label "Península de Setúbal"@pt .
+wd:Q159457 wdt:P6324 "0805" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Faro"@pt ;
+wdt:P625 "Point(-7.935 37.016111111)"^^geo:wktLiteral ;
+wdt:P131 wd:Q244521 .
+wd:Q164434 wdt:P6324 "1610" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila Nova de Cerveira"@pt ;
+wdt:P625 "Point(-8.733333333 41.933333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q512317 ;
+wdt:P131 wd:Q326214 ;
+wdt:P131 wd:Q1248507 .
+wd:Q170903 wdt:P6324 "0308" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Guimarães"@pt ;
+wdt:P625 "Point(-8.290833333 41.445)"^^geo:wktLiteral ;
+wdt:P131 wd:Q634735 ;
+wdt:P131 wd:Q512317 ;
+wdt:P131 wd:Q326203 .
+wd:Q173699 wdt:P6324 "1512" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Setúbal"@pt ;
+wdt:P625 "Point(-8.892611111 38.524305555)"^^geo:wktLiteral ;
+wdt:P131 wd:Q274109 ;
+wdt:P131 wd:Q1503171 .
+wd:Q174800 wdt:P6324 "0707" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Mora"@pt ;
+wdt:P625 "Point(-8.15 38.933333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q616008 ;
+wdt:P131 wd:Q274118 .
+wd:Q175373 wdt:P6324 "0901" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Aguiar da Beira"@pt ;
+wdt:P625 "Point(-7.541404 40.818008)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1269630 ;
+wdt:P131 wd:Q273533 .
+wd:Q17989472 rdfs:label "Beira Baixa"@pt .
+wd:Q17989476 rdfs:label "Beiras e Serra da Estrela"@pt .
+wd:Q179948 wdt:P6324 "0705" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Évora"@pt ;
+wdt:P625 "Point(-7.907222222 38.5725)"^^geo:wktLiteral ;
+wdt:P131 wd:Q616008 ;
+wdt:P131 wd:Q274118 .
+wd:Q18355583 rdfs:label "Tâmega e Sousa"@pt .
+wd:Q18388655 rdfs:label "Terras de Trás-os-Montes"@pt .
+wd:Q18393915 rdfs:label "Região de Aveiro"@pt .
+wd:Q1870321 wdt:P6324 "0102" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Albergaria-a-Velha"@pt ;
+wdt:P625 "Point(-8.480555555 40.693611111)"^^geo:wktLiteral ;
+wdt:P131 wd:Q210527 .
+wd:Q188050 wdt:P6324 "1307" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Marco de Canaveses"@pt ;
+wdt:P625 "Point(-8.15 41.183333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q322792 ;
+wdt:P131 wd:Q18355583 ;
+wdt:P131 wd:Q909420 .
+wd:Q189166 wdt:P6324 "1115" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Amadora"@pt ;
+wdt:P625 "Point(-9.233333333 38.75)"^^geo:wktLiteral ;
+wdt:P131 wd:Q241731 ;
+wdt:P131 wd:Q207199 .
+wd:Q190187 wdt:P6324 "1111" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Sintra"@pt ;
+wdt:P625 "Point(-9.390416666 38.797361111)"^^geo:wktLiteral ;
+wdt:P131 wd:Q241731 ;
+wdt:P131 wd:Q207199 .
+wd:Q191135 wdt:P6324 "1317" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila Nova de Gaia"@pt ;
+wdt:P625 "Point(-8.616666666 41.133333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q909420 ;
+wdt:P131 wd:Q322792 .
+wd:Q193402 wdt:P6324 "0509" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Sertã"@pt ;
+wdt:P625 "Point(-8.100280555 39.8008)"^^geo:wktLiteral ;
+wdt:P131 wd:Q273529 ;
+wdt:P131 wd:Q747780 .
+wd:Q193677 wdt:P6324 "4301" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Angra do Heroísmo"@pt ;
+wdt:P625 "Point(-27.215277777 38.655833333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q200459 wdt:P6324 "1313" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Póvoa de Varzim"@pt ;
+wdt:P625 "Point(-8.75713 41.39158)"^^geo:wktLiteral ;
+wdt:P131 wd:Q909420 ;
+wdt:P131 wd:Q2652989 ;
+wdt:P131 wd:Q322792 .
+wd:Q206320 wdt:P6324 "0815" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila do Bispo"@pt ;
+wdt:P625 "Point(-8.911944444 37.0825)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26831 ;
+wdt:P131 wd:Q244521 .
+wd:Q206933 wdt:P6324 "1009" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Leiria"@pt ;
+wdt:P625 "Point(-8.806944444 39.743055555)"^^geo:wktLiteral ;
+wdt:P131 wd:Q22162581 ;
+wdt:P131 wd:Q244512 .
+wd:Q207199 rdfs:label "Lisboa"@pt .
+wd:Q208149 wdt:P6324 "4203" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Ponta Delgada"@pt ;
+wdt:P625 "Point(-25.67 37.74)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q208158 wdt:P6324 "1609" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Viana do Castelo"@pt ;
+wdt:P625 "Point(-8.833333333 41.7)"^^geo:wktLiteral ;
+wdt:P131 wd:Q326214 ;
+wdt:P131 wd:Q1248507 ;
+wdt:P131 wd:Q512317 .
+wd:Q210527 rdfs:label "Aveiro"@pt .
+wd:Q213242 wdt:P6324 "0302" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Barcelos"@pt ;
+wdt:P625 "Point(-8.616666666 41.533333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1149837 ;
+wdt:P131 wd:Q512317 ;
+wdt:P131 wd:Q326203 .
+wd:Q213251 wdt:P6324 "0205" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Beja"@pt ;
+wdt:P625 "Point(-7.865277777 38.015555555)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26824 ;
+wdt:P131 wd:Q321455 ;
+wdt:P131 wd:Q804036 .
+wd:Q2142313 wdt:P6324 "0112" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Murtosa"@pt ;
+wdt:P625 "Point(-8.638611111 40.736944444)"^^geo:wktLiteral ;
+wdt:P131 wd:Q210527 ;
+wdt:P131 wd:Q18393915 .
+wd:Q217394 wdt:P6324 "1504" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Barreiro"@pt ;
+wdt:P625 "Point(-9.073277777 38.660888888)"^^geo:wktLiteral ;
+wdt:P131 wd:Q274109 ;
+wdt:P131 wd:Q1503171 .
+wd:Q221412 wdt:P6324 "3106" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Porto Moniz"@pt ;
+wdt:P625 "Point(-17.166666666 32.866666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26253 .
+wd:Q22162581 rdfs:label "Região de Leiria"@pt .
+wd:Q225189 rdfs:label "Portalegre"@pt .
+wd:Q2392329 rdfs:label "Área Metropolitana de Lisboa"@pt .
+wd:Q241731 rdfs:label "Grande Lisboa"@pt .
+wd:Q243849 wdt:P6324 "1207" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Elvas"@pt ;
+wdt:P625 "Point(-7.162777777 38.88)"^^geo:wktLiteral ;
+wdt:P131 wd:Q225189 ;
+wdt:P131 wd:Q443376 .
+wd:Q244510 rdfs:label "Santarém"@pt .
+wd:Q244512 rdfs:label "Leiria"@pt .
+wd:Q244517 rdfs:label "Coimbra"@pt .
+wd:Q244521 rdfs:label "Faro"@pt .
+wd:Q2451729 rdfs:label "Santa Cruz"@pt .
+wd:Q249906 wdt:P6324 "0101" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Águeda"@pt ;
+wdt:P625 "Point(-8.441666666 40.580519444)"^^geo:wktLiteral ;
+wdt:P131 wd:Q210527 .
+wd:Q250139 wdt:P6324 "3107" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Ribeira Brava"@pt ;
+wdt:P625 "Point(-17.063888888 32.672222222)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26253 .
+wd:Q25263 rdfs:label "Açores"@pt .
+wd:Q25444 wdt:P6324 "3103" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Funchal"@pt ;
+wdt:P625 "Point(-16.916666666 32.65)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26253 .
+wd:Q26253 rdfs:label "Madeira"@pt .
+wd:Q2652989 rdfs:label "Área Metropolitana do Porto"@pt .
+wd:Q265402 rdfs:label "Comunidade Intermunicipal Viseu Dão Lafões"@pt .
+wd:Q26824 rdfs:label "Alentejo"@pt .
+wd:Q26831 rdfs:label "Algarve"@pt .
+wd:Q273059 wdt:P6324 "1105" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Cascais"@pt ;
+wdt:P625 "Point(-9.420555555 38.696944444)"^^geo:wktLiteral ;
+wdt:P131 wd:Q207199 ;
+wdt:P131 wd:Q241731 .
+wd:Q27320 wdt:P6324 "3201" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Porto Santo"@pt ;
+wdt:P625 "Point(-16.356388888 33.061944444)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26253 .
+wd:Q273525 rdfs:label "Viseu"@pt .
+wd:Q273529 rdfs:label "Castelo Branco"@pt .
+wd:Q273533 rdfs:label "Guarda"@pt .
+wd:Q273877 wdt:P6324 "1416" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Santarém"@pt ;
+wdt:P625 "Point(-8.686944444 39.239166666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q244510 .
+wd:Q274109 rdfs:label "Setúbal"@pt .
+wd:Q274118 rdfs:label "Évora"@pt .
+wd:Q275689 wdt:P6324 "1006" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Caldas da Rainha"@pt ;
+wdt:P625 "Point(-9.13625 39.406916666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1500660 ;
+wdt:P131 wd:Q244512 ;
+wdt:P131 wd:Q742117 .
+wd:Q275862 wdt:P6324 "1012" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Óbidos"@pt ;
+wdt:P625 "Point(-9.157131 39.361952)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1500660 ;
+wdt:P131 wd:Q244512 ;
+wdt:P131 wd:Q742117 .
+wd:Q289852 wdt:P6324 "1010" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Marinha Grande"@pt ;
+wdt:P625 "Point(-8.933333333 39.75)"^^geo:wktLiteral ;
+wdt:P131 wd:Q22162581 ;
+wdt:P131 wd:Q244512 .
+wd:Q291745 wdt:P6324 "0110" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Ílhavo"@pt ;
+wdt:P625 "Point(-8.666666666 40.6)"^^geo:wktLiteral ;
+wdt:P131 wd:Q210527 .
+wd:Q304464 wdt:P6324 "3110" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "São Vicente"@pt ;
+wdt:P625 "Point(-17.043333333 32.796666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26253 .
+wd:Q321455 rdfs:label "Beja"@pt .
+wd:Q322792 rdfs:label "Porto"@pt .
+wd:Q326203 rdfs:label "Braga"@pt .
+wd:Q326214 rdfs:label "Viana do Castelo"@pt .
+wd:Q328015 wdt:P6324 "1503" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Almada"@pt ;
+wdt:P625 "Point(-9.15833333 38.68027778)"^^geo:wktLiteral ;
+wdt:P131 wd:Q274109 ;
+wdt:P131 wd:Q1503171 .
+wd:Q331191 wdt:P6324 "1401" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Abrantes"@pt ;
+wdt:P625 "Point(-8.197819444 39.464444444)"^^geo:wktLiteral ;
+wdt:P131 wd:Q747780 ;
+wdt:P131 wd:Q244510 .
+wd:Q33661928 wdt:P6324 "1104" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Cadaval"@pt ;
+wdt:P625 "Point(-9.06738 39.24621)"^^geo:wktLiteral ;
+wdt:P131 wd:Q742117 ;
+wdt:P131 wd:Q1500660 ;
+wdt:P131 wd:Q207199 .
+wd:Q33690701 wdt:P6324 "1106" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Lisboa"@pt ;
+wdt:P625 "Point(-9.14843 38.72635)"^^geo:wktLiteral ;
+wdt:P131 wd:Q207199 .
+wd:Q337431 wdt:P6324 "0117" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Sever do Vouga"@pt ;
+wdt:P625 "Point(-8.366666666 40.716666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q210527 .
+wd:Q36433 wdt:P6324 "1312" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Porto"@pt ;
+wdt:P625 "Point(-8.610833333 41.15)"^^geo:wktLiteral ;
+wdt:P131 wd:Q909420 ;
+wdt:P131 wd:Q2652989 ;
+wdt:P131 wd:Q322792 .
+wd:Q368867 wdt:P6324 "0204" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Barrancos"@pt ;
+wdt:P625 "Point(-6.976102777 38.130733333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q321455 ;
+wdt:P131 wd:Q804036 .
+wd:Q369458 rdfs:label "Trás-os-Montes e Alto Douro"@pt .
+wd:Q370187 wdt:P6324 "0609" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Miranda do Corvo"@pt ;
+wdt:P625 "Point(-8.333333333 40.1)"^^geo:wktLiteral ;
+wdt:P131 wd:Q10358780 ;
+wdt:P131 wd:Q244517 .
+wd:Q372840 wdt:P6324 "0814" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Tavira"@pt ;
+wdt:P625 "Point(-7.6506 37.13085)"^^geo:wktLiteral ;
+wdt:P131 wd:Q244521 ;
+wdt:P131 wd:Q26831 .
+wd:Q372922 wdt:P6324 "1513" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Sines"@pt ;
+wdt:P625 "Point(-8.864166666 37.954722222)"^^geo:wktLiteral ;
+wdt:P131 wd:Q644592 ;
+wdt:P131 wd:Q274109 .
+wd:Q373475 wdt:P6324 "0406" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Miranda do Douro"@pt ;
+wdt:P625 "Point(-6.266666666 41.5)"^^geo:wktLiteral ;
+wdt:P131 wd:Q373528 ;
+wdt:P131 wd:Q18388655 ;
+wdt:P131 wd:Q369458 .
+wd:Q373528 rdfs:label "Bragança"@pt .
+wd:Q373720 wdt:P6324 "0502" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Castelo Branco"@pt ;
+wdt:P625 "Point(-7.493055555 39.822777777)"^^geo:wktLiteral ;
+wdt:P131 wd:Q17989472 ;
+wdt:P131 wd:Q273529 .
+wd:Q373813 wdt:P6324 "0801" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Albufeira"@pt ;
+wdt:P625 "Point(-8.24583 37.0897)"^^geo:wktLiteral ;
+wdt:P131 wd:Q244521 .
+wd:Q379372 rdfs:label "Vila Real"@pt .
+wd:Q381337 wdt:P6324 "0108" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Estarreja"@pt ;
+wdt:P625 "Point(-8.566666666 40.75)"^^geo:wktLiteral ;
+wdt:P131 wd:Q210527 .
+wd:Q381340 wdt:P6324 "0111" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Mealhada"@pt ;
+wdt:P625 "Point(-8.45 40.383333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q10358780 ;
+wdt:P131 wd:Q210527 .
+wd:Q395919 wdt:P6324 "0103" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Anadia"@pt ;
+wdt:P625 "Point(-8.433333333 40.433333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q210527 .
+wd:Q395953 wdt:P6324 "0119" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vale de Cambra"@pt ;
+wdt:P625 "Point(-8.4 40.85)"^^geo:wktLiteral ;
+wdt:P131 wd:Q210527 ;
+wdt:P131 wd:Q2652989 .
+wd:Q397379 wdt:P6324 "0106" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Castelo de Paiva"@pt ;
+wdt:P625 "Point(-8.266666666 41.033333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q18355583 ;
+wdt:P131 wd:Q210527 ;
+wdt:P131 wd:Q909420 .
+wd:Q404220 wdt:P6324 "0118" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vagos"@pt ;
+wdt:P625 "Point(-8.666666666 40.55)"^^geo:wktLiteral ;
+wdt:P131 wd:Q210527 .
+wd:Q404261 wdt:P6324 "0115" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Ovar"@pt ;
+wdt:P625 "Point(-8.633333333 40.866666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q210527 .
+wd:Q405241 wdt:P6324 "0114" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Oliveira do Bairro"@pt ;
+wdt:P625 "Point(-8.5 40.516666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q210527 .
+wd:Q405252 wdt:P6324 "0113" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Oliveira de Azeméis"@pt ;
+wdt:P625 "Point(-8.483333333 40.833333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q210527 ;
+wdt:P131 wd:Q2652989 .
+wd:Q425410 wdt:P6324 "0606" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Góis"@pt ;
+wdt:P625 "Point(-8.116666666 40.15)"^^geo:wktLiteral ;
+wdt:P131 wd:Q10358780 ;
+wdt:P131 wd:Q244517 .
+wd:Q425738 wdt:P6324 "1604" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Monção"@pt ;
+wdt:P625 "Point(-8.48 42.073333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q326214 ;
+wdt:P131 wd:Q1248507 ;
+wdt:P131 wd:Q512317 .
+wd:Q425817 wdt:P6324 "0617" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila Nova de Poiares"@pt ;
+wdt:P625 "Point(-8.25 40.216666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q10358780 ;
+wdt:P131 wd:Q244517 .
+wd:Q426945 wdt:P6324 "0602" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Cantanhede"@pt ;
+wdt:P625 "Point(-8.59407 40.34624)"^^geo:wktLiteral ;
+wdt:P131 wd:Q10358780 ;
+wdt:P131 wd:Q244517 .
+wd:Q426953 wdt:P6324 "0601" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Arganil"@pt ;
+wdt:P625 "Point(-8.05 40.216666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q244517 ;
+wdt:P131 wd:Q10358780 .
+wd:Q428459 wdt:P6324 "0605" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Figueira da Foz"@pt ;
+wdt:P625 "Point(-8.86179 40.15085)"^^geo:wktLiteral ;
+wdt:P131 wd:Q10358780 ;
+wdt:P131 wd:Q244517 .
+wd:Q438263 wdt:P6324 "1201" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Alter do Chão"@pt ;
+wdt:P625 "Point(-7.666666666 39.2)"^^geo:wktLiteral ;
+wdt:P131 wd:Q225189 ;
+wdt:P131 wd:Q443376 .
+wd:Q443376 rdfs:label "Alto Alentejo"@pt .
+wd:Q448229 wdt:P6324 "1002" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Alvaiázere"@pt ;
+wdt:P625 "Point(-8.383333333 39.833333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q22162581 ;
+wdt:P131 wd:Q244512 .
+wd:Q449526 wdt:P6324 "0203" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Alvito"@pt ;
+wdt:P625 "Point(-7.983333333 38.25)"^^geo:wktLiteral ;
+wdt:P131 wd:Q804036 ;
+wdt:P131 wd:Q321455 .
+wd:Q45412 wdt:P6324 "0603" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Coimbra"@pt ;
+wdt:P625 "Point(-8.428888888 40.211111111)"^^geo:wktLiteral ;
+wdt:P131 wd:Q244517 .
+wd:Q454875 wdt:P6324 "1301" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Amarante"@pt ;
+wdt:P625 "Point(-8.078361111 41.269027777)"^^geo:wktLiteral ;
+wdt:P131 wd:Q322792 ;
+wdt:P131 wd:Q909420 .
+wd:Q455012 wdt:P6324 "0301" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Amares"@pt ;
+wdt:P625 "Point(-8.35 41.633333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1149837 ;
+wdt:P131 wd:Q512317 ;
+wdt:P131 wd:Q326203 .
+wd:Q45815 wdt:P6324 "0610" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Montemor-o-Velho"@pt ;
+wdt:P625 "Point(-8.683333333 40.166666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q10358780 ;
+wdt:P131 wd:Q244517 .
+wd:Q485581 wdt:P6324 "0105" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Aveiro"@pt ;
+wdt:P625 "Point(-8.655277777 40.638888888)"^^geo:wktLiteral ;
+wdt:P131 wd:Q210527 ;
+wdt:P131 wd:Q18393915 .
+wd:Q489105 wdt:P6324 "1605" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Paredes de Coura"@pt ;
+wdt:P625 "Point(-8.562180555 41.912683333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q326214 ;
+wdt:P131 wd:Q1248507 ;
+wdt:P131 wd:Q512317 .
+wd:Q490180 wdt:P6324 "1607" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Ponte de Lima"@pt ;
+wdt:P625 "Point(-8.583333333 41.766666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q326214 ;
+wdt:P131 wd:Q1248507 ;
+wdt:P131 wd:Q512317 .
+wd:Q490302 wdt:P6324 "1601" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Arcos de Valdevez"@pt ;
+wdt:P625 "Point(-8.416666666 41.85)"^^geo:wktLiteral ;
+wdt:P131 wd:Q326214 ;
+wdt:P131 wd:Q512317 .
+wd:Q491484 wdt:P6324 "1606" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Ponte da Barca"@pt ;
+wdt:P625 "Point(-8.416666666 41.8)"^^geo:wktLiteral ;
+wdt:P131 wd:Q326214 ;
+wdt:P131 wd:Q1248507 ;
+wdt:P131 wd:Q512317 .
+wd:Q491888 wdt:P6324 "1603" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Melgaço"@pt ;
+wdt:P625 "Point(-8.266666666 42.116666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q326214 ;
+wdt:P131 wd:Q1248507 ;
+wdt:P131 wd:Q512317 .
+wd:Q492475 wdt:P6324 "1608" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Valença"@pt ;
+wdt:P625 "Point(-8.63388 42.02821)"^^geo:wktLiteral ;
+wdt:P131 wd:Q512317 ;
+wdt:P131 wd:Q326214 ;
+wdt:P131 wd:Q1248507 .
+wd:Q497179 wdt:P6324 "1011" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Nazaré"@pt ;
+wdt:P625 "Point(-9.066666666 39.6)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1500660 ;
+wdt:P131 wd:Q244512 ;
+wdt:P131 wd:Q742117 .
+wd:Q503856 wdt:P6324 "1714" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila Real"@pt ;
+wdt:P625 "Point(-7.746111111 41.295277777)"^^geo:wktLiteral ;
+wdt:P131 wd:Q379372 ;
+wdt:P131 wd:Q369458 .
+wd:Q504580 wdt:P6324 "1703" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Chaves"@pt ;
+wdt:P625 "Point(-7.470680555 41.739869444)"^^geo:wktLiteral ;
+wdt:P131 wd:Q379372 ;
+wdt:P131 wd:Q369458 .
+wd:Q512317 rdfs:label "Minho"@pt .
+wd:Q513049 wdt:P6324 "1707" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Murça"@pt ;
+wdt:P625 "Point(-7.45 41.4)"^^geo:wktLiteral ;
+wdt:P131 wd:Q379372 ;
+wdt:P131 wd:Q1252756 ;
+wdt:P131 wd:Q369458 .
+wd:Q519052 wdt:P6324 "0212" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Ourique"@pt ;
+wdt:P625 "Point(-8.225 37.65)"^^geo:wktLiteral ;
+wdt:P131 wd:Q804036 ;
+wdt:P131 wd:Q321455 .
+wd:Q523596 wdt:P6324 "0903" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Celorico da Beira"@pt ;
+wdt:P625 "Point(-7.4 40.633333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q17989476 ;
+wdt:P131 wd:Q273533 .
+wd:Q537471 wdt:P6324 "0914" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila Nova de Foz Côa"@pt ;
+wdt:P625 "Point(-7.133333333 41.083333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q273533 ;
+wdt:P131 wd:Q1252756 ;
+wdt:P131 wd:Q369458 .
+wd:Q538407 wdt:P6324 "0706" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Montemor-o-Novo"@pt ;
+wdt:P625 "Point(-8.216666666 38.65)"^^geo:wktLiteral ;
+wdt:P131 wd:Q274118 ;
+wdt:P131 wd:Q616008 .
+wd:Q543542 wdt:P6324 "0811" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Portimão"@pt ;
+wdt:P625 "Point(-8.533333333 37.133333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26831 ;
+wdt:P131 wd:Q244521 .
+wd:Q543993 wdt:P6324 "0615" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Soure"@pt ;
+wdt:P625 "Point(-8.633333333 40.05)"^^geo:wktLiteral ;
+wdt:P131 wd:Q10358780 ;
+wdt:P131 wd:Q244517 .
+wd:Q550963 wdt:P6324 "0213" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Serpa"@pt ;
+wdt:P625 "Point(-7.583333333 37.933333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q321455 ;
+wdt:P131 wd:Q804036 .
+wd:Q551048 wdt:P6324 "0304" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Cabeceiras de Basto"@pt ;
+wdt:P625 "Point(-8.0 41.516666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q512317 ;
+wdt:P131 wd:Q326203 ;
+wdt:P131 wd:Q634735 .
+wd:Q551056 wdt:P6324 "0209" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Mértola"@pt ;
+wdt:P625 "Point(-7.65 37.633333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q321455 ;
+wdt:P131 wd:Q804036 .
+wd:Q551059 wdt:P6324 "0401" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Alfândega da Fé"@pt ;
+wdt:P625 "Point(-6.966666666 41.35)"^^geo:wktLiteral ;
+wdt:P131 wd:Q373528 ;
+wdt:P131 wd:Q18388655 ;
+wdt:P131 wd:Q369458 .
+wd:Q551080 wdt:P6324 "0307" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Fafe"@pt ;
+wdt:P625 "Point(-8.166666666 41.45)"^^geo:wktLiteral ;
+wdt:P131 wd:Q512317 ;
+wdt:P131 wd:Q326203 ;
+wdt:P131 wd:Q634735 .
+wd:Q551103 wdt:P6324 "0412" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vinhais"@pt ;
+wdt:P625 "Point(-7.0 41.816666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q373528 ;
+wdt:P131 wd:Q18388655 ;
+wdt:P131 wd:Q369458 .
+wd:Q551109 wdt:P6324 "0311" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vieira do Minho"@pt ;
+wdt:P625 "Point(-8.133333333 41.633333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q512317 ;
+wdt:P131 wd:Q326203 ;
+wdt:P131 wd:Q634735 .
+wd:Q551502 wdt:P6324 "0407" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Mirandela"@pt ;
+wdt:P625 "Point(-7.183333333 41.483333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q369458 ;
+wdt:P131 wd:Q373528 ;
+wdt:P131 wd:Q18388655 .
+wd:Q551507 wdt:P6324 "0409" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Torre de Moncorvo"@pt ;
+wdt:P625 "Point(-7.0358 41.17922)"^^geo:wktLiteral ;
+wdt:P131 wd:Q373528 ;
+wdt:P131 wd:Q1252756 ;
+wdt:P131 wd:Q369458 .
+wd:Q551639 wdt:P6324 "0310" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Terras de Bouro"@pt ;
+wdt:P625 "Point(-8.3 41.716666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q326203 ;
+wdt:P131 wd:Q1149837 ;
+wdt:P131 wd:Q512317 .
+wd:Q551649 wdt:P6324 "0411" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vimioso"@pt ;
+wdt:P625 "Point(-6.516666666 41.566666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q373528 ;
+wdt:P131 wd:Q18388655 ;
+wdt:P131 wd:Q369458 .
+wd:Q551653 wdt:P6324 "0305" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Celorico de Basto"@pt ;
+wdt:P625 "Point(-8.002166666 41.386888888)"^^geo:wktLiteral ;
+wdt:P131 wd:Q326203 ;
+wdt:P131 wd:Q18355583 ;
+wdt:P131 wd:Q512317 .
+wd:Q551658 wdt:P6324 "0312" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila Nova de Famalicão"@pt ;
+wdt:P625 "Point(-8.516666666 41.416666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q512317 ;
+wdt:P131 wd:Q326203 ;
+wdt:P131 wd:Q634735 .
+wd:Q551662 wdt:P6324 "0210" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Moura"@pt ;
+wdt:P625 "Point(-7.450472222 38.139694444)"^^geo:wktLiteral ;
+wdt:P131 wd:Q321455 .
+wd:Q551666 wdt:P6324 "0403" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Carrazeda de Ansiães"@pt ;
+wdt:P625 "Point(-7.3 41.25)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1252756 ;
+wdt:P131 wd:Q369458 ;
+wdt:P131 wd:Q373528 .
+wd:Q551669 wdt:P6324 "0211" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Odemira"@pt ;
+wdt:P625 "Point(-8.633333333 37.583333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q644592 ;
+wdt:P131 wd:Q321455 .
+wd:Q551672 wdt:P6324 "0214" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vidigueira"@pt ;
+wdt:P625 "Point(-7.8 38.2)"^^geo:wktLiteral ;
+wdt:P131 wd:Q804036 ;
+wdt:P131 wd:Q321455 .
+wd:Q551676 wdt:P6324 "0313" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila Verde"@pt ;
+wdt:P625 "Point(-8.436684943 41.648369985)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1149837 ;
+wdt:P131 wd:Q512317 ;
+wdt:P131 wd:Q326203 .
+wd:Q551680 wdt:P6324 "0408" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Mogadouro"@pt ;
+wdt:P625 "Point(-6.71934 41.34193)"^^geo:wktLiteral ;
+wdt:P131 wd:Q373528 ;
+wdt:P131 wd:Q18388655 ;
+wdt:P131 wd:Q369458 .
+wd:Q551684 wdt:P6324 "0404" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Freixo de Espada à Cinta"@pt ;
+wdt:P625 "Point(-6.8 41.083333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1252756 ;
+wdt:P131 wd:Q369458 ;
+wdt:P131 wd:Q373528 .
+wd:Q551689 wdt:P6324 "0309" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Póvoa de Lanhoso"@pt ;
+wdt:P625 "Point(-8.266666666 41.566666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q512317 ;
+wdt:P131 wd:Q326203 ;
+wdt:P131 wd:Q634735 .
+wd:Q551693 wdt:P6324 "0405" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Macedo de Cavaleiros"@pt ;
+wdt:P625 "Point(-6.95 41.533333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q373528 ;
+wdt:P131 wd:Q18388655 ;
+wdt:P131 wd:Q369458 .
+wd:Q551696 wdt:P6324 "0206" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Castro Verde"@pt ;
+wdt:P625 "Point(-8.081861111 37.697625)"^^geo:wktLiteral ;
+wdt:P131 wd:Q804036 ;
+wdt:P131 wd:Q321455 .
+wd:Q551955 wdt:P6324 "0314" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vizela"@pt ;
+wdt:P625 "Point(-8.3 41.383333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q326203 ;
+wdt:P131 wd:Q634735 .
+wd:Q552011 wdt:P6324 "0306" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Esposende"@pt ;
+wdt:P625 "Point(-8.783333333 41.533333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1149837 ;
+wdt:P131 wd:Q512317 ;
+wdt:P131 wd:Q326203 .
+wd:Q552015 wdt:P6324 "0208" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Ferreira do Alentejo"@pt ;
+wdt:P625 "Point(-8.115555555 38.058888888)"^^geo:wktLiteral ;
+wdt:P131 wd:Q804036 ;
+wdt:P131 wd:Q321455 .
+wd:Q552556 wdt:P6324 "0410" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila Flor"@pt ;
+wdt:P625 "Point(-7.15 41.3)"^^geo:wktLiteral ;
+wdt:P131 wd:Q373528 ;
+wdt:P131 wd:Q18388655 ;
+wdt:P131 wd:Q369458 .
+wd:Q552580 wdt:P6324 "0207" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Cuba"@pt ;
+wdt:P625 "Point(-7.883333333 38.15)"^^geo:wktLiteral ;
+wdt:P131 wd:Q804036 ;
+wdt:P131 wd:Q321455 .
+wd:Q558610 wdt:P6324 "1801" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Armamar"@pt ;
+wdt:P625 "Point(-7.683333333 41.116666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1252756 ;
+wdt:P131 wd:Q369458 ;
+wdt:P131 wd:Q273525 .
+wd:Q564759 wdt:P6324 "4201" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Lagoa"@pt ;
+wdt:P625 "Point(-25.583333333 37.75)"^^geo:wktLiteral ;
+wdt:P131 wd:Q2451729 .
+wd:Q564762 wdt:P6324 "4202" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Nordeste"@pt ;
+wdt:P625 "Point(-25.15 37.833333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q564813 wdt:P6324 "0109" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Santa Maria da Feira"@pt ;
+wdt:P625 "Point(-8.533333333 40.933333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q210527 ;
+wdt:P131 wd:Q909420 ;
+wdt:P131 wd:Q2652989 .
+wd:Q565287 wdt:P6324 "0116" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "São João da Madeira"@pt ;
+wdt:P625 "Point(-8.5 40.9)"^^geo:wktLiteral ;
+wdt:P131 wd:Q2652989 ;
+wdt:P131 wd:Q210527 .
+wd:Q565290 wdt:P6324 "4206" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila Franca do Campo"@pt ;
+wdt:P625 "Point(-25.433333333 37.716666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q565302 wdt:P6324 "0104" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Arouca"@pt ;
+wdt:P625 "Point(-8.25 40.933333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q210527 ;
+wdt:P131 wd:Q909420 ;
+wdt:P131 wd:Q2652989 .
+wd:Q565312 wdt:P6324 "4205" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Ribeira Grande"@pt ;
+wdt:P625 "Point(-25.516666666 37.816666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q565726 wdt:P6324 "4204" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Povoação"@pt ;
+wdt:P625 "Point(-25.245 37.746)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q569929 wdt:P6324 "1003" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Ansião"@pt ;
+wdt:P625 "Point(-8.433333333 39.916666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q22162581 ;
+wdt:P131 wd:Q244512 .
+wd:Q571140 wdt:P6324 "1405" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Benavente"@pt ;
+wdt:P625 "Point(-8.816666666 38.983333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1501301 ;
+wdt:P131 wd:Q244510 .
+wd:Q576924 wdt:P6324 "0614" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Penela"@pt ;
+wdt:P625 "Point(-8.383333333 40.033333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q10358780 ;
+wdt:P131 wd:Q244517 .
+wd:Q586722 wdt:P6324 "0808" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Loulé"@pt ;
+wdt:P625 "Point(-8.02345 37.14399)"^^geo:wktLiteral ;
+wdt:P131 wd:Q244521 .
+wd:Q591694 wdt:P6324 "0709" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Portel"@pt ;
+wdt:P625 "Point(-7.7 38.3)"^^geo:wktLiteral ;
+wdt:P131 wd:Q616008 ;
+wdt:P131 wd:Q274118 .
+wd:Q597789 wdt:P6324 "1806" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Mangualde"@pt ;
+wdt:P625 "Point(-7.766666666 40.6)"^^geo:wktLiteral ;
+wdt:P131 wd:Q792092 ;
+wdt:P131 wd:Q1269630 ;
+wdt:P131 wd:Q273525 .
+wd:Q599317 wdt:P6324 "0906" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Gouveia"@pt ;
+wdt:P625 "Point(-7.6 40.5)"^^geo:wktLiteral ;
+wdt:P131 wd:Q17989476 ;
+wdt:P131 wd:Q273533 .
+wd:Q604262 wdt:P6324 "1315" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Valongo"@pt ;
+wdt:P625 "Point(-8.5 41.183333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q909420 ;
+wdt:P131 wd:Q2652989 ;
+wdt:P131 wd:Q322792 .
+wd:Q605319 wdt:P6324 "1502" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Alcochete"@pt ;
+wdt:P625 "Point(-8.960833333 38.755277777)"^^geo:wktLiteral ;
+wdt:P131 wd:Q2392329 ;
+wdt:P131 wd:Q1503171 ;
+wdt:P131 wd:Q274109 .
+wd:Q616008 rdfs:label "Alentejo Central"@pt .
+wd:Q617889 wdt:P6324 "0902" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Almeida"@pt ;
+wdt:P625 "Point(-6.905583333 40.725916666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q273533 ;
+wdt:P131 wd:Q17989476 .
+wd:Q622817 wdt:P6324 "1418" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Tomar"@pt ;
+wdt:P625 "Point(-8.416666666 39.6)"^^geo:wktLiteral ;
+wdt:P131 wd:Q747780 ;
+wdt:P131 wd:Q244510 .
+wd:Q622819 wdt:P6324 "1214" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Portalegre"@pt ;
+wdt:P625 "Point(-7.416666666 39.316666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q443376 ;
+wdt:P131 wd:Q225189 .
+wd:Q623736 wdt:P6324 "3102" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Câmara de Lobos"@pt ;
+wdt:P625 "Point(-16.966666666 32.65)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26253 .
+wd:Q625157 wdt:P6324 "0704" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Estremoz"@pt ;
+wdt:P625 "Point(-7.588083333 38.8422)"^^geo:wktLiteral ;
+wdt:P131 wd:Q274118 .
+wd:Q631788 wdt:P6324 "1310" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Paredes"@pt ;
+wdt:P625 "Point(-8.333333333 41.2)"^^geo:wktLiteral ;
+wdt:P131 wd:Q909420 ;
+wdt:P131 wd:Q322792 .
+wd:Q634164 wdt:P6324 "1103" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Azambuja"@pt ;
+wdt:P625 "Point(-8.866666666 39.066666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q207199 ;
+wdt:P131 wd:Q1501301 .
+wd:Q634735 rdfs:label "Ave"@pt .
+wd:Q635165 wdt:P6324 "1417" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Sardoal"@pt ;
+wdt:P625 "Point(-8.166666666 39.533333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q747780 ;
+wdt:P131 wd:Q244510 .
+wd:Q641715 wdt:P6324 "0905" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Fornos de Algodres"@pt ;
+wdt:P625 "Point(-7.533333333 40.616666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q17989476 ;
+wdt:P131 wd:Q273533 .
+wd:Q644592 rdfs:label "Alentejo Litoral"@pt .
+wd:Q644782 wdt:P6324 "0904" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Figueira de Castelo Rodrigo"@pt ;
+wdt:P625 "Point(-6.966666666 40.9)"^^geo:wktLiteral ;
+wdt:P131 wd:Q17989476 ;
+wdt:P131 wd:Q273533 .
+wd:Q647467 wdt:P6324 "1208" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Fronteira"@pt ;
+wdt:P625 "Point(-7.65 39.05)"^^geo:wktLiteral ;
+wdt:P131 wd:Q225189 ;
+wdt:P131 wd:Q443376 .
+wd:Q651997 wdt:P6324 "1001" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Alcobaça"@pt ;
+wdt:P625 "Point(-8.975 39.55)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1500660 ;
+wdt:P131 wd:Q244512 .
+wd:Q658823 wdt:P6324 "3108" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Santa Cruz"@pt ;
+wdt:P625 "Point(-16.83088 32.67495)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26253 .
+wd:Q679642 wdt:P6324 "1008" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Figueiró dos Vinhos"@pt ;
+wdt:P625 "Point(-8.266666666 39.9)"^^geo:wktLiteral ;
+wdt:P131 wd:Q22162581 ;
+wdt:P131 wd:Q244512 .
+wd:Q686868 wdt:P6324 "0913" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Trancoso"@pt ;
+wdt:P625 "Point(-7.35 40.7833)"^^geo:wktLiteral ;
+wdt:P131 wd:Q792090 ;
+wdt:P131 wd:Q17989476 ;
+wdt:P131 wd:Q273533 .
+wd:Q687790 wdt:P6324 "1809" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Nelas"@pt ;
+wdt:P625 "Point(-7.85 40.516666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q792092 ;
+wdt:P131 wd:Q1269630 ;
+wdt:P131 wd:Q273525 .
+wd:Q693243 wdt:P6324 "3104" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Machico"@pt ;
+wdt:P625 "Point(-16.766666666 32.716666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26253 .
+wd:Q699141 wdt:P6324 "0702" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Arraiolos"@pt ;
+wdt:P625 "Point(-7.984333333 38.722916666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q274118 ;
+wdt:P131 wd:Q616008 .
+wd:Q700311 wdt:P6324 "1202" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Arronches"@pt ;
+wdt:P625 "Point(-7.283333333 39.116666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q443376 ;
+wdt:P131 wd:Q225189 .
+wd:Q703854 wdt:P6324 "1102" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Arruda dos Vinhos"@pt ;
+wdt:P625 "Point(-9.066666666 38.983333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1500660 ;
+wdt:P131 wd:Q207199 .
+wd:Q712064 wdt:P6324 "1701" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Alijó"@pt ;
+wdt:P625 "Point(-7.474889 41.276444)"^^geo:wktLiteral ;
+wdt:P131 wd:Q379372 ;
+wdt:P131 wd:Q1252756 ;
+wdt:P131 wd:Q369458 .
+wd:Q726910 wdt:P6324 "0701" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Alandroal"@pt ;
+wdt:P625 "Point(-7.4 38.7)"^^geo:wktLiteral ;
+wdt:P131 wd:Q616008 ;
+wdt:P131 wd:Q274118 .
+wd:Q73046 wdt:P6324 "4302" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Praia da Vitória"@pt ;
+wdt:P625 "Point(-27.066666666 38.733333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q732548 wdt:P6324 "0807" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Lagos"@pt ;
+wdt:P625 "Point(-8.672777777 37.102777777)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26831 ;
+wdt:P131 wd:Q244521 .
+wd:Q740845 wdt:P6324 "0810" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Olhão"@pt ;
+wdt:P625 "Point(-7.838888888 37.027777777)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26831 ;
+wdt:P131 wd:Q244521 .
+wd:Q742117 rdfs:label "Estremadura"@pt .
+wd:Q747780 rdfs:label "Médio Tejo"@pt .
+wd:Q749180 wdt:P6324 "0813" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Silves"@pt ;
+wdt:P625 "Point(-8.433333333 37.183333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26831 ;
+wdt:P131 wd:Q244521 .
+wd:Q750578 wdt:P6324 "0816" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila Real de Santo António"@pt ;
+wdt:P625 "Point(-7.416666666 37.2)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26831 ;
+wdt:P131 wd:Q244521 .
+wd:Q750594 wdt:P6324 "0907" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Guarda"@pt ;
+wdt:P625 "Point(-7.268333333 40.536388888)"^^geo:wktLiteral ;
+wdt:P131 wd:Q17989476 ;
+wdt:P131 wd:Q273533 .
+wd:Q752123 wdt:P6324 "3109" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Santana"@pt ;
+wdt:P625 "Point(-16.866666666 32.8)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26253 .
+wd:Q7565244 wdt:P6324 "1215" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Sousel"@pt ;
+wdt:P625 "Point(-7.675722222 38.953222222)"^^geo:wktLiteral ;
+wdt:P131 wd:Q443376 ;
+wdt:P131 wd:Q225189 .
+wd:Q757078 wdt:P6324 "3101" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Calheta"@pt ;
+wdt:P625 "Point(-17.166666666 32.733333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26253 .
+wd:Q757856 wdt:P6324 "1712" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Valpaços"@pt ;
+wdt:P625 "Point(-7.316666666 41.6)"^^geo:wktLiteral ;
+wdt:P131 wd:Q9608393 ;
+wdt:P131 wd:Q379372 ;
+wdt:P131 wd:Q369458 .
+wd:Q757858 wdt:P6324 "1708" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Peso da Régua"@pt ;
+wdt:P625 "Point(-7.789014 41.163176)"^^geo:wktLiteral ;
+wdt:P131 wd:Q379372 ;
+wdt:P131 wd:Q1252756 ;
+wdt:P131 wd:Q369458 .
+wd:Q757860 wdt:P6324 "1706" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Montalegre"@pt ;
+wdt:P625 "Point(-7.783333333 41.816666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q369458 ;
+wdt:P131 wd:Q9608393 ;
+wdt:P131 wd:Q379372 .
+wd:Q76017 wdt:P6324 "0912" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Seia"@pt ;
+wdt:P625 "Point(-7.70245 40.42203)"^^geo:wktLiteral ;
+wdt:P131 wd:Q273533 ;
+wdt:P131 wd:Q17989476 .
+wd:Q768261 wdt:P6324 "0402" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Bragança"@pt ;
+wdt:P625 "Point(-6.75 41.8)"^^geo:wktLiteral ;
+wdt:P131 wd:Q373528 ;
+wdt:P131 wd:Q18388655 ;
+wdt:P131 wd:Q369458 .
+wd:Q769062 wdt:P6324 "1211" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Monforte"@pt ;
+wdt:P625 "Point(-7.433333333 39.05)"^^geo:wktLiteral ;
+wdt:P131 wd:Q225189 ;
+wdt:P131 wd:Q443376 .
+wd:Q771546 wdt:P6324 "1421" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Ourém"@pt ;
+wdt:P625 "Point(-8.583333333 39.65)"^^geo:wktLiteral ;
+wdt:P131 wd:Q747780 ;
+wdt:P131 wd:Q244510 .
+wd:Q780374 wdt:P6324 "1811" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Penalva do Castelo"@pt ;
+wdt:P625 "Point(-7.683333333 40.666666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q792092 ;
+wdt:P131 wd:Q1269630 ;
+wdt:P131 wd:Q273525 .
+wd:Q791134 wdt:P6324 "1203" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Avis"@pt ;
+wdt:P625 "Point(-7.883333333 39.05)"^^geo:wktLiteral ;
+wdt:P131 wd:Q225189 ;
+wdt:P131 wd:Q443376 .
+wd:Q792090 rdfs:label "Beira Litoral"@pt .
+wd:Q792092 rdfs:label "Beira Alta"@pt .
+wd:Q796656 wdt:P6324 "1821" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Tondela"@pt ;
+wdt:P625 "Point(-8.083333333 40.516666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q792090 ;
+wdt:P131 wd:Q1269630 ;
+wdt:P131 wd:Q273525 .
+wd:Q796938 wdt:P6324 "1802" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Carregal do Sal"@pt ;
+wdt:P625 "Point(-8.0 40.433333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q792092 ;
+wdt:P131 wd:Q1269630 ;
+wdt:P131 wd:Q273525 .
+wd:Q804036 rdfs:label "Baixo Alentejo"@pt .
+wd:Q804064 wdt:P6324 "1302" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Baião"@pt ;
+wdt:P625 "Point(-8.033333333 41.166666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q909420 ;
+wdt:P131 wd:Q322792 ;
+wdt:P131 wd:Q18355583 .
+wd:Q810715 wdt:P6324 "1004" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Batalha"@pt ;
+wdt:P625 "Point(-8.816666666 39.65)"^^geo:wktLiteral ;
+wdt:P131 wd:Q22162581 ;
+wdt:P131 wd:Q244512 .
+wd:Q81139 wdt:P6324 "1419" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Torres Novas"@pt ;
+wdt:P625 "Point(-8.533333333 39.483333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q747780 ;
+wdt:P131 wd:Q244510 .
+wd:Q816115 wdt:P6324 "0501" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Belmonte"@pt ;
+wdt:P625 "Point(-7.35 40.366666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q273529 ;
+wdt:P131 wd:Q17989476 .
+wd:Q826511 wdt:P6324 "1507" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Montijo"@pt ;
+wdt:P625 "Point(-8.975666666 38.704888888)"^^geo:wktLiteral ;
+wdt:P131 wd:Q274109 ;
+wdt:P131 wd:Q1503171 .
+wd:Q83247 wdt:P6324 "0303" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Braga"@pt ;
+wdt:P625 "Point(-8.416666666 41.533333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1149837 ;
+wdt:P131 wd:Q512317 ;
+wdt:P131 wd:Q326203 .
+wd:Q841235 wdt:P6324 "1403" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Almeirim"@pt ;
+wdt:P625 "Point(-8.633333333 39.216666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q244510 ;
+wdt:P131 wd:Q1501301 .
+wd:Q841299 wdt:P6324 "1308" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Matosinhos"@pt ;
+wdt:P625 "Point(-8.684444444 41.186666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q322792 .
+wd:Q841304 wdt:P6324 "1406" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Cartaxo"@pt ;
+wdt:P625 "Point(-8.783333333 39.15)"^^geo:wktLiteral ;
+wdt:P131 wd:Q244510 ;
+wdt:P131 wd:Q1501301 .
+wd:Q849026 wdt:P6324 "0503" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Covilhã"@pt ;
+wdt:P625 "Point(-7.5 40.28333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q273529 ;
+wdt:P131 wd:Q17989476 .
+wd:Q850697 wdt:P6324 "1501" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Alcácer do Sal"@pt ;
+wdt:P625 "Point(-8.513333333 38.3725)"^^geo:wktLiteral ;
+wdt:P131 wd:Q274109 ;
+wdt:P131 wd:Q644592 .
+wd:Q850837 wdt:P6324 "1116" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Odivelas"@pt ;
+wdt:P625 "Point(-9.183333333 38.8)"^^geo:wktLiteral ;
+wdt:P131 wd:Q241731 ;
+wdt:P131 wd:Q207199 .
+wd:Q850855 wdt:P6324 "1508" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Palmela"@pt ;
+wdt:P625 "Point(-8.89908 38.567489)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1503171 ;
+wdt:P131 wd:Q274109 .
+wd:Q861199 wdt:P6324 "1803" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Castro Daire"@pt ;
+wdt:P625 "Point(-7.933333333 40.9)"^^geo:wktLiteral ;
+wdt:P131 wd:Q792092 ;
+wdt:P131 wd:Q1269630 ;
+wdt:P131 wd:Q273525 .
+wd:Q861208 wdt:P6324 "1814" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Santa Comba Dão"@pt ;
+wdt:P625 "Point(-8.133333333 40.4)"^^geo:wktLiteral ;
+wdt:P131 wd:Q792092 ;
+wdt:P131 wd:Q1269630 ;
+wdt:P131 wd:Q273525 .
+wd:Q861464 wdt:P6324 "1804" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Cinfães"@pt ;
+wdt:P625 "Point(-8.083333333 41.066666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q273525 ;
+wdt:P131 wd:Q909420 ;
+wdt:P131 wd:Q18355583 .
+wd:Q861584 wdt:P6324 "1810" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Oliveira de Frades"@pt ;
+wdt:P625 "Point(-8.166666666 40.733333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1269630 ;
+wdt:P131 wd:Q273525 ;
+wdt:P131 wd:Q792092 .
+wd:Q861589 wdt:P6324 "1812" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Penedono"@pt ;
+wdt:P625 "Point(-7.383333333 40.983333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1252756 ;
+wdt:P131 wd:Q792092 ;
+wdt:P131 wd:Q273525 .
+wd:Q861592 wdt:P6324 "1808" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Mortágua"@pt ;
+wdt:P625 "Point(-8.216666666 40.383333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q10358780 ;
+wdt:P131 wd:Q792092 ;
+wdt:P131 wd:Q273525 .
+wd:Q862822 wdt:P6324 "1807" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Moimenta da Beira"@pt ;
+wdt:P625 "Point(-7.615833333 40.981944444)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1252756 ;
+wdt:P131 wd:Q792092 ;
+wdt:P131 wd:Q273525 .
+wd:Q863692 wdt:P6324 "1813" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Resende"@pt ;
+wdt:P625 "Point(-7.95 41.1)"^^geo:wktLiteral ;
+wdt:P131 wd:Q18355583 ;
+wdt:P131 wd:Q273525 ;
+wdt:P131 wd:Q909420 .
+wd:Q891820 wdt:P6324 "1005" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Bombarral"@pt ;
+wdt:P625 "Point(-9.15 39.266666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q742117 ;
+wdt:P131 wd:Q1500660 ;
+wdt:P131 wd:Q244512 .
+wd:Q893339 wdt:P6324 "0703" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Borba"@pt ;
+wdt:P625 "Point(-7.45 38.8)"^^geo:wktLiteral ;
+wdt:P131 wd:Q274118 ;
+wdt:P131 wd:Q616008 .
+wd:Q894746 wdt:P6324 "1702" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Boticas"@pt ;
+wdt:P625 "Point(-7.666666666 41.683333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q9608393 ;
+wdt:P131 wd:Q379372 ;
+wdt:P131 wd:Q369458 .
+wd:Q909420 rdfs:label "Douro Litoral"@pt .
+wd:Q917313 wdt:P6324 "1316" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila do Conde"@pt ;
+wdt:P625 "Point(-8.75 41.35)"^^geo:wktLiteral ;
+wdt:P131 wd:Q909420 ;
+wdt:P131 wd:Q322792 .
+wd:Q917319 wdt:P6324 "1113" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Torres Vedras"@pt ;
+wdt:P625 "Point(-9.266666666 39.083333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q742117 ;
+wdt:P131 wd:Q1500660 ;
+wdt:P131 wd:Q207199 .
+wd:Q917326 wdt:P6324 "1114" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila Franca de Xira"@pt ;
+wdt:P625 "Point(-8.983333333 38.95)"^^geo:wktLiteral ;
+wdt:P131 wd:Q241731 ;
+wdt:P131 wd:Q207199 ;
+wdt:P131 wd:Q2392329 .
+wd:Q917330 wdt:P6324 "1314" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Santo Tirso"@pt ;
+wdt:P625 "Point(-8.4775 41.3425)"^^geo:wktLiteral ;
+wdt:P131 wd:Q322792 .
+wd:Q917335 wdt:P6324 "0910" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Pinhel"@pt ;
+wdt:P625 "Point(-7.066666666 40.783333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q17989476 ;
+wdt:P131 wd:Q273533 .
+wd:Q917535 wdt:P6324 "1107" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Loures"@pt ;
+wdt:P625 "Point(-9.166666666 38.833333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q207199 ;
+wdt:P131 wd:Q241731 .
+wd:Q923784 wdt:P6324 "1817" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Sátão"@pt ;
+wdt:P625 "Point(-7.716666666 40.733333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q273525 ;
+wdt:P131 wd:Q792092 ;
+wdt:P131 wd:Q1269630 .
+wd:Q926700 wdt:P6324 "1110" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Oeiras"@pt ;
+wdt:P625 "Point(-9.301652777 38.697044444)"^^geo:wktLiteral ;
+wdt:P131 wd:Q241731 ;
+wdt:P131 wd:Q207199 .
+wd:Q932771 wdt:P6324 "1705" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Mondim de Basto"@pt ;
+wdt:P625 "Point(-7.95 41.4)"^^geo:wktLiteral ;
+wdt:P131 wd:Q634735 ;
+wdt:P131 wd:Q379372 ;
+wdt:P131 wd:Q369458 .
+wd:Q933912 wdt:P6324 "1506" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Moita"@pt ;
+wdt:P625 "Point(-8.983333333 38.65)"^^geo:wktLiteral ;
+wdt:P131 wd:Q274109 ;
+wdt:P131 wd:Q1503171 .
+wd:Q936904 wdt:P6324 "1303" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Felgueiras"@pt ;
+wdt:P625 "Point(-8.2 41.366667)"^^geo:wktLiteral ;
+wdt:P131 wd:Q322792 ;
+wdt:P131 wd:Q18355583 ;
+wdt:P131 wd:Q909420 .
+wd:Q936943 wdt:P6324 "0202" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Almodôvar"@pt ;
+wdt:P625 "Point(-8.060277777 37.511388888)"^^geo:wktLiteral ;
+wdt:P131 wd:Q804036 ;
+wdt:P131 wd:Q321455 .
+wd:Q939511 wdt:P6324 "0201" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Aljustrel"@pt ;
+wdt:P625 "Point(-8.161398 37.878467)"^^geo:wktLiteral ;
+wdt:P131 wd:Q804036 ;
+wdt:P131 wd:Q321455 .
+wd:Q941958 wdt:P6324 "1414" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Rio Maior"@pt ;
+wdt:P625 "Point(-8.933333333 39.333333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q244510 ;
+wdt:P131 wd:Q1501301 .
+wd:Q941967 wdt:P6324 "1014" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Peniche"@pt ;
+wdt:P625 "Point(-9.388722222 39.362833333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q742117 ;
+wdt:P131 wd:Q1500660 ;
+wdt:P131 wd:Q244512 .
+wd:Q943911 wdt:P6324 "3105" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Ponta do Sol"@pt ;
+wdt:P625 "Point(-17.104166666 32.681111111)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26253 .
+wd:Q946398 wdt:P6324 "1309" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Paços de Ferreira"@pt ;
+wdt:P625 "Point(-8.383333333 41.283333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q909420 ;
+wdt:P131 wd:Q322792 ;
+wdt:P131 wd:Q18355583 .
+wd:Q957663 wdt:P6324 "0809" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Monchique"@pt ;
+wdt:P625 "Point(-8.6 37.316666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26831 ;
+wdt:P131 wd:Q244521 .
+wd:Q9608393 rdfs:label "Alto Tâmega e Barroso"@pt .
+wd:Q966825 wdt:P6324 "1015" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Pombal"@pt ;
+wdt:P625 "Point(-8.628055555 39.916111111)"^^geo:wktLiteral ;
+wdt:P131 wd:Q22162581 ;
+wdt:P131 wd:Q244512 .
+wd:Q983483 wdt:P6324 "1304" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Gondomar"@pt ;
+wdt:P625 "Point(-8.533333333 41.15)"^^geo:wktLiteral ;
+wdt:P131 wd:Q2652989 ;
+wdt:P131 wd:Q322792 ;
+wdt:P131 wd:Q909420 .
+wd:Q984656 wdt:P6324 "1311" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Penafiel"@pt ;
+wdt:P625 "Point(-8.283333333 41.2)"^^geo:wktLiteral ;
+wdt:P131 wd:Q322792 .
+wd:Q985519 wdt:P6324 "0806" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Lagoa"@pt ;
+wdt:P625 "Point(-8.45 37.133333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26831 ;
+wdt:P131 wd:Q244521 .
+wd:Q986017 wdt:P6324 "1108" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Lourinhã"@pt ;
+wdt:P625 "Point(-9.316666666 39.25)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1500660 ;
+wdt:P131 wd:Q207199 .
+wd:Q986019 wdt:P6324 "1505" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Grândola"@pt ;
+wdt:P625 "Point(-8.568896 38.176809)"^^geo:wktLiteral ;
+wdt:P131 wd:Q274109 ;
+wdt:P131 wd:Q644592 .
+wd:Q986079 wdt:P6324 "0804" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Castro Marim"@pt ;
+wdt:P625 "Point(-7.45 37.216666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26831 ;
+wdt:P131 wd:Q244521 .
+wd:Q986093 wdt:P6324 "0908" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Manteigas"@pt ;
+wdt:P625 "Point(-7.533333333 40.4)"^^geo:wktLiteral ;
+wdt:P131 wd:Q273533 ;
+wdt:P131 wd:Q17989476 .
+wd:Q986095 wdt:P6324 "0803" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Aljezur"@pt ;
+wdt:P625 "Point(-8.8 37.317777777)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26831 ;
+wdt:P131 wd:Q244521 .
+wd:Q986107 wdt:P6324 "1402" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Alcanena"@pt ;
+wdt:P625 "Point(-8.666666666 39.466666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q747780 ;
+wdt:P131 wd:Q244510 .
+wd:Q986419 wdt:P6324 "1109" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Mafra"@pt ;
+wdt:P625 "Point(-9.333333333 38.933333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q207199 ;
+wdt:P131 wd:Q241731 .
+wd:Q986741 wdt:P6324 "1305" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Lousada"@pt ;
+wdt:P625 "Point(-8.283333333 41.283333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q18355583 ;
+wdt:P131 wd:Q909420 ;
+wdt:P131 wd:Q322792 .
+wd:Q987964 wdt:P6324 "1318" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Trofa"@pt ;
+wdt:P625 "Point(-8.559611111 41.337388888)"^^geo:wktLiteral ;
+wdt:P131 wd:Q2652989 ;
+wdt:P131 wd:Q322792 .
+wd:Q988667 wdt:P6324 "0812" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "São Brás de Alportel"@pt ;
+wdt:P625 "Point(-7.883333333 37.15)"^^geo:wktLiteral ;
+wdt:P131 wd:Q26831 ;
+wdt:P131 wd:Q244521 .
+wd:Q988830 wdt:P6324 "1101" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Alenquer"@pt ;
+wdt:P625 "Point(-9.016666666 39.05)"^^geo:wktLiteral ;
+wdt:P131 wd:Q742117 ;
+wdt:P131 wd:Q1500660 ;
+wdt:P131 wd:Q207199 .
+wd:Q988846 wdt:P6324 "0616" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Tábua"@pt ;
+wdt:P625 "Point(-8.033333333 40.366666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q10358780 ;
+wdt:P131 wd:Q244517 .
+wd:Q988863 wdt:P6324 "1210" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Marvão"@pt ;
+wdt:P625 "Point(-7.377222222 39.394166666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q225189 ;
+wdt:P131 wd:Q443376 .
+wd:Q990335 wdt:P6324 "0909" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Mêda"@pt ;
+wdt:P625 "Point(-7.266666666 40.966666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q17989476 ;
+wdt:P131 wd:Q273533 .
+wd:Q990365 wdt:P6324 "1213" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Ponte de Sor"@pt ;
+wdt:P625 "Point(-8.016666666 39.25)"^^geo:wktLiteral ;
+wdt:P131 wd:Q225189 ;
+wdt:P131 wd:Q443376 .
+wd:Q990381 wdt:P6324 "0611" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Oliveira do Hospital"@pt ;
+wdt:P625 "Point(-7.866666666 40.366666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q10358780 ;
+wdt:P131 wd:Q244517 .
+wd:Q990385 wdt:P6324 "4701" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Horta"@pt ;
+wdt:P625 "Point(-28.633333333 38.533333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q25263 .
+wd:Q990403 wdt:P6324 "1306" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Maia"@pt ;
+wdt:P625 "Point(-8.616666666 41.233333333)"^^geo:wktLiteral ;
+wdt:P131 wd:Q909420 ;
+wdt:P131 wd:Q2652989 ;
+wdt:P131 wd:Q322792 .
+wd:Q990418 wdt:P6324 "0712" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vendas Novas"@pt ;
+wdt:P625 "Point(-8.455475 38.678026)"^^geo:wktLiteral ;
+wdt:P131 wd:Q274118 .
+wd:Q990422 wdt:P6324 "1410" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Entroncamento"@pt ;
+wdt:P625 "Point(-8.466666666 39.466666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q747780 ;
+wdt:P131 wd:Q244510 .
+wd:Q990433 wdt:P6324 "1509" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Santiago do Cacém"@pt ;
+wdt:P625 "Point(-8.683333333 38.0)"^^geo:wktLiteral ;
+wdt:P131 wd:Q644592 ;
+wdt:P131 wd:Q274109 .
+wd:Q990439 wdt:P6324 "0711" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Reguengos de Monsaraz"@pt ;
+wdt:P625 "Point(-7.533333333 38.416666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q616008 ;
+wdt:P131 wd:Q274118 .
+wd:Q990448 wdt:P6324 "1510" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Seixal"@pt ;
+wdt:P625 "Point(-9.1072662 38.6422246)"^^geo:wktLiteral ;
+wdt:P131 wd:Q274109 ;
+wdt:P131 wd:Q1503171 .
+wd:Q990460 wdt:P6324 "1820" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Tarouca"@pt ;
+wdt:P625 "Point(-7.783333333 41.016666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q1252756 ;
+wdt:P131 wd:Q792090 ;
+wdt:P131 wd:Q273525 .
+wd:Q992645 wdt:P6324 "0911" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Sabugal"@pt ;
+wdt:P625 "Point(-7.083333333 40.35)"^^geo:wktLiteral ;
+wdt:P131 wd:Q17989476 ;
+wdt:P131 wd:Q273533 .
+wd:Q995176 wdt:P6324 "1420" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila Nova da Barquinha"@pt ;
+wdt:P625 "Point(-8.431094609 39.458132834)"^^geo:wktLiteral ;
+wdt:P131 wd:Q747780 ;
+wdt:P131 wd:Q244510 .
+wd:Q995183 wdt:P6324 "0507" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Penamacor"@pt ;
+wdt:P625 "Point(-7.166666666 40.166666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q17989472 ;
+wdt:P131 wd:Q273529 .
+wd:Q995188 wdt:P6324 "0511" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Vila Velha de Ródão"@pt ;
+wdt:P625 "Point(-7.666666666 39.65)"^^geo:wktLiteral ;
+wdt:P131 wd:Q273529 .
+wd:Q995202 wdt:P6324 "1411" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Ferreira do Zêzere"@pt ;
+wdt:P625 "Point(-8.283333333 39.7)"^^geo:wktLiteral ;
+wdt:P131 wd:Q747780 ;
+wdt:P131 wd:Q244510 .
+wd:Q995297 wdt:P6324 "1204" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Campo Maior"@pt ;
+wdt:P625 "Point(-7.068333333 39.015)"^^geo:wktLiteral ;
+wdt:P131 wd:Q443376 ;
+wdt:P131 wd:Q225189 .
+wd:Q997608 wdt:P6324 "0710" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Redondo"@pt ;
+wdt:P625 "Point(-7.546388888 38.646388888)"^^geo:wktLiteral ;
+wdt:P131 wd:Q274118 ;
+wdt:P131 wd:Q616008 .
+wd:Q999446 wdt:P6324 "0505" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Idanha-a-Nova"@pt ;
+wdt:P625 "Point(-7.233333333 39.916666666)"^^geo:wktLiteral ;
+wdt:P131 wd:Q17989472 ;
+wdt:P131 wd:Q273529 .
+wd:Q999923 wdt:P6324 "1404" ;
+wdt:P31 wd:Q13217644 ;
+rdfs:label "Alpiarça"@pt ;
+wdt:P625 "Point(-8.584972222 39.259305555)"^^geo:wktLiteral ;
+wdt:P131 wd:Q244510 ;
+wdt:P131 wd:Q1501301 .
+
+# Tipo das unidades territoriais (mesma fonte: CONSTRUCT ao serviço SPARQL da Wikidata, 2026-12-07)
+wd:Q207199 wdt:P31 wd:Q3032141 .
+wd:Q210527 wdt:P31 wd:Q3032141 .
+wd:Q225189 wdt:P31 wd:Q3032141 .
+wd:Q244510 wdt:P31 wd:Q3032141 .
+wd:Q244512 wdt:P31 wd:Q3032141 .
+wd:Q244517 wdt:P31 wd:Q3032141 .
+wd:Q244521 wdt:P31 wd:Q3032141 .
+wd:Q273525 wdt:P31 wd:Q3032141 .
+wd:Q273529 wdt:P31 wd:Q3032141 .
+wd:Q273533 wdt:P31 wd:Q3032141 .
+wd:Q274109 wdt:P31 wd:Q3032141 .
+wd:Q274118 wdt:P31 wd:Q3032141 .
+wd:Q321455 wdt:P31 wd:Q3032141 .
+wd:Q322792 wdt:P31 wd:Q3032141 .
+wd:Q326203 wdt:P31 wd:Q3032141 .
+wd:Q326214 wdt:P31 wd:Q3032141 .
+wd:Q373528 wdt:P31 wd:Q3032141 .
+wd:Q379372 wdt:P31 wd:Q3032141 .
+wd:Q25263 wdt:P31 wd:Q2914565 .
+wd:Q26253 wdt:P31 wd:Q2914565 .
+wd:Q3032141 rdfs:label "distrito de Portugal"@pt .
+wd:Q2914565 rdfs:label "região autónoma de Portugal"@pt .

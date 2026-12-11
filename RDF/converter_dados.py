@@ -34,12 +34,11 @@ from xml.etree import ElementTree as ET
 from rdflib import Graph, Literal, Namespace, RDF, RDFS, URIRef
 from rdflib.namespace import DCTERMS, XSD
 
-# Namespace do projeto: identificador provisorio; o endereco w3id ainda nao
-# deve ser descrito como registado/publicado ate se confirmar o registo.
+
 WS = Namespace('https://w3id.org/ws-megsi-g7/')
 PROV = Namespace('http://www.w3.org/ns/prov#')
 
-# Cada linha com valores e um registo municipal, NAO uma qb:Observation.
+# Cada linha com valores e um registo municipal.
 REGISTO = WS['RegistoMunicipal']
 MUNICIPIO = WS['municipio']
 ANO = WS['ano']

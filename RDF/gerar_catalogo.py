@@ -1,13 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Gerar, de forma reprodutível, o catálogo DCAT-AP do Grupo 7.
-
 Entrada:  metadados dos 12 datasets integrados no próprio script (sem CSV externo).
 Saída:   catalogo_dgal.ttl (na mesma pasta do script)
-
-
-Os URIs criados pelo Grupo 7 usam a base PROPOSTA no relatório; é necessário
-registar/configurar https://w3id.org/ws-megsi-g7/ antes de a anunciar como resolúvel.
 """
 
 import argparse

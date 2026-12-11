@@ -1,0 +1,34 @@
+@prefix ws: <https://w3id.org/ws-megsi-g7/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf4j: <http://rdf4j.org/schema/rdf4j#> .
+@prefix sesame: <http://www.openrdf.org/schema/sesame#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix fn: <http://www.w3.org/2005/xpath-functions#> .
+
+<https://dados.gov.pt/datasets/despesas-municipais-2017> dct:relation <http://data.europa.eu/88u/dataset/5aec25a9c8d8c9292ff09779> .
+
+<https://dados.gov.pt/datasets/despesas-municipais-2018-1> dct:relation <http://data.europa.eu/88u/dataset/5fe9ea0a454ae335feb99666> .
+
+<https://dados.gov.pt/datasets/despesas-municipais-2019> dct:relation <http://data.europa.eu/88u/dataset/5fe9ee8f454ae3460ab772cb> .
+
+<https://dados.gov.pt/datasets/qualidade-gestao-publica-2017-1> dct:relation <http://data.europa.eu/88u/dataset/617c04a5078190e07b27b0ac> .
+
+<https://dados.gov.pt/datasets/qualidade-gestao-publica-2018-1> dct:relation <http://data.europa.eu/88u/dataset/617c0529078190e2f46d892b> .
+
+<https://dados.gov.pt/datasets/qualidade-gestao-publica-2019> dct:relation <http://data.europa.eu/88u/dataset/617c057e078190e466b678bd> .
+
+<https://dados.gov.pt/datasets/receitas-municipais-2017> dct:relation <http://data.europa.eu/88u/dataset/5aec2cbcc8d8c9402d2ea187> .
+
+<https://dados.gov.pt/datasets/receitas-municipais-2018-1> dct:relation <http://data.europa.eu/88u/dataset/5fe9e3c5454ae31c789fcdaa> .
+
+<https://dados.gov.pt/datasets/receitas-municipais-2019> dct:relation <http://data.europa.eu/88u/dataset/5fe9ef45454ae348df31c464> .
+
+<https://dados.gov.pt/datasets/recursos-humanos-2017> dct:relation <http://data.europa.eu/88u/dataset/5aec2c20c8d8c93e678127b3> .
+
+<https://dados.gov.pt/datasets/recursos-humanos-2018-1> dct:relation <http://data.europa.eu/88u/dataset/617c129b0781901f38f5f8f9> .
+
+<https://dados.gov.pt/datasets/recursos-humanos-2019> dct:relation <http://data.europa.eu/88u/dataset/617c134e078190226b638f7d> .

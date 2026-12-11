@@ -1,0 +1,4146 @@
+@prefix ws: <https://w3id.org/ws-megsi-g7/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix wdt: <http://www.wikidata.org/prop/direct/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdf4j: <http://rdf4j.org/schema/rdf4j#> .
+@prefix sesame: <http://www.openrdf.org/schema/sesame#> .
+@prefix fn: <http://www.w3.org/2005/xpath-functions#> .
+
+ws:catalogo dcat:dataset <https://dados.gov.pt/datasets/receitas-municipais-2019> .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0101> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0101> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0101> owl:sameAs wd:Q249906;
+  dct:spatial wd:Q210527 .
+
+wd:Q249906 wdt:P6324 "0101";
+  wdt:P625 "Point(-8.441666666 40.580519444)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Águeda"@pt .
+
+wd:Q210527 rdfs:label "Aveiro"@pt;
+  wdt:P31 wd:Q3032141 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0102> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0102> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0102> owl:sameAs wd:Q1870321;
+  dct:spatial wd:Q210527 .
+
+wd:Q1870321 wdt:P6324 "0102";
+  wdt:P625 "Point(-8.480555555 40.693611111)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Albergaria-a-Velha"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0103> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0103> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0103> owl:sameAs wd:Q395919;
+  dct:spatial wd:Q210527 .
+
+wd:Q395919 wdt:P6324 "0103";
+  wdt:P625 "Point(-8.433333333 40.433333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Anadia"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0104> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0104> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0104> owl:sameAs wd:Q565302;
+  dct:spatial wd:Q210527 .
+
+wd:Q565302 wdt:P6324 "0104";
+  wdt:P625 "Point(-8.25 40.933333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527, wd:Q909420, wd:Q2652989;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Arouca"@pt .
+
+wd:Q909420 rdfs:label "Douro Litoral"@pt .
+
+wd:Q2652989 rdfs:label "Área Metropolitana do Porto"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0105> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0105> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0105> owl:sameAs wd:Q485581;
+  dct:spatial wd:Q210527 .
+
+wd:Q485581 wdt:P6324 "0105";
+  wdt:P625 "Point(-8.655277777 40.638888888)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527, wd:Q18393915;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Aveiro"@pt .
+
+wd:Q18393915 rdfs:label "Região de Aveiro"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0106> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0106> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0106> owl:sameAs wd:Q397379;
+  dct:spatial wd:Q210527 .
+
+wd:Q397379 wdt:P6324 "0106";
+  wdt:P625 "Point(-8.266666666 41.033333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527, wd:Q909420, wd:Q18355583;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Castelo de Paiva"@pt .
+
+wd:Q18355583 rdfs:label "Tâmega e Sousa"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0107> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0107> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0107> owl:sameAs wd:Q13225053;
+  dct:spatial wd:Q210527 .
+
+wd:Q13225053 wdt:P6324 "0107";
+  wdt:P625 "Point(-8.64 41.01)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527, wd:Q909420, wd:Q2652989;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Espinho"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0108> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0108> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0108> owl:sameAs wd:Q381337;
+  dct:spatial wd:Q210527 .
+
+wd:Q381337 wdt:P6324 "0108";
+  wdt:P625 "Point(-8.566666666 40.75)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Estarreja"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0109> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0109> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0109> owl:sameAs wd:Q564813;
+  dct:spatial wd:Q210527 .
+
+wd:Q564813 wdt:P6324 "0109";
+  wdt:P625 "Point(-8.533333333 40.933333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527, wd:Q909420, wd:Q2652989;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Santa Maria da Feira"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0110> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0110> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0110> owl:sameAs wd:Q291745;
+  dct:spatial wd:Q210527 .
+
+wd:Q291745 wdt:P6324 "0110";
+  wdt:P625 "Point(-8.666666666 40.6)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Ílhavo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0111> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0111> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0111> owl:sameAs wd:Q381340;
+  dct:spatial wd:Q210527 .
+
+wd:Q381340 wdt:P6324 "0111";
+  wdt:P625 "Point(-8.45 40.383333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q210527;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Mealhada"@pt .
+
+wd:Q10358780 rdfs:label "Região Metropolitana de Coimbra"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0112> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0112> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0112> owl:sameAs wd:Q2142313;
+  dct:spatial wd:Q210527 .
+
+wd:Q2142313 wdt:P6324 "0112";
+  wdt:P625 "Point(-8.638611111 40.736944444)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527, wd:Q18393915;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Murtosa"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0113> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0113> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0113> owl:sameAs wd:Q405252;
+  dct:spatial wd:Q210527 .
+
+wd:Q405252 wdt:P6324 "0113";
+  wdt:P625 "Point(-8.483333333 40.833333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527, wd:Q2652989;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Oliveira de Azeméis"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0114> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0114> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0114> owl:sameAs wd:Q405241;
+  dct:spatial wd:Q210527 .
+
+wd:Q405241 wdt:P6324 "0114";
+  wdt:P625 "Point(-8.5 40.516666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Oliveira do Bairro"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0115> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0115> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0115> owl:sameAs wd:Q404261;
+  dct:spatial wd:Q210527 .
+
+wd:Q404261 wdt:P6324 "0115";
+  wdt:P625 "Point(-8.633333333 40.866666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Ovar"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0116> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0116> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0116> owl:sameAs wd:Q565287;
+  dct:spatial wd:Q210527 .
+
+wd:Q565287 wdt:P6324 "0116";
+  wdt:P625 "Point(-8.5 40.9)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527, wd:Q2652989;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "São João da Madeira"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0117> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0117> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0117> owl:sameAs wd:Q337431;
+  dct:spatial wd:Q210527 .
+
+wd:Q337431 wdt:P6324 "0117";
+  wdt:P625 "Point(-8.366666666 40.716666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Sever do Vouga"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0118> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0118> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0118> owl:sameAs wd:Q404220;
+  dct:spatial wd:Q210527 .
+
+wd:Q404220 wdt:P6324 "0118";
+  wdt:P625 "Point(-8.666666666 40.55)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vagos"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0119> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0119> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0119> owl:sameAs wd:Q395953;
+  dct:spatial wd:Q210527 .
+
+wd:Q395953 wdt:P6324 "0119";
+  wdt:P625 "Point(-8.4 40.85)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q210527, wd:Q2652989;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vale de Cambra"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0201> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0201> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0201> owl:sameAs wd:Q939511;
+  dct:spatial wd:Q321455 .
+
+wd:Q939511 wdt:P6324 "0201";
+  wdt:P625 "Point(-8.161398 37.878467)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q321455, wd:Q804036;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Aljustrel"@pt .
+
+wd:Q321455 rdfs:label "Beja"@pt;
+  wdt:P31 wd:Q3032141 .
+
+wd:Q804036 rdfs:label "Baixo Alentejo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0202> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0202> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0202> owl:sameAs wd:Q936943;
+  dct:spatial wd:Q321455 .
+
+wd:Q936943 wdt:P6324 "0202";
+  wdt:P625 "Point(-8.060277777 37.511388888)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q321455, wd:Q804036;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Almodôvar"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0203> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0203> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0203> owl:sameAs wd:Q449526;
+  dct:spatial wd:Q321455 .
+
+wd:Q449526 wdt:P6324 "0203";
+  wdt:P625 "Point(-7.983333333 38.25)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q321455, wd:Q804036;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Alvito"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0204> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0204> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0204> owl:sameAs wd:Q368867;
+  dct:spatial wd:Q321455 .
+
+wd:Q368867 wdt:P6324 "0204";
+  wdt:P625 "Point(-6.976102777 38.130733333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q321455, wd:Q804036;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Barrancos"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0205> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0205> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0205> owl:sameAs wd:Q213251;
+  dct:spatial wd:Q321455 .
+
+wd:Q213251 wdt:P6324 "0205";
+  wdt:P625 "Point(-7.865277777 38.015555555)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26824, wd:Q321455, wd:Q804036;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Beja"@pt .
+
+wd:Q26824 rdfs:label "Alentejo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0206> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0206> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0206> owl:sameAs wd:Q551696;
+  dct:spatial wd:Q321455 .
+
+wd:Q551696 wdt:P6324 "0206";
+  wdt:P625 "Point(-8.081861111 37.697625)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q321455, wd:Q804036;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Castro Verde"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0207> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0207> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0207> owl:sameAs wd:Q552580;
+  dct:spatial wd:Q321455 .
+
+wd:Q552580 wdt:P6324 "0207";
+  wdt:P625 "Point(-7.883333333 38.15)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q321455, wd:Q804036;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Cuba"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0208> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0208> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0208> owl:sameAs wd:Q552015;
+  dct:spatial wd:Q321455 .
+
+wd:Q552015 wdt:P6324 "0208";
+  wdt:P625 "Point(-8.115555555 38.058888888)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q321455, wd:Q804036;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Ferreira do Alentejo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0209> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0209> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0209> owl:sameAs wd:Q551056;
+  dct:spatial wd:Q321455 .
+
+wd:Q551056 wdt:P6324 "0209";
+  wdt:P625 "Point(-7.65 37.633333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q321455, wd:Q804036;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Mértola"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0210> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0210> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0210> owl:sameAs wd:Q551662;
+  dct:spatial wd:Q321455 .
+
+wd:Q551662 wdt:P6324 "0210";
+  wdt:P625 "Point(-7.450472222 38.139694444)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q321455;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Moura"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0211> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0211> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0211> owl:sameAs wd:Q551669;
+  dct:spatial wd:Q321455 .
+
+wd:Q551669 wdt:P6324 "0211";
+  wdt:P625 "Point(-8.633333333 37.583333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q321455, wd:Q644592;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Odemira"@pt .
+
+wd:Q644592 rdfs:label "Alentejo Litoral"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0212> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0212> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0212> owl:sameAs wd:Q519052;
+  dct:spatial wd:Q321455 .
+
+wd:Q519052 wdt:P6324 "0212";
+  wdt:P625 "Point(-8.225 37.65)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q321455, wd:Q804036;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Ourique"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0213> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0213> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0213> owl:sameAs wd:Q550963;
+  dct:spatial wd:Q321455 .
+
+wd:Q550963 wdt:P6324 "0213";
+  wdt:P625 "Point(-7.583333333 37.933333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q321455, wd:Q804036;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Serpa"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0214> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0214> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0214> owl:sameAs wd:Q551672;
+  dct:spatial wd:Q321455 .
+
+wd:Q551672 wdt:P6324 "0214";
+  wdt:P625 "Point(-7.8 38.2)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q321455, wd:Q804036;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vidigueira"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0301> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0301> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0301> owl:sameAs wd:Q455012;
+  dct:spatial wd:Q326203 .
+
+wd:Q455012 wdt:P6324 "0301";
+  wdt:P625 "Point(-8.35 41.633333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q1149837, wd:Q326203;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Amares"@pt .
+
+wd:Q512317 rdfs:label "Minho"@pt .
+
+wd:Q326203 rdfs:label "Braga"@pt;
+  wdt:P31 wd:Q3032141 .
+
+wd:Q1149837 rdfs:label "Cávado"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0302> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0302> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0302> owl:sameAs wd:Q213242;
+  dct:spatial wd:Q326203 .
+
+wd:Q213242 wdt:P6324 "0302";
+  wdt:P625 "Point(-8.616666666 41.533333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q1149837, wd:Q326203;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Barcelos"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0303> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0303> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0303> owl:sameAs wd:Q83247;
+  dct:spatial wd:Q326203 .
+
+wd:Q83247 wdt:P6324 "0303";
+  wdt:P625 "Point(-8.416666666 41.533333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q1149837, wd:Q326203;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Braga"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0304> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0304> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0304> owl:sameAs wd:Q551048;
+  dct:spatial wd:Q326203 .
+
+wd:Q551048 wdt:P6324 "0304";
+  wdt:P625 "Point(-8.0 41.516666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q634735, wd:Q326203;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Cabeceiras de Basto"@pt .
+
+wd:Q634735 rdfs:label "Ave"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0305> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0305> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0305> owl:sameAs wd:Q551653;
+  dct:spatial wd:Q326203 .
+
+wd:Q551653 wdt:P6324 "0305";
+  wdt:P625 "Point(-8.002166666 41.386888888)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q326203, wd:Q18355583;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Celorico de Basto"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0306> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0306> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0306> owl:sameAs wd:Q552011;
+  dct:spatial wd:Q326203 .
+
+wd:Q552011 wdt:P6324 "0306";
+  wdt:P625 "Point(-8.783333333 41.533333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q1149837, wd:Q326203;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Esposende"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0307> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0307> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0307> owl:sameAs wd:Q551080;
+  dct:spatial wd:Q326203 .
+
+wd:Q551080 wdt:P6324 "0307";
+  wdt:P625 "Point(-8.166666666 41.45)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q634735, wd:Q326203;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Fafe"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0308> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0308> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0308> owl:sameAs wd:Q170903;
+  dct:spatial wd:Q326203 .
+
+wd:Q170903 wdt:P6324 "0308";
+  wdt:P625 "Point(-8.290833333 41.445)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q634735, wd:Q326203;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Guimarães"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0309> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0309> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0309> owl:sameAs wd:Q551689;
+  dct:spatial wd:Q326203 .
+
+wd:Q551689 wdt:P6324 "0309";
+  wdt:P625 "Point(-8.266666666 41.566666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q634735, wd:Q326203;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Póvoa de Lanhoso"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0310> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0310> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0310> owl:sameAs wd:Q551639;
+  dct:spatial wd:Q326203 .
+
+wd:Q551639 wdt:P6324 "0310";
+  wdt:P625 "Point(-8.3 41.716666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q1149837, wd:Q326203;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Terras de Bouro"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0311> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0311> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0311> owl:sameAs wd:Q551109;
+  dct:spatial wd:Q326203 .
+
+wd:Q551109 wdt:P6324 "0311";
+  wdt:P625 "Point(-8.133333333 41.633333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q634735, wd:Q326203;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vieira do Minho"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0312> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0312> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0312> owl:sameAs wd:Q551658;
+  dct:spatial wd:Q326203 .
+
+wd:Q551658 wdt:P6324 "0312";
+  wdt:P625 "Point(-8.516666666 41.416666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q634735, wd:Q326203;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila Nova de Famalicão"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0313> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0313> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0313> owl:sameAs wd:Q551676;
+  dct:spatial wd:Q326203 .
+
+wd:Q551676 wdt:P6324 "0313";
+  wdt:P625 "Point(-8.436684943 41.648369985)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q1149837, wd:Q326203;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila Verde"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0314> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0314> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0314> owl:sameAs wd:Q551955;
+  dct:spatial wd:Q326203 .
+
+wd:Q551955 wdt:P6324 "0314";
+  wdt:P625 "Point(-8.3 41.383333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q634735, wd:Q326203;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vizela"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0401> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0401> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0401> owl:sameAs wd:Q551059;
+  dct:spatial wd:Q373528 .
+
+wd:Q551059 wdt:P6324 "0401";
+  wdt:P625 "Point(-6.966666666 41.35)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q369458, wd:Q18388655, wd:Q373528;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Alfândega da Fé"@pt .
+
+wd:Q369458 rdfs:label "Trás-os-Montes e Alto Douro"@pt .
+
+wd:Q373528 rdfs:label "Bragança"@pt;
+  wdt:P31 wd:Q3032141 .
+
+wd:Q18388655 rdfs:label "Terras de Trás-os-Montes"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0402> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0402> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0402> owl:sameAs wd:Q768261;
+  dct:spatial wd:Q373528 .
+
+wd:Q768261 wdt:P6324 "0402";
+  wdt:P625 "Point(-6.75 41.8)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q369458, wd:Q18388655, wd:Q373528;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Bragança"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0403> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0403> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0403> owl:sameAs wd:Q551666;
+  dct:spatial wd:Q373528 .
+
+wd:Q551666 wdt:P6324 "0403";
+  wdt:P625 "Point(-7.3 41.25)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1252756, wd:Q369458, wd:Q373528;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Carrazeda de Ansiães"@pt .
+
+wd:Q1252756 rdfs:label "Douro"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0404> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0404> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0404> owl:sameAs wd:Q551684;
+  dct:spatial wd:Q373528 .
+
+wd:Q551684 wdt:P6324 "0404";
+  wdt:P625 "Point(-6.8 41.083333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1252756, wd:Q369458, wd:Q373528;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Freixo de Espada à Cinta"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0405> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0405> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0405> owl:sameAs wd:Q551693;
+  dct:spatial wd:Q373528 .
+
+wd:Q551693 wdt:P6324 "0405";
+  wdt:P625 "Point(-6.95 41.533333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q369458, wd:Q18388655, wd:Q373528;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Macedo de Cavaleiros"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0406> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0406> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0406> owl:sameAs wd:Q373475;
+  dct:spatial wd:Q373528 .
+
+wd:Q373475 wdt:P6324 "0406";
+  wdt:P625 "Point(-6.266666666 41.5)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q369458, wd:Q18388655, wd:Q373528;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Miranda do Douro"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0407> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0407> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0407> owl:sameAs wd:Q551502;
+  dct:spatial wd:Q373528 .
+
+wd:Q551502 wdt:P6324 "0407";
+  wdt:P625 "Point(-7.183333333 41.483333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q369458, wd:Q18388655, wd:Q373528;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Mirandela"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0408> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0408> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0408> owl:sameAs wd:Q551680;
+  dct:spatial wd:Q373528 .
+
+wd:Q551680 wdt:P6324 "0408";
+  wdt:P625 "Point(-6.71934 41.34193)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q369458, wd:Q18388655, wd:Q373528;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Mogadouro"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0409> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0409> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0409> owl:sameAs wd:Q551507;
+  dct:spatial wd:Q373528 .
+
+wd:Q551507 wdt:P6324 "0409";
+  wdt:P625 "Point(-7.0358 41.17922)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1252756, wd:Q369458, wd:Q373528;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Torre de Moncorvo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0410> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0410> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0410> owl:sameAs wd:Q552556;
+  dct:spatial wd:Q373528 .
+
+wd:Q552556 wdt:P6324 "0410";
+  wdt:P625 "Point(-7.15 41.3)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q369458, wd:Q18388655, wd:Q373528;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila Flor"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0411> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0411> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0411> owl:sameAs wd:Q551649;
+  dct:spatial wd:Q373528 .
+
+wd:Q551649 wdt:P6324 "0411";
+  wdt:P625 "Point(-6.516666666 41.566666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q369458, wd:Q18388655, wd:Q373528;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vimioso"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0412> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0412> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0412> owl:sameAs wd:Q551103;
+  dct:spatial wd:Q373528 .
+
+wd:Q551103 wdt:P6324 "0412";
+  wdt:P625 "Point(-7.0 41.816666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q369458, wd:Q18388655, wd:Q373528;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vinhais"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0501> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0501> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0501> owl:sameAs wd:Q816115;
+  dct:spatial wd:Q273529 .
+
+wd:Q816115 wdt:P6324 "0501";
+  wdt:P625 "Point(-7.35 40.366666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273529, wd:Q17989476;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Belmonte"@pt .
+
+wd:Q273529 rdfs:label "Castelo Branco"@pt;
+  wdt:P31 wd:Q3032141 .
+
+wd:Q17989476 rdfs:label "Beiras e Serra da Estrela"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0502> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0502> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0502> owl:sameAs wd:Q373720;
+  dct:spatial wd:Q273529 .
+
+wd:Q373720 wdt:P6324 "0502";
+  wdt:P625 "Point(-7.493055555 39.822777777)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273529, wd:Q17989472;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Castelo Branco"@pt .
+
+wd:Q17989472 rdfs:label "Beira Baixa"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0503> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0503> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0503> owl:sameAs wd:Q849026;
+  dct:spatial wd:Q273529 .
+
+wd:Q849026 wdt:P6324 "0503";
+  wdt:P625 "Point(-7.5 40.28333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273529, wd:Q17989476;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Covilhã"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0504> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0504> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0504> owl:sameAs wd:Q1024927;
+  dct:spatial wd:Q273529 .
+
+wd:Q1024927 wdt:P6324 "0504";
+  wdt:P625 "Point(-7.5 40.133333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273529, wd:Q17989476;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Fundão"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0505> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0505> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0505> owl:sameAs wd:Q999446;
+  dct:spatial wd:Q273529 .
+
+wd:Q999446 wdt:P6324 "0505";
+  wdt:P625 "Point(-7.233333333 39.916666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273529, wd:Q17989472;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Idanha-a-Nova"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0506> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0506> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0506> owl:sameAs wd:Q1012719;
+  dct:spatial wd:Q273529 .
+
+wd:Q1012719 wdt:P6324 "0506";
+  wdt:P625 "Point(-7.916666666 39.916666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273529, wd:Q17989472;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Oleiros"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0507> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0507> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0507> owl:sameAs wd:Q995183;
+  dct:spatial wd:Q273529 .
+
+wd:Q995183 wdt:P6324 "0507";
+  wdt:P625 "Point(-7.166666666 40.166666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273529, wd:Q17989472;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Penamacor"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0508> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0508> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0508> owl:sameAs wd:Q1003172;
+  dct:spatial wd:Q273529 .
+
+wd:Q1003172 wdt:P6324 "0508";
+  wdt:P625 "Point(-7.916666666 39.75)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273529, wd:Q17989472;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Proença-a-Nova"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0509> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0509> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0509> owl:sameAs wd:Q193402;
+  dct:spatial wd:Q273529 .
+
+wd:Q193402 wdt:P6324 "0509";
+  wdt:P625 "Point(-8.100280555 39.8008)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273529, wd:Q747780;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Sertã"@pt .
+
+wd:Q747780 rdfs:label "Médio Tejo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0510> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0510> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0510> owl:sameAs wd:Q1003126;
+  dct:spatial wd:Q273529 .
+
+wd:Q1003126 wdt:P6324 "0510";
+  wdt:P625 "Point(-8.15 39.683333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273529, wd:Q747780;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila de Rei"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0511> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0511> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0511> owl:sameAs wd:Q995188;
+  dct:spatial wd:Q273529 .
+
+wd:Q995188 wdt:P6324 "0511";
+  wdt:P625 "Point(-7.666666666 39.65)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273529;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila Velha de Ródão"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0601> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0601> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0601> owl:sameAs wd:Q426953;
+  dct:spatial wd:Q244517 .
+
+wd:Q426953 wdt:P6324 "0601";
+  wdt:P625 "Point(-8.05 40.216666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q244517;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Arganil"@pt .
+
+wd:Q244517 rdfs:label "Coimbra"@pt;
+  wdt:P31 wd:Q3032141 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0602> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0602> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0602> owl:sameAs wd:Q426945;
+  dct:spatial wd:Q244517 .
+
+wd:Q426945 wdt:P6324 "0602";
+  wdt:P625 "Point(-8.59407 40.34624)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q244517;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Cantanhede"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0603> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0603> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0603> owl:sameAs wd:Q45412;
+  dct:spatial wd:Q244517 .
+
+wd:Q45412 wdt:P6324 "0603";
+  wdt:P625 "Point(-8.428888888 40.211111111)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244517;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Coimbra"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0604> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0604> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0604> owl:sameAs wd:Q138830;
+  dct:spatial wd:Q244517 .
+
+wd:Q138830 wdt:P6324 "0604";
+  wdt:P625 "Point(-8.5 40.116666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q244517;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Condeixa-a-Nova"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0605> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0605> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0605> owl:sameAs wd:Q428459;
+  dct:spatial wd:Q244517 .
+
+wd:Q428459 wdt:P6324 "0605";
+  wdt:P625 "Point(-8.86179 40.15085)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q244517;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Figueira da Foz"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0606> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0606> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0606> owl:sameAs wd:Q425410;
+  dct:spatial wd:Q244517 .
+
+wd:Q425410 wdt:P6324 "0606";
+  wdt:P625 "Point(-8.116666666 40.15)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q244517;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Góis"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0607> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0607> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0607> owl:sameAs wd:Q1006413;
+  dct:spatial wd:Q244517 .
+
+wd:Q1006413 wdt:P6324 "0607";
+  wdt:P625 "Point(-8.246888888 40.112527777)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q244517;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Lousã"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0608> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0608> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0608> owl:sameAs wd:Q1006418;
+  dct:spatial wd:Q244517 .
+
+wd:Q1006418 wdt:P6324 "0608";
+  wdt:P625 "Point(-8.73625 40.428472222)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q244517;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Mira"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0609> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0609> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0609> owl:sameAs wd:Q370187;
+  dct:spatial wd:Q244517 .
+
+wd:Q370187 wdt:P6324 "0609";
+  wdt:P625 "Point(-8.333333333 40.1)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q244517;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Miranda do Corvo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0610> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0610> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0610> owl:sameAs wd:Q45815;
+  dct:spatial wd:Q244517 .
+
+wd:Q45815 wdt:P6324 "0610";
+  wdt:P625 "Point(-8.683333333 40.166666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q244517;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Montemor-o-Velho"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0611> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0611> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0611> owl:sameAs wd:Q990381;
+  dct:spatial wd:Q244517 .
+
+wd:Q990381 wdt:P6324 "0611";
+  wdt:P625 "Point(-7.866666666 40.366666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q244517;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Oliveira do Hospital"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0612> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0612> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0612> owl:sameAs wd:Q1000099;
+  dct:spatial wd:Q244517 .
+
+wd:Q1000099 wdt:P6324 "0612";
+  wdt:P625 "Point(-7.95 40.05)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q244517;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Pampilhosa da Serra"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0613> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0613> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0613> owl:sameAs wd:Q1005038;
+  dct:spatial wd:Q244517 .
+
+wd:Q1005038 wdt:P6324 "0613";
+  wdt:P625 "Point(-8.28333333 40.27055556)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q244517;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Penacova"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0614> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0614> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0614> owl:sameAs wd:Q576924;
+  dct:spatial wd:Q244517 .
+
+wd:Q576924 wdt:P6324 "0614";
+  wdt:P625 "Point(-8.383333333 40.033333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q244517;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Penela"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0615> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0615> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0615> owl:sameAs wd:Q543993;
+  dct:spatial wd:Q244517 .
+
+wd:Q543993 wdt:P6324 "0615";
+  wdt:P625 "Point(-8.633333333 40.05)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q244517;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Soure"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0616> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0616> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0616> owl:sameAs wd:Q988846;
+  dct:spatial wd:Q244517 .
+
+wd:Q988846 wdt:P6324 "0616";
+  wdt:P625 "Point(-8.033333333 40.366666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q244517;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Tábua"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0617> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0617> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0617> owl:sameAs wd:Q425817;
+  dct:spatial wd:Q244517 .
+
+wd:Q425817 wdt:P6324 "0617";
+  wdt:P625 "Point(-8.25 40.216666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q244517;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila Nova de Poiares"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0701> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0701> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0701> owl:sameAs wd:Q726910;
+  dct:spatial wd:Q274118 .
+
+wd:Q726910 wdt:P6324 "0701";
+  wdt:P625 "Point(-7.4 38.7)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274118, wd:Q616008;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Alandroal"@pt .
+
+wd:Q274118 rdfs:label "Évora"@pt;
+  wdt:P31 wd:Q3032141 .
+
+wd:Q616008 rdfs:label "Alentejo Central"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0702> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0702> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0702> owl:sameAs wd:Q699141;
+  dct:spatial wd:Q274118 .
+
+wd:Q699141 wdt:P6324 "0702";
+  wdt:P625 "Point(-7.984333333 38.722916666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274118, wd:Q616008;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Arraiolos"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0703> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0703> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0703> owl:sameAs wd:Q893339;
+  dct:spatial wd:Q274118 .
+
+wd:Q893339 wdt:P6324 "0703";
+  wdt:P625 "Point(-7.45 38.8)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274118, wd:Q616008;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Borba"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0704> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0704> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0704> owl:sameAs wd:Q625157;
+  dct:spatial wd:Q274118 .
+
+wd:Q625157 wdt:P6324 "0704";
+  wdt:P625 "Point(-7.588083333 38.8422)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274118;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Estremoz"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0705> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0705> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0705> owl:sameAs wd:Q179948;
+  dct:spatial wd:Q274118 .
+
+wd:Q179948 wdt:P6324 "0705";
+  wdt:P625 "Point(-7.907222222 38.5725)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274118, wd:Q616008;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Évora"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0706> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0706> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0706> owl:sameAs wd:Q538407;
+  dct:spatial wd:Q274118 .
+
+wd:Q538407 wdt:P6324 "0706";
+  wdt:P625 "Point(-8.216666666 38.65)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274118, wd:Q616008;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Montemor-o-Novo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0707> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0707> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0707> owl:sameAs wd:Q174800;
+  dct:spatial wd:Q274118 .
+
+wd:Q174800 wdt:P6324 "0707";
+  wdt:P625 "Point(-8.15 38.933333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274118, wd:Q616008;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Mora"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0708> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0708> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0708> owl:sameAs wd:Q1005121;
+  dct:spatial wd:Q274118 .
+
+wd:Q1005121 wdt:P6324 "0708";
+  wdt:P625 "Point(-7.366666666 38.333333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274118, wd:Q616008;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Mourão"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0709> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0709> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0709> owl:sameAs wd:Q591694;
+  dct:spatial wd:Q274118 .
+
+wd:Q591694 wdt:P6324 "0709";
+  wdt:P625 "Point(-7.7 38.3)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274118, wd:Q616008;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Portel"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0710> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0710> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0710> owl:sameAs wd:Q997608;
+  dct:spatial wd:Q274118 .
+
+wd:Q997608 wdt:P6324 "0710";
+  wdt:P625 "Point(-7.546388888 38.646388888)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274118, wd:Q616008;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Redondo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0711> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0711> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0711> owl:sameAs wd:Q990439;
+  dct:spatial wd:Q274118 .
+
+wd:Q990439 wdt:P6324 "0711";
+  wdt:P625 "Point(-7.533333333 38.416666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274118, wd:Q616008;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Reguengos de Monsaraz"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0712> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0712> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0712> owl:sameAs wd:Q990418;
+  dct:spatial wd:Q274118 .
+
+wd:Q990418 wdt:P6324 "0712";
+  wdt:P625 "Point(-8.455475 38.678026)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274118;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vendas Novas"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0713> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0713> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0713> owl:sameAs wd:Q1022265;
+  dct:spatial wd:Q274118 .
+
+wd:Q1022265 wdt:P6324 "0713";
+  wdt:P625 "Point(-8.001361111 38.334166666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274118, wd:Q616008;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Viana do Alentejo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0714> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0714> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0714> owl:sameAs wd:Q1013623;
+  dct:spatial wd:Q274118 .
+
+wd:Q1013623 wdt:P6324 "0714";
+  wdt:P625 "Point(-7.433333333 38.75)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274118;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila Viçosa"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0801> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0801> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0801> owl:sameAs wd:Q373813;
+  dct:spatial wd:Q244521 .
+
+wd:Q373813 wdt:P6324 "0801";
+  wdt:P625 "Point(-8.24583 37.0897)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244521;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Albufeira"@pt .
+
+wd:Q244521 rdfs:label "Faro"@pt;
+  wdt:P31 wd:Q3032141 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0802> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0802> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0802> owl:sameAs wd:Q1000041;
+  dct:spatial wd:Q244521 .
+
+wd:Q1000041 wdt:P6324 "0802";
+  wdt:P625 "Point(-7.473111111 37.469972222)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26831, wd:Q244521;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Alcoutim"@pt .
+
+wd:Q26831 rdfs:label "Algarve"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0803> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0803> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0803> owl:sameAs wd:Q986095;
+  dct:spatial wd:Q244521 .
+
+wd:Q986095 wdt:P6324 "0803";
+  wdt:P625 "Point(-8.8 37.317777777)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26831, wd:Q244521;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Aljezur"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0804> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0804> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0804> owl:sameAs wd:Q986079;
+  dct:spatial wd:Q244521 .
+
+wd:Q986079 wdt:P6324 "0804";
+  wdt:P625 "Point(-7.45 37.216666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26831, wd:Q244521;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Castro Marim"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0805> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0805> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0805> owl:sameAs wd:Q159457;
+  dct:spatial wd:Q244521 .
+
+wd:Q159457 wdt:P6324 "0805";
+  wdt:P625 "Point(-7.935 37.016111111)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244521;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Faro"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0806> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0806> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0806> owl:sameAs wd:Q985519;
+  dct:spatial wd:Q244521 .
+
+wd:Q985519 wdt:P6324 "0806";
+  wdt:P625 "Point(-8.45 37.133333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26831, wd:Q244521;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Lagoa"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0807> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0807> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0807> owl:sameAs wd:Q732548;
+  dct:spatial wd:Q244521 .
+
+wd:Q732548 wdt:P6324 "0807";
+  wdt:P625 "Point(-8.672777777 37.102777777)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26831, wd:Q244521;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Lagos"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0808> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0808> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0808> owl:sameAs wd:Q586722;
+  dct:spatial wd:Q244521 .
+
+wd:Q586722 wdt:P6324 "0808";
+  wdt:P625 "Point(-8.02345 37.14399)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244521;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Loulé"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0809> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0809> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0809> owl:sameAs wd:Q957663;
+  dct:spatial wd:Q244521 .
+
+wd:Q957663 wdt:P6324 "0809";
+  wdt:P625 "Point(-8.6 37.316666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26831, wd:Q244521;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Monchique"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0810> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0810> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0810> owl:sameAs wd:Q740845;
+  dct:spatial wd:Q244521 .
+
+wd:Q740845 wdt:P6324 "0810";
+  wdt:P625 "Point(-7.838888888 37.027777777)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26831, wd:Q244521;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Olhão"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0811> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0811> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0811> owl:sameAs wd:Q543542;
+  dct:spatial wd:Q244521 .
+
+wd:Q543542 wdt:P6324 "0811";
+  wdt:P625 "Point(-8.533333333 37.133333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26831, wd:Q244521;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Portimão"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0812> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0812> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0812> owl:sameAs wd:Q988667;
+  dct:spatial wd:Q244521 .
+
+wd:Q988667 wdt:P6324 "0812";
+  wdt:P625 "Point(-7.883333333 37.15)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26831, wd:Q244521;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "São Brás de Alportel"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0813> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0813> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0813> owl:sameAs wd:Q749180;
+  dct:spatial wd:Q244521 .
+
+wd:Q749180 wdt:P6324 "0813";
+  wdt:P625 "Point(-8.433333333 37.183333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26831, wd:Q244521;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Silves"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0814> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0814> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0814> owl:sameAs wd:Q372840;
+  dct:spatial wd:Q244521 .
+
+wd:Q372840 wdt:P6324 "0814";
+  wdt:P625 "Point(-7.6506 37.13085)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26831, wd:Q244521;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Tavira"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0815> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0815> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0815> owl:sameAs wd:Q206320;
+  dct:spatial wd:Q244521 .
+
+wd:Q206320 wdt:P6324 "0815";
+  wdt:P625 "Point(-8.911944444 37.0825)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26831, wd:Q244521;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila do Bispo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0816> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0816> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0816> owl:sameAs wd:Q750578;
+  dct:spatial wd:Q244521 .
+
+wd:Q750578 wdt:P6324 "0816";
+  wdt:P625 "Point(-7.416666666 37.2)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26831, wd:Q244521;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila Real de Santo António"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0901> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0901> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0901> owl:sameAs wd:Q175373;
+  dct:spatial wd:Q273533 .
+
+wd:Q175373 wdt:P6324 "0901";
+  wdt:P625 "Point(-7.541404 40.818008)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1269630, wd:Q273533;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Aguiar da Beira"@pt .
+
+wd:Q1269630 rdfs:label "Viseu Dão Lafões"@pt .
+
+wd:Q273533 rdfs:label "Guarda"@pt;
+  wdt:P31 wd:Q3032141 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0902> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0902> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0902> owl:sameAs wd:Q617889;
+  dct:spatial wd:Q273533 .
+
+wd:Q617889 wdt:P6324 "0902";
+  wdt:P625 "Point(-6.905583333 40.725916666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q17989476, wd:Q273533;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Almeida"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0903> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0903> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0903> owl:sameAs wd:Q523596;
+  dct:spatial wd:Q273533 .
+
+wd:Q523596 wdt:P6324 "0903";
+  wdt:P625 "Point(-7.4 40.633333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q17989476, wd:Q273533;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Celorico da Beira"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0904> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0904> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0904> owl:sameAs wd:Q644782;
+  dct:spatial wd:Q273533 .
+
+wd:Q644782 wdt:P6324 "0904";
+  wdt:P625 "Point(-6.966666666 40.9)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q17989476, wd:Q273533;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Figueira de Castelo Rodrigo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0905> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0905> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0905> owl:sameAs wd:Q641715;
+  dct:spatial wd:Q273533 .
+
+wd:Q641715 wdt:P6324 "0905";
+  wdt:P625 "Point(-7.533333333 40.616666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q17989476, wd:Q273533;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Fornos de Algodres"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0906> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0906> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0906> owl:sameAs wd:Q599317;
+  dct:spatial wd:Q273533 .
+
+wd:Q599317 wdt:P6324 "0906";
+  wdt:P625 "Point(-7.6 40.5)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q17989476, wd:Q273533;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Gouveia"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0907> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0907> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0907> owl:sameAs wd:Q750594;
+  dct:spatial wd:Q273533 .
+
+wd:Q750594 wdt:P6324 "0907";
+  wdt:P625 "Point(-7.268333333 40.536388888)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q17989476, wd:Q273533;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Guarda"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0908> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0908> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0908> owl:sameAs wd:Q986093;
+  dct:spatial wd:Q273533 .
+
+wd:Q986093 wdt:P6324 "0908";
+  wdt:P625 "Point(-7.533333333 40.4)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q17989476, wd:Q273533;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Manteigas"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0909> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0909> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0909> owl:sameAs wd:Q990335;
+  dct:spatial wd:Q273533 .
+
+wd:Q990335 wdt:P6324 "0909";
+  wdt:P625 "Point(-7.266666666 40.966666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q17989476, wd:Q273533;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Mêda"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0910> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0910> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0910> owl:sameAs wd:Q917335;
+  dct:spatial wd:Q273533 .
+
+wd:Q917335 wdt:P6324 "0910";
+  wdt:P625 "Point(-7.066666666 40.783333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q17989476, wd:Q273533;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Pinhel"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0911> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0911> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0911> owl:sameAs wd:Q992645;
+  dct:spatial wd:Q273533 .
+
+wd:Q992645 wdt:P6324 "0911";
+  wdt:P625 "Point(-7.083333333 40.35)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q17989476, wd:Q273533;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Sabugal"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0912> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0912> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0912> owl:sameAs wd:Q76017;
+  dct:spatial wd:Q273533 .
+
+wd:Q76017 wdt:P6324 "0912";
+  wdt:P625 "Point(-7.70245 40.42203)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q17989476, wd:Q273533;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Seia"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0913> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0913> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0913> owl:sameAs wd:Q686868;
+  dct:spatial wd:Q273533 .
+
+wd:Q686868 wdt:P6324 "0913";
+  wdt:P625 "Point(-7.35 40.7833)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q17989476, wd:Q273533, wd:Q792090;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Trancoso"@pt .
+
+wd:Q792090 rdfs:label "Beira Litoral"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0914> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0914> .
+
+<https://w3id.org/ws-megsi-g7/municipio/0914> owl:sameAs wd:Q537471;
+  dct:spatial wd:Q273533 .
+
+wd:Q537471 wdt:P6324 "0914";
+  wdt:P625 "Point(-7.133333333 41.083333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1252756, wd:Q369458, wd:Q273533;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila Nova de Foz Côa"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1001> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1001> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1001> owl:sameAs wd:Q651997;
+  dct:spatial wd:Q244512 .
+
+wd:Q651997 wdt:P6324 "1001";
+  wdt:P625 "Point(-8.975 39.55)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1500660, wd:Q244512;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Alcobaça"@pt .
+
+wd:Q1500660 rdfs:label "Oeste"@pt .
+
+wd:Q244512 rdfs:label "Leiria"@pt;
+  wdt:P31 wd:Q3032141 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1002> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1002> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1002> owl:sameAs wd:Q448229;
+  dct:spatial wd:Q244512 .
+
+wd:Q448229 wdt:P6324 "1002";
+  wdt:P625 "Point(-8.383333333 39.833333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q22162581, wd:Q244512;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Alvaiázere"@pt .
+
+wd:Q22162581 rdfs:label "Região de Leiria"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1003> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1003> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1003> owl:sameAs wd:Q569929;
+  dct:spatial wd:Q244512 .
+
+wd:Q569929 wdt:P6324 "1003";
+  wdt:P625 "Point(-8.433333333 39.916666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q22162581, wd:Q244512;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Ansião"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1004> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1004> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1004> owl:sameAs wd:Q810715;
+  dct:spatial wd:Q244512 .
+
+wd:Q810715 wdt:P6324 "1004";
+  wdt:P625 "Point(-8.816666666 39.65)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q22162581, wd:Q244512;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Batalha"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1005> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1005> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1005> owl:sameAs wd:Q891820;
+  dct:spatial wd:Q244512 .
+
+wd:Q891820 wdt:P6324 "1005";
+  wdt:P625 "Point(-9.15 39.266666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1500660, wd:Q244512, wd:Q742117;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Bombarral"@pt .
+
+wd:Q742117 rdfs:label "Estremadura"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1006> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1006> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1006> owl:sameAs wd:Q275689;
+  dct:spatial wd:Q244512 .
+
+wd:Q275689 wdt:P6324 "1006";
+  wdt:P625 "Point(-9.13625 39.406916666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1500660, wd:Q244512, wd:Q742117;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Caldas da Rainha"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1007> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1007> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1007> owl:sameAs wd:Q1013140;
+  dct:spatial wd:Q244512 .
+
+wd:Q1013140 wdt:P6324 "1007";
+  wdt:P625 "Point(-8.216666666 40.0)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q22162581, wd:Q244512;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Castanheira de Pera"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1008> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1008> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1008> owl:sameAs wd:Q679642;
+  dct:spatial wd:Q244512 .
+
+wd:Q679642 wdt:P6324 "1008";
+  wdt:P625 "Point(-8.266666666 39.9)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q22162581, wd:Q244512;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Figueiró dos Vinhos"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1009> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1009> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1009> owl:sameAs wd:Q206933;
+  dct:spatial wd:Q244512 .
+
+wd:Q206933 wdt:P6324 "1009";
+  wdt:P625 "Point(-8.806944444 39.743055555)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q22162581, wd:Q244512;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Leiria"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1010> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1010> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1010> owl:sameAs wd:Q289852;
+  dct:spatial wd:Q244512 .
+
+wd:Q289852 wdt:P6324 "1010";
+  wdt:P625 "Point(-8.933333333 39.75)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q22162581, wd:Q244512;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Marinha Grande"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1011> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1011> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1011> owl:sameAs wd:Q497179;
+  dct:spatial wd:Q244512 .
+
+wd:Q497179 wdt:P6324 "1011";
+  wdt:P625 "Point(-9.066666666 39.6)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1500660, wd:Q244512, wd:Q742117;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Nazaré"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1012> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1012> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1012> owl:sameAs wd:Q275862;
+  dct:spatial wd:Q244512 .
+
+wd:Q275862 wdt:P6324 "1012";
+  wdt:P625 "Point(-9.157131 39.361952)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1500660, wd:Q244512, wd:Q742117;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Óbidos"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1013> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1013> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1013> owl:sameAs wd:Q1013094;
+  dct:spatial wd:Q244512 .
+
+wd:Q1013094 wdt:P6324 "1013";
+  wdt:P625 "Point(-8.15 39.916666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q22162581, wd:Q244512;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Pedrógão Grande"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1014> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1014> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1014> owl:sameAs wd:Q941967;
+  dct:spatial wd:Q244512 .
+
+wd:Q941967 wdt:P6324 "1014";
+  wdt:P625 "Point(-9.388722222 39.362833333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1500660, wd:Q244512, wd:Q742117;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Peniche"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1015> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1015> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1015> owl:sameAs wd:Q966825;
+  dct:spatial wd:Q244512 .
+
+wd:Q966825 wdt:P6324 "1015";
+  wdt:P625 "Point(-8.628055555 39.916111111)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q22162581, wd:Q244512;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Pombal"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1016> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1016> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1016> owl:sameAs wd:Q1012710;
+  dct:spatial wd:Q244512 .
+
+wd:Q1012710 wdt:P6324 "1016";
+  wdt:P625 "Point(-8.8175 39.60166667)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q22162581, wd:Q244512;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Porto de Mós"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1101> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1101> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1101> owl:sameAs wd:Q988830;
+  dct:spatial wd:Q207199 .
+
+wd:Q988830 wdt:P6324 "1101";
+  wdt:P625 "Point(-9.016666666 39.05)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q207199, wd:Q1500660, wd:Q742117;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Alenquer"@pt .
+
+wd:Q207199 rdfs:label "Lisboa"@pt;
+  wdt:P31 wd:Q3032141 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1102> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1102> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1102> owl:sameAs wd:Q703854;
+  dct:spatial wd:Q207199 .
+
+wd:Q703854 wdt:P6324 "1102";
+  wdt:P625 "Point(-9.066666666 38.983333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q207199, wd:Q1500660;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Arruda dos Vinhos"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1103> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1103> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1103> owl:sameAs wd:Q634164;
+  dct:spatial wd:Q207199 .
+
+wd:Q634164 wdt:P6324 "1103";
+  wdt:P625 "Point(-8.866666666 39.066666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1501301, wd:Q207199;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Azambuja"@pt .
+
+wd:Q1501301 rdfs:label "Lezíria do Tejo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1104> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1104> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1104> owl:sameAs wd:Q33661928;
+  dct:spatial wd:Q207199 .
+
+wd:Q33661928 wdt:P6324 "1104";
+  wdt:P625 "Point(-9.06738 39.24621)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q207199, wd:Q1500660, wd:Q742117;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Cadaval"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1105> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1105> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1105> owl:sameAs wd:Q273059;
+  dct:spatial wd:Q207199 .
+
+wd:Q273059 wdt:P6324 "1105";
+  wdt:P625 "Point(-9.420555555 38.696944444)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q207199, wd:Q241731;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Cascais"@pt .
+
+wd:Q241731 rdfs:label "Grande Lisboa"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1106> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1106> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1106> owl:sameAs wd:Q33690701;
+  dct:spatial wd:Q207199 .
+
+wd:Q33690701 wdt:P6324 "1106";
+  wdt:P625 "Point(-9.14843 38.72635)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q207199;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Lisboa"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1107> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1107> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1107> owl:sameAs wd:Q917535;
+  dct:spatial wd:Q207199 .
+
+wd:Q917535 wdt:P6324 "1107";
+  wdt:P625 "Point(-9.166666666 38.833333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q207199, wd:Q241731;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Loures"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1108> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1108> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1108> owl:sameAs wd:Q986017;
+  dct:spatial wd:Q207199 .
+
+wd:Q986017 wdt:P6324 "1108";
+  wdt:P625 "Point(-9.316666666 39.25)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q207199, wd:Q1500660;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Lourinhã"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1109> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1109> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1109> owl:sameAs wd:Q986419;
+  dct:spatial wd:Q207199 .
+
+wd:Q986419 wdt:P6324 "1109";
+  wdt:P625 "Point(-9.333333333 38.933333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q207199, wd:Q241731;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Mafra"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1110> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1110> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1110> owl:sameAs wd:Q926700;
+  dct:spatial wd:Q207199 .
+
+wd:Q926700 wdt:P6324 "1110";
+  wdt:P625 "Point(-9.301652777 38.697044444)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q207199, wd:Q241731;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Oeiras"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1111> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1111> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1111> owl:sameAs wd:Q190187;
+  dct:spatial wd:Q207199 .
+
+wd:Q190187 wdt:P6324 "1111";
+  wdt:P625 "Point(-9.390416666 38.797361111)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q207199, wd:Q241731;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Sintra"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1112> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1112> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1112> owl:sameAs wd:Q1005105;
+  dct:spatial wd:Q207199 .
+
+wd:Q1005105 wdt:P6324 "1112";
+  wdt:P625 "Point(-9.15 39.01666667)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q207199, wd:Q1500660;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Sobral de Monte Agraço"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1113> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1113> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1113> owl:sameAs wd:Q917319;
+  dct:spatial wd:Q207199 .
+
+wd:Q917319 wdt:P6324 "1113";
+  wdt:P625 "Point(-9.266666666 39.083333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q207199, wd:Q1500660, wd:Q742117;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Torres Vedras"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1114> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1114> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1114> owl:sameAs wd:Q917326;
+  dct:spatial wd:Q207199 .
+
+wd:Q917326 wdt:P6324 "1114";
+  wdt:P625 "Point(-8.983333333 38.95)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q207199, wd:Q241731, wd:Q2392329;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila Franca de Xira"@pt .
+
+wd:Q2392329 rdfs:label "Área Metropolitana de Lisboa"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1115> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1115> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1115> owl:sameAs wd:Q189166;
+  dct:spatial wd:Q207199 .
+
+wd:Q189166 wdt:P6324 "1115";
+  wdt:P625 "Point(-9.233333333 38.75)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q207199, wd:Q241731;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Amadora"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1116> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1116> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1116> owl:sameAs wd:Q850837;
+  dct:spatial wd:Q207199 .
+
+wd:Q850837 wdt:P6324 "1116";
+  wdt:P625 "Point(-9.183333333 38.8)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q207199, wd:Q241731;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Odivelas"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1201> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1201> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1201> owl:sameAs wd:Q438263;
+  dct:spatial wd:Q225189 .
+
+wd:Q438263 wdt:P6324 "1201";
+  wdt:P625 "Point(-7.666666666 39.2)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q225189, wd:Q443376;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Alter do Chão"@pt .
+
+wd:Q225189 rdfs:label "Portalegre"@pt;
+  wdt:P31 wd:Q3032141 .
+
+wd:Q443376 rdfs:label "Alto Alentejo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1202> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1202> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1202> owl:sameAs wd:Q700311;
+  dct:spatial wd:Q225189 .
+
+wd:Q700311 wdt:P6324 "1202";
+  wdt:P625 "Point(-7.283333333 39.116666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q225189, wd:Q443376;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Arronches"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1203> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1203> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1203> owl:sameAs wd:Q791134;
+  dct:spatial wd:Q225189 .
+
+wd:Q791134 wdt:P6324 "1203";
+  wdt:P625 "Point(-7.883333333 39.05)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q225189, wd:Q443376;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Avis"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1204> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1204> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1204> owl:sameAs wd:Q995297;
+  dct:spatial wd:Q225189 .
+
+wd:Q995297 wdt:P6324 "1204";
+  wdt:P625 "Point(-7.068333333 39.015)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q225189, wd:Q443376;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Campo Maior"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1205> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1205> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1205> owl:sameAs wd:Q1000037;
+  dct:spatial wd:Q225189 .
+
+wd:Q1000037 wdt:P6324 "1205";
+  wdt:P625 "Point(-7.45 39.416666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q225189;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Castelo de Vide"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1206> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1206> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1206> owl:sameAs wd:Q1005138;
+  dct:spatial wd:Q225189 .
+
+wd:Q1005138 wdt:P6324 "1206";
+  wdt:P625 "Point(-7.65 39.283333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q225189, wd:Q443376;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Crato"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1207> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1207> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1207> owl:sameAs wd:Q243849;
+  dct:spatial wd:Q225189 .
+
+wd:Q243849 wdt:P6324 "1207";
+  wdt:P625 "Point(-7.162777777 38.88)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q225189, wd:Q443376;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Elvas"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1208> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1208> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1208> owl:sameAs wd:Q647467;
+  dct:spatial wd:Q225189 .
+
+wd:Q647467 wdt:P6324 "1208";
+  wdt:P625 "Point(-7.65 39.05)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q225189, wd:Q443376;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Fronteira"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1209> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1209> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1209> owl:sameAs wd:Q1005090;
+  dct:spatial wd:Q225189 .
+
+wd:Q1005090 wdt:P6324 "1209";
+  wdt:P625 "Point(-7.933333333 39.466666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q225189, wd:Q443376;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Gavião"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1210> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1210> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1210> owl:sameAs wd:Q988863;
+  dct:spatial wd:Q225189 .
+
+wd:Q988863 wdt:P6324 "1210";
+  wdt:P625 "Point(-7.377222222 39.394166666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q225189, wd:Q443376;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Marvão"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1211> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1211> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1211> owl:sameAs wd:Q769062;
+  dct:spatial wd:Q225189 .
+
+wd:Q769062 wdt:P6324 "1211";
+  wdt:P625 "Point(-7.433333333 39.05)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q225189, wd:Q443376;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Monforte"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1212> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1212> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1212> owl:sameAs wd:Q1013628;
+  dct:spatial wd:Q225189 .
+
+wd:Q1013628 wdt:P6324 "1212";
+  wdt:P625 "Point(-7.65 39.516666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q225189, wd:Q443376;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Nisa"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1213> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1213> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1213> owl:sameAs wd:Q990365;
+  dct:spatial wd:Q225189 .
+
+wd:Q990365 wdt:P6324 "1213";
+  wdt:P625 "Point(-8.016666666 39.25)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q225189, wd:Q443376;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Ponte de Sor"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1214> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1214> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1214> owl:sameAs wd:Q622819;
+  dct:spatial wd:Q225189 .
+
+wd:Q622819 wdt:P6324 "1214";
+  wdt:P625 "Point(-7.416666666 39.316666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q225189, wd:Q443376;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Portalegre"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1215> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1215> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1215> owl:sameAs wd:Q7565244;
+  dct:spatial wd:Q225189 .
+
+wd:Q7565244 wdt:P6324 "1215";
+  wdt:P625 "Point(-7.675722222 38.953222222)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q225189, wd:Q443376;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Sousel"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1301> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1301> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1301> owl:sameAs wd:Q454875;
+  dct:spatial wd:Q322792 .
+
+wd:Q454875 wdt:P6324 "1301";
+  wdt:P625 "Point(-8.078361111 41.269027777)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q909420, wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Amarante"@pt .
+
+wd:Q322792 rdfs:label "Porto"@pt;
+  wdt:P31 wd:Q3032141 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1302> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1302> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1302> owl:sameAs wd:Q804064;
+  dct:spatial wd:Q322792 .
+
+wd:Q804064 wdt:P6324 "1302";
+  wdt:P625 "Point(-8.033333333 41.166666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q909420, wd:Q18355583, wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Baião"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1303> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1303> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1303> owl:sameAs wd:Q936904;
+  dct:spatial wd:Q322792 .
+
+wd:Q936904 wdt:P6324 "1303";
+  wdt:P625 "Point(-8.2 41.366667)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q909420, wd:Q18355583, wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Felgueiras"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1304> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1304> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1304> owl:sameAs wd:Q983483;
+  dct:spatial wd:Q322792 .
+
+wd:Q983483 wdt:P6324 "1304";
+  wdt:P625 "Point(-8.533333333 41.15)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q909420, wd:Q2652989, wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Gondomar"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1305> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1305> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1305> owl:sameAs wd:Q986741;
+  dct:spatial wd:Q322792 .
+
+wd:Q986741 wdt:P6324 "1305";
+  wdt:P625 "Point(-8.283333333 41.283333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q909420, wd:Q18355583, wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Lousada"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1306> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1306> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1306> owl:sameAs wd:Q990403;
+  dct:spatial wd:Q322792 .
+
+wd:Q990403 wdt:P6324 "1306";
+  wdt:P625 "Point(-8.616666666 41.233333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q909420, wd:Q2652989, wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Maia"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1307> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1307> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1307> owl:sameAs wd:Q188050;
+  dct:spatial wd:Q322792 .
+
+wd:Q188050 wdt:P6324 "1307";
+  wdt:P625 "Point(-8.15 41.183333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q909420, wd:Q18355583, wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Marco de Canaveses"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1308> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1308> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1308> owl:sameAs wd:Q841299;
+  dct:spatial wd:Q322792 .
+
+wd:Q841299 wdt:P6324 "1308";
+  wdt:P625 "Point(-8.684444444 41.186666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Matosinhos"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1309> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1309> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1309> owl:sameAs wd:Q946398;
+  dct:spatial wd:Q322792 .
+
+wd:Q946398 wdt:P6324 "1309";
+  wdt:P625 "Point(-8.383333333 41.283333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q909420, wd:Q18355583, wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Paços de Ferreira"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1310> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1310> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1310> owl:sameAs wd:Q631788;
+  dct:spatial wd:Q322792 .
+
+wd:Q631788 wdt:P6324 "1310";
+  wdt:P625 "Point(-8.333333333 41.2)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q909420, wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Paredes"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1311> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1311> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1311> owl:sameAs wd:Q984656;
+  dct:spatial wd:Q322792 .
+
+wd:Q984656 wdt:P6324 "1311";
+  wdt:P625 "Point(-8.283333333 41.2)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Penafiel"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1312> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1312> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1312> owl:sameAs wd:Q36433;
+  dct:spatial wd:Q322792 .
+
+wd:Q36433 wdt:P6324 "1312";
+  wdt:P625 "Point(-8.610833333 41.15)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q909420, wd:Q2652989, wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Porto"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1313> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1313> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1313> owl:sameAs wd:Q200459;
+  dct:spatial wd:Q322792 .
+
+wd:Q200459 wdt:P6324 "1313";
+  wdt:P625 "Point(-8.75713 41.39158)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q909420, wd:Q2652989, wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Póvoa de Varzim"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1314> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1314> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1314> owl:sameAs wd:Q917330;
+  dct:spatial wd:Q322792 .
+
+wd:Q917330 wdt:P6324 "1314";
+  wdt:P625 "Point(-8.4775 41.3425)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Santo Tirso"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1315> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1315> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1315> owl:sameAs wd:Q604262;
+  dct:spatial wd:Q322792 .
+
+wd:Q604262 wdt:P6324 "1315";
+  wdt:P625 "Point(-8.5 41.183333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q909420, wd:Q2652989, wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Valongo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1316> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1316> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1316> owl:sameAs wd:Q917313;
+  dct:spatial wd:Q322792 .
+
+wd:Q917313 wdt:P6324 "1316";
+  wdt:P625 "Point(-8.75 41.35)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q909420, wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila do Conde"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1317> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1317> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1317> owl:sameAs wd:Q191135;
+  dct:spatial wd:Q322792 .
+
+wd:Q191135 wdt:P6324 "1317";
+  wdt:P625 "Point(-8.616666666 41.133333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q909420, wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila Nova de Gaia"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1318> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1318> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1318> owl:sameAs wd:Q987964;
+  dct:spatial wd:Q322792 .
+
+wd:Q987964 wdt:P6324 "1318";
+  wdt:P625 "Point(-8.559611111 41.337388888)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q2652989, wd:Q322792;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Trofa"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1401> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1401> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1401> owl:sameAs wd:Q331191;
+  dct:spatial wd:Q244510 .
+
+wd:Q331191 wdt:P6324 "1401";
+  wdt:P625 "Point(-8.197819444 39.464444444)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q747780;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Abrantes"@pt .
+
+wd:Q244510 rdfs:label "Santarém"@pt;
+  wdt:P31 wd:Q3032141 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1402> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1402> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1402> owl:sameAs wd:Q986107;
+  dct:spatial wd:Q244510 .
+
+wd:Q986107 wdt:P6324 "1402";
+  wdt:P625 "Point(-8.666666666 39.466666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q747780;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Alcanena"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1403> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1403> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1403> owl:sameAs wd:Q841235;
+  dct:spatial wd:Q244510 .
+
+wd:Q841235 wdt:P6324 "1403";
+  wdt:P625 "Point(-8.633333333 39.216666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q1501301;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Almeirim"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1404> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1404> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1404> owl:sameAs wd:Q999923;
+  dct:spatial wd:Q244510 .
+
+wd:Q999923 wdt:P6324 "1404";
+  wdt:P625 "Point(-8.584972222 39.259305555)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q1501301;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Alpiarça"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1405> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1405> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1405> owl:sameAs wd:Q571140;
+  dct:spatial wd:Q244510 .
+
+wd:Q571140 wdt:P6324 "1405";
+  wdt:P625 "Point(-8.816666666 38.983333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q1501301;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Benavente"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1406> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1406> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1406> owl:sameAs wd:Q841304;
+  dct:spatial wd:Q244510 .
+
+wd:Q841304 wdt:P6324 "1406";
+  wdt:P625 "Point(-8.783333333 39.15)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q1501301;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Cartaxo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1407> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1407> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1407> owl:sameAs wd:Q1000093;
+  dct:spatial wd:Q244510 .
+
+wd:Q1000093 wdt:P6324 "1407";
+  wdt:P625 "Point(-8.483333333 39.35)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q1501301;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Chamusca"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1408> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1408> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1408> owl:sameAs wd:Q1003157;
+  dct:spatial wd:Q244510 .
+
+wd:Q1003157 wdt:P6324 "1408";
+  wdt:P625 "Point(-8.333333333 39.483333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q747780;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Constância"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1409> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1409> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1409> owl:sameAs wd:Q1000052;
+  dct:spatial wd:Q244510 .
+
+wd:Q1000052 wdt:P6324 "1409";
+  wdt:P625 "Point(-8.533333333 38.95)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q1501301;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Coruche"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1410> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1410> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1410> owl:sameAs wd:Q990422;
+  dct:spatial wd:Q244510 .
+
+wd:Q990422 wdt:P6324 "1410";
+  wdt:P625 "Point(-8.466666666 39.466666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q747780;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Entroncamento"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1411> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1411> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1411> owl:sameAs wd:Q995202;
+  dct:spatial wd:Q244510 .
+
+wd:Q995202 wdt:P6324 "1411";
+  wdt:P625 "Point(-8.283333333 39.7)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q747780;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Ferreira do Zêzere"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1412> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1412> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1412> owl:sameAs wd:Q1012522;
+  dct:spatial wd:Q244510 .
+
+wd:Q1012522 wdt:P6324 "1412";
+  wdt:P625 "Point(-8.483333333 39.4)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q1501301;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Golegã"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1413> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1413> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1413> owl:sameAs wd:Q1012723;
+  dct:spatial wd:Q244510 .
+
+wd:Q1012723 wdt:P6324 "1413";
+  wdt:P625 "Point(-8.0 39.55)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q747780;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Mação"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1414> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1414> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1414> owl:sameAs wd:Q941958;
+  dct:spatial wd:Q244510 .
+
+wd:Q941958 wdt:P6324 "1414";
+  wdt:P625 "Point(-8.933333333 39.333333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q1501301;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Rio Maior"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1415> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1415> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1415> owl:sameAs wd:Q1027809;
+  dct:spatial wd:Q244510 .
+
+wd:Q1027809 wdt:P6324 "1415";
+  wdt:P625 "Point(-8.783333333 39.016666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q1501301;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Salvaterra de Magos"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1416> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1416> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1416> owl:sameAs wd:Q273877;
+  dct:spatial wd:Q244510 .
+
+wd:Q273877 wdt:P6324 "1416";
+  wdt:P625 "Point(-8.686944444 39.239166666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Santarém"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1417> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1417> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1417> owl:sameAs wd:Q635165;
+  dct:spatial wd:Q244510 .
+
+wd:Q635165 wdt:P6324 "1417";
+  wdt:P625 "Point(-8.166666666 39.533333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q747780;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Sardoal"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1418> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1418> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1418> owl:sameAs wd:Q622817;
+  dct:spatial wd:Q244510 .
+
+wd:Q622817 wdt:P6324 "1418";
+  wdt:P625 "Point(-8.416666666 39.6)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q747780;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Tomar"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1419> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1419> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1419> owl:sameAs wd:Q81139;
+  dct:spatial wd:Q244510 .
+
+wd:Q81139 wdt:P6324 "1419";
+  wdt:P625 "Point(-8.533333333 39.483333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q747780;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Torres Novas"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1420> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1420> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1420> owl:sameAs wd:Q995176;
+  dct:spatial wd:Q244510 .
+
+wd:Q995176 wdt:P6324 "1420";
+  wdt:P625 "Point(-8.431094609 39.458132834)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q747780;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila Nova da Barquinha"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1421> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1421> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1421> owl:sameAs wd:Q771546;
+  dct:spatial wd:Q244510 .
+
+wd:Q771546 wdt:P6324 "1421";
+  wdt:P625 "Point(-8.583333333 39.65)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q244510, wd:Q747780;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Ourém"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1501> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1501> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1501> owl:sameAs wd:Q850697;
+  dct:spatial wd:Q274109 .
+
+wd:Q850697 wdt:P6324 "1501";
+  wdt:P625 "Point(-8.513333333 38.3725)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274109, wd:Q644592;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Alcácer do Sal"@pt .
+
+wd:Q274109 rdfs:label "Setúbal"@pt;
+  wdt:P31 wd:Q3032141 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1502> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1502> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1502> owl:sameAs wd:Q605319;
+  dct:spatial wd:Q274109 .
+
+wd:Q605319 wdt:P6324 "1502";
+  wdt:P625 "Point(-8.960833333 38.755277777)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1503171, wd:Q274109, wd:Q2392329;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Alcochete"@pt .
+
+wd:Q1503171 rdfs:label "Península de Setúbal"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1503> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1503> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1503> owl:sameAs wd:Q328015;
+  dct:spatial wd:Q274109 .
+
+wd:Q328015 wdt:P6324 "1503";
+  wdt:P625 "Point(-9.15833333 38.68027778)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1503171, wd:Q274109;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Almada"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1504> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1504> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1504> owl:sameAs wd:Q217394;
+  dct:spatial wd:Q274109 .
+
+wd:Q217394 wdt:P6324 "1504";
+  wdt:P625 "Point(-9.073277777 38.660888888)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1503171, wd:Q274109;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Barreiro"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1505> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1505> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1505> owl:sameAs wd:Q986019;
+  dct:spatial wd:Q274109 .
+
+wd:Q986019 wdt:P6324 "1505";
+  wdt:P625 "Point(-8.568896 38.176809)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274109, wd:Q644592;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Grândola"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1506> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1506> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1506> owl:sameAs wd:Q933912;
+  dct:spatial wd:Q274109 .
+
+wd:Q933912 wdt:P6324 "1506";
+  wdt:P625 "Point(-8.983333333 38.65)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1503171, wd:Q274109;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Moita"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1507> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1507> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1507> owl:sameAs wd:Q826511;
+  dct:spatial wd:Q274109 .
+
+wd:Q826511 wdt:P6324 "1507";
+  wdt:P625 "Point(-8.975666666 38.704888888)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1503171, wd:Q274109;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Montijo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1508> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1508> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1508> owl:sameAs wd:Q850855;
+  dct:spatial wd:Q274109 .
+
+wd:Q850855 wdt:P6324 "1508";
+  wdt:P625 "Point(-8.89908 38.567489)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1503171, wd:Q274109;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Palmela"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1509> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1509> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1509> owl:sameAs wd:Q990433;
+  dct:spatial wd:Q274109 .
+
+wd:Q990433 wdt:P6324 "1509";
+  wdt:P625 "Point(-8.683333333 38.0)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274109, wd:Q644592;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Santiago do Cacém"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1510> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1510> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1510> owl:sameAs wd:Q990448;
+  dct:spatial wd:Q274109 .
+
+wd:Q990448 wdt:P6324 "1510";
+  wdt:P625 "Point(-9.1072662 38.6422246)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1503171, wd:Q274109;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Seixal"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1511> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1511> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1511> owl:sameAs wd:Q1006408;
+  dct:spatial wd:Q274109 .
+
+wd:Q1006408 wdt:P6324 "1511";
+  wdt:P625 "Point(-9.099638888 38.443722222)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1503171, wd:Q274109;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Sesimbra"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1512> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1512> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1512> owl:sameAs wd:Q173699;
+  dct:spatial wd:Q274109 .
+
+wd:Q173699 wdt:P6324 "1512";
+  wdt:P625 "Point(-8.892611111 38.524305555)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1503171, wd:Q274109;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Setúbal"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1513> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1513> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1513> owl:sameAs wd:Q372922;
+  dct:spatial wd:Q274109 .
+
+wd:Q372922 wdt:P6324 "1513";
+  wdt:P625 "Point(-8.864166666 37.954722222)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q274109, wd:Q644592;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Sines"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1601> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1601> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1601> owl:sameAs wd:Q490302;
+  dct:spatial wd:Q326214 .
+
+wd:Q490302 wdt:P6324 "1601";
+  wdt:P625 "Point(-8.416666666 41.85)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q326214;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Arcos de Valdevez"@pt .
+
+wd:Q326214 rdfs:label "Viana do Castelo"@pt;
+  wdt:P31 wd:Q3032141 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1602> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1602> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1602> owl:sameAs wd:Q1029544;
+  dct:spatial wd:Q326214 .
+
+wd:Q1029544 wdt:P6324 "1602";
+  wdt:P625 "Point(-8.833333333 41.833333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q326214, wd:Q1248507;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Caminha"@pt .
+
+wd:Q1248507 rdfs:label "Alto Minho"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1603> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1603> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1603> owl:sameAs wd:Q491888;
+  dct:spatial wd:Q326214 .
+
+wd:Q491888 wdt:P6324 "1603";
+  wdt:P625 "Point(-8.266666666 42.116666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q326214, wd:Q1248507;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Melgaço"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1604> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1604> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1604> owl:sameAs wd:Q425738;
+  dct:spatial wd:Q326214 .
+
+wd:Q425738 wdt:P6324 "1604";
+  wdt:P625 "Point(-8.48 42.073333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q326214, wd:Q1248507;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Monção"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1605> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1605> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1605> owl:sameAs wd:Q489105;
+  dct:spatial wd:Q326214 .
+
+wd:Q489105 wdt:P6324 "1605";
+  wdt:P625 "Point(-8.562180555 41.912683333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q326214, wd:Q1248507;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Paredes de Coura"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1606> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1606> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1606> owl:sameAs wd:Q491484;
+  dct:spatial wd:Q326214 .
+
+wd:Q491484 wdt:P6324 "1606";
+  wdt:P625 "Point(-8.416666666 41.8)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q326214, wd:Q1248507;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Ponte da Barca"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1607> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1607> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1607> owl:sameAs wd:Q490180;
+  dct:spatial wd:Q326214 .
+
+wd:Q490180 wdt:P6324 "1607";
+  wdt:P625 "Point(-8.583333333 41.766666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q326214, wd:Q1248507;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Ponte de Lima"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1608> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1608> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1608> owl:sameAs wd:Q492475;
+  dct:spatial wd:Q326214 .
+
+wd:Q492475 wdt:P6324 "1608";
+  wdt:P625 "Point(-8.63388 42.02821)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q326214, wd:Q1248507;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Valença"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1609> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1609> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1609> owl:sameAs wd:Q208158;
+  dct:spatial wd:Q326214 .
+
+wd:Q208158 wdt:P6324 "1609";
+  wdt:P625 "Point(-8.833333333 41.7)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q326214, wd:Q1248507;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Viana do Castelo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1610> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1610> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1610> owl:sameAs wd:Q164434;
+  dct:spatial wd:Q326214 .
+
+wd:Q164434 wdt:P6324 "1610";
+  wdt:P625 "Point(-8.733333333 41.933333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q512317, wd:Q326214, wd:Q1248507;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila Nova de Cerveira"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1701> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1701> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1701> owl:sameAs wd:Q712064;
+  dct:spatial wd:Q379372 .
+
+wd:Q712064 wdt:P6324 "1701";
+  wdt:P625 "Point(-7.474889 41.276444)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1252756, wd:Q379372, wd:Q369458;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Alijó"@pt .
+
+wd:Q379372 rdfs:label "Vila Real"@pt;
+  wdt:P31 wd:Q3032141 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1702> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1702> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1702> owl:sameAs wd:Q894746;
+  dct:spatial wd:Q379372 .
+
+wd:Q894746 wdt:P6324 "1702";
+  wdt:P625 "Point(-7.666666666 41.683333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q379372, wd:Q369458, wd:Q9608393;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Boticas"@pt .
+
+wd:Q9608393 rdfs:label "Alto Tâmega e Barroso"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1703> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1703> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1703> owl:sameAs wd:Q504580;
+  dct:spatial wd:Q379372 .
+
+wd:Q504580 wdt:P6324 "1703";
+  wdt:P625 "Point(-7.470680555 41.739869444)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q379372, wd:Q369458;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Chaves"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1704> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1704> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1704> owl:sameAs wd:Q1006385;
+  dct:spatial wd:Q379372 .
+
+wd:Q1006385 wdt:P6324 "1704";
+  wdt:P625 "Point(-7.883333333 41.166666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1252756, wd:Q379372, wd:Q369458;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Mesão Frio"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1705> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1705> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1705> owl:sameAs wd:Q932771;
+  dct:spatial wd:Q379372 .
+
+wd:Q932771 wdt:P6324 "1705";
+  wdt:P625 "Point(-7.95 41.4)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q379372, wd:Q369458, wd:Q634735;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Mondim de Basto"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1706> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1706> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1706> owl:sameAs wd:Q757860;
+  dct:spatial wd:Q379372 .
+
+wd:Q757860 wdt:P6324 "1706";
+  wdt:P625 "Point(-7.783333333 41.816666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q379372, wd:Q369458, wd:Q9608393;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Montalegre"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1707> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1707> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1707> owl:sameAs wd:Q513049;
+  dct:spatial wd:Q379372 .
+
+wd:Q513049 wdt:P6324 "1707";
+  wdt:P625 "Point(-7.45 41.4)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1252756, wd:Q379372, wd:Q369458;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Murça"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1708> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1708> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1708> owl:sameAs wd:Q757858;
+  dct:spatial wd:Q379372 .
+
+wd:Q757858 wdt:P6324 "1708";
+  wdt:P625 "Point(-7.789014 41.163176)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1252756, wd:Q379372, wd:Q369458;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Peso da Régua"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1709> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1709> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1709> owl:sameAs wd:Q1006378;
+  dct:spatial wd:Q379372 .
+
+wd:Q1006378 wdt:P6324 "1709";
+  wdt:P625 "Point(-7.8 41.516666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q379372, wd:Q369458, wd:Q9608393;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Ribeira de Pena"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1710> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1710> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1710> owl:sameAs wd:Q1006389;
+  dct:spatial wd:Q379372 .
+
+wd:Q1006389 wdt:P6324 "1710";
+  wdt:P625 "Point(-7.575051666 41.265101944)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1252756, wd:Q379372, wd:Q369458;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Sabrosa"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1711> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1711> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1711> owl:sameAs wd:Q1006372;
+  dct:spatial wd:Q379372 .
+
+wd:Q1006372 wdt:P6324 "1711";
+  wdt:P625 "Point(-7.783333333 41.2)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q1252756, wd:Q379372, wd:Q369458;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Santa Marta de Penaguião"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1712> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1712> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1712> owl:sameAs wd:Q757856;
+  dct:spatial wd:Q379372 .
+
+wd:Q757856 wdt:P6324 "1712";
+  wdt:P625 "Point(-7.316666666 41.6)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q379372, wd:Q369458, wd:Q9608393;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Valpaços"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1713> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1713> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1713> owl:sameAs wd:Q1006397;
+  dct:spatial wd:Q379372 .
+
+wd:Q1006397 wdt:P6324 "1713";
+  wdt:P625 "Point(-7.633333333 41.483333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q379372, wd:Q369458, wd:Q9608393;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila Pouca de Aguiar"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1714> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1714> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1714> owl:sameAs wd:Q503856;
+  dct:spatial wd:Q379372 .
+
+wd:Q503856 wdt:P6324 "1714";
+  wdt:P625 "Point(-7.746111111 41.295277777)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q379372, wd:Q369458;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila Real"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1801> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1801> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1801> owl:sameAs wd:Q558610;
+  dct:spatial wd:Q273525 .
+
+wd:Q558610 wdt:P6324 "1801";
+  wdt:P625 "Point(-7.683333333 41.116666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273525, wd:Q1252756, wd:Q369458;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Armamar"@pt .
+
+wd:Q273525 rdfs:label "Viseu"@pt;
+  wdt:P31 wd:Q3032141 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1802> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1802> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1802> owl:sameAs wd:Q796938;
+  dct:spatial wd:Q273525 .
+
+wd:Q796938 wdt:P6324 "1802";
+  wdt:P625 "Point(-8.0 40.433333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q792092, wd:Q273525, wd:Q1269630;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Carregal do Sal"@pt .
+
+wd:Q792092 rdfs:label "Beira Alta"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1803> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1803> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1803> owl:sameAs wd:Q861199;
+  dct:spatial wd:Q273525 .
+
+wd:Q861199 wdt:P6324 "1803";
+  wdt:P625 "Point(-7.933333333 40.9)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q792092, wd:Q273525, wd:Q1269630;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Castro Daire"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1804> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1804> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1804> owl:sameAs wd:Q861464;
+  dct:spatial wd:Q273525 .
+
+wd:Q861464 wdt:P6324 "1804";
+  wdt:P625 "Point(-8.083333333 41.066666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273525, wd:Q909420, wd:Q18355583;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Cinfães"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1805> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1805> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1805> owl:sameAs wd:Q117591;
+  dct:spatial wd:Q273525 .
+
+wd:Q117591 wdt:P6324 "1805";
+  wdt:P625 "Point(-7.81 41.098330555)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273525, wd:Q1252756, wd:Q369458;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Lamego"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1806> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1806> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1806> owl:sameAs wd:Q597789;
+  dct:spatial wd:Q273525 .
+
+wd:Q597789 wdt:P6324 "1806";
+  wdt:P625 "Point(-7.766666666 40.6)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q792092, wd:Q273525, wd:Q1269630;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Mangualde"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1807> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1807> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1807> owl:sameAs wd:Q862822;
+  dct:spatial wd:Q273525 .
+
+wd:Q862822 wdt:P6324 "1807";
+  wdt:P625 "Point(-7.615833333 40.981944444)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q792092, wd:Q273525, wd:Q1252756;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Moimenta da Beira"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1808> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1808> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1808> owl:sameAs wd:Q861592;
+  dct:spatial wd:Q273525 .
+
+wd:Q861592 wdt:P6324 "1808";
+  wdt:P625 "Point(-8.216666666 40.383333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q10358780, wd:Q792092, wd:Q273525;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Mortágua"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1809> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1809> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1809> owl:sameAs wd:Q687790;
+  dct:spatial wd:Q273525 .
+
+wd:Q687790 wdt:P6324 "1809";
+  wdt:P625 "Point(-7.85 40.516666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q792092, wd:Q273525, wd:Q1269630;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Nelas"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1810> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1810> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1810> owl:sameAs wd:Q861584;
+  dct:spatial wd:Q273525 .
+
+wd:Q861584 wdt:P6324 "1810";
+  wdt:P625 "Point(-8.166666666 40.733333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q792092, wd:Q273525, wd:Q1269630;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Oliveira de Frades"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1811> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1811> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1811> owl:sameAs wd:Q780374;
+  dct:spatial wd:Q273525 .
+
+wd:Q780374 wdt:P6324 "1811";
+  wdt:P625 "Point(-7.683333333 40.666666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q792092, wd:Q273525, wd:Q1269630;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Penalva do Castelo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1812> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1812> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1812> owl:sameAs wd:Q861589;
+  dct:spatial wd:Q273525 .
+
+wd:Q861589 wdt:P6324 "1812";
+  wdt:P625 "Point(-7.383333333 40.983333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q792092, wd:Q273525, wd:Q1252756;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Penedono"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1813> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1813> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1813> owl:sameAs wd:Q863692;
+  dct:spatial wd:Q273525 .
+
+wd:Q863692 wdt:P6324 "1813";
+  wdt:P625 "Point(-7.95 41.1)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273525, wd:Q909420, wd:Q18355583;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Resende"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1814> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1814> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1814> owl:sameAs wd:Q861208;
+  dct:spatial wd:Q273525 .
+
+wd:Q861208 wdt:P6324 "1814";
+  wdt:P625 "Point(-8.133333333 40.4)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q792092, wd:Q273525, wd:Q1269630;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Santa Comba Dão"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1815> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1815> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1815> owl:sameAs wd:Q1010466;
+  dct:spatial wd:Q273525 .
+
+wd:Q1010466 wdt:P6324 "1815";
+  wdt:P625 "Point(-7.4 41.133333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273525, wd:Q1252756, wd:Q369458;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "São João da Pesqueira"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1816> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1816> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1816> owl:sameAs wd:Q1484005;
+  dct:spatial wd:Q273525 .
+
+wd:Q1484005 wdt:P6324 "1816";
+  wdt:P625 "Point(-8.066666666 40.75)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q792092, wd:Q273525, wd:Q1269630;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "São Pedro do Sul"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1817> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1817> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1817> owl:sameAs wd:Q923784;
+  dct:spatial wd:Q273525 .
+
+wd:Q923784 wdt:P6324 "1817";
+  wdt:P625 "Point(-7.716666666 40.733333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q792092, wd:Q273525, wd:Q1269630;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Sátão"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1818> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1818> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1818> owl:sameAs wd:Q1003140;
+  dct:spatial wd:Q273525 .
+
+wd:Q1003140 wdt:P6324 "1818";
+  wdt:P625 "Point(-7.483333333 40.9)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q792092, wd:Q273525, wd:Q1252756;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Sernancelhe"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1819> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1819> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1819> owl:sameAs wd:Q1010659;
+  dct:spatial wd:Q273525 .
+
+wd:Q1010659 wdt:P6324 "1819";
+  wdt:P625 "Point(-7.566666666 41.116666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273525, wd:Q1252756, wd:Q369458;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Tabuaço"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1820> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1820> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1820> owl:sameAs wd:Q990460;
+  dct:spatial wd:Q273525 .
+
+wd:Q990460 wdt:P6324 "1820";
+  wdt:P625 "Point(-7.783333333 41.016666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273525, wd:Q1252756, wd:Q792090;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Tarouca"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1821> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1821> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1821> owl:sameAs wd:Q796656;
+  dct:spatial wd:Q273525 .
+
+wd:Q796656 wdt:P6324 "1821";
+  wdt:P625 "Point(-8.083333333 40.516666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273525, wd:Q1269630, wd:Q792090;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Tondela"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1822> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1822> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1822> owl:sameAs wd:Q1003146;
+  dct:spatial wd:Q273525 .
+
+wd:Q1003146 wdt:P6324 "1822";
+  wdt:P625 "Point(-7.733333333 40.85)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273525, wd:Q265402;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila Nova de Paiva"@pt .
+
+wd:Q265402 rdfs:label "Comunidade Intermunicipal Viseu Dão Lafões"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1823> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1823> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1823> owl:sameAs wd:Q117676;
+  dct:spatial wd:Q273525 .
+
+wd:Q117676 wdt:P6324 "1823";
+  wdt:P625 "Point(-7.913888888 40.6575)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273525;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Viseu"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/1824> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/1824> .
+
+<https://w3id.org/ws-megsi-g7/municipio/1824> owl:sameAs wd:Q1012714;
+  dct:spatial wd:Q273525 .
+
+wd:Q1012714 wdt:P6324 "1824";
+  wdt:P625 "Point(-8.116666666 40.7)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q273525, wd:Q265402;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vouzela"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/3101> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/3101> .
+
+<https://w3id.org/ws-megsi-g7/municipio/3101> owl:sameAs wd:Q757078;
+  dct:spatial wd:Q26253 .
+
+wd:Q757078 wdt:P6324 "3101";
+  wdt:P625 "Point(-17.166666666 32.733333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26253;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Calheta"@pt .
+
+wd:Q26253 rdfs:label "Madeira"@pt;
+  wdt:P31 wd:Q2914565 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/3102> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/3102> .
+
+<https://w3id.org/ws-megsi-g7/municipio/3102> owl:sameAs wd:Q623736;
+  dct:spatial wd:Q26253 .
+
+wd:Q623736 wdt:P6324 "3102";
+  wdt:P625 "Point(-16.966666666 32.65)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26253;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Câmara de Lobos"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/3103> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/3103> .
+
+<https://w3id.org/ws-megsi-g7/municipio/3103> owl:sameAs wd:Q25444;
+  dct:spatial wd:Q26253 .
+
+wd:Q25444 wdt:P6324 "3103";
+  wdt:P625 "Point(-16.916666666 32.65)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26253;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Funchal"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/3104> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/3104> .
+
+<https://w3id.org/ws-megsi-g7/municipio/3104> owl:sameAs wd:Q693243;
+  dct:spatial wd:Q26253 .
+
+wd:Q693243 wdt:P6324 "3104";
+  wdt:P625 "Point(-16.766666666 32.716666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26253;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Machico"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/3105> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/3105> .
+
+<https://w3id.org/ws-megsi-g7/municipio/3105> owl:sameAs wd:Q943911;
+  dct:spatial wd:Q26253 .
+
+wd:Q943911 wdt:P6324 "3105";
+  wdt:P625 "Point(-17.104166666 32.681111111)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26253;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Ponta do Sol"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/3106> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/3106> .
+
+<https://w3id.org/ws-megsi-g7/municipio/3106> owl:sameAs wd:Q221412;
+  dct:spatial wd:Q26253 .
+
+wd:Q221412 wdt:P6324 "3106";
+  wdt:P625 "Point(-17.166666666 32.866666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26253;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Porto Moniz"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/3107> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/3107> .
+
+<https://w3id.org/ws-megsi-g7/municipio/3107> owl:sameAs wd:Q250139;
+  dct:spatial wd:Q26253 .
+
+wd:Q250139 wdt:P6324 "3107";
+  wdt:P625 "Point(-17.063888888 32.672222222)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26253;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Ribeira Brava"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/3108> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/3108> .
+
+<https://w3id.org/ws-megsi-g7/municipio/3108> owl:sameAs wd:Q658823;
+  dct:spatial wd:Q26253 .
+
+wd:Q658823 wdt:P6324 "3108";
+  wdt:P625 "Point(-16.83088 32.67495)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26253;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Santa Cruz"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/3109> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/3109> .
+
+<https://w3id.org/ws-megsi-g7/municipio/3109> owl:sameAs wd:Q752123;
+  dct:spatial wd:Q26253 .
+
+wd:Q752123 wdt:P6324 "3109";
+  wdt:P625 "Point(-16.866666666 32.8)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26253;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Santana"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/3110> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/3110> .
+
+<https://w3id.org/ws-megsi-g7/municipio/3110> owl:sameAs wd:Q304464;
+  dct:spatial wd:Q26253 .
+
+wd:Q304464 wdt:P6324 "3110";
+  wdt:P625 "Point(-17.043333333 32.796666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26253;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "São Vicente"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/3201> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/3201> .
+
+<https://w3id.org/ws-megsi-g7/municipio/3201> owl:sameAs wd:Q27320;
+  dct:spatial wd:Q26253 .
+
+wd:Q27320 wdt:P6324 "3201";
+  wdt:P625 "Point(-16.356388888 33.061944444)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q26253;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Porto Santo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4101> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4101> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4101> owl:sameAs wd:Q1003164;
+  dct:spatial wd:Q25263 .
+
+wd:Q1003164 wdt:P6324 "4101";
+  wdt:P625 "Point(-25.145 36.945)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila do Porto"@pt .
+
+wd:Q25263 rdfs:label "Açores"@pt;
+  wdt:P31 wd:Q2914565 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4201> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4201> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4201> owl:sameAs wd:Q564759;
+  dct:spatial wd:Q25263 .
+
+wd:Q564759 wdt:P6324 "4201";
+  wdt:P625 "Point(-25.583333333 37.75)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q2451729;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Lagoa"@pt .
+
+wd:Q2451729 rdfs:label "Santa Cruz"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4202> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4202> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4202> owl:sameAs wd:Q564762;
+  dct:spatial wd:Q25263 .
+
+wd:Q564762 wdt:P6324 "4202";
+  wdt:P625 "Point(-25.15 37.833333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Nordeste"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4203> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4203> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4203> owl:sameAs wd:Q208149;
+  dct:spatial wd:Q25263 .
+
+wd:Q208149 wdt:P6324 "4203";
+  wdt:P625 "Point(-25.67 37.74)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Ponta Delgada"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4204> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4204> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4204> owl:sameAs wd:Q565726;
+  dct:spatial wd:Q25263 .
+
+wd:Q565726 wdt:P6324 "4204";
+  wdt:P625 "Point(-25.245 37.746)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Povoação"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4205> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4205> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4205> owl:sameAs wd:Q565312;
+  dct:spatial wd:Q25263 .
+
+wd:Q565312 wdt:P6324 "4205";
+  wdt:P625 "Point(-25.516666666 37.816666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Ribeira Grande"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4206> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4206> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4206> owl:sameAs wd:Q565290;
+  dct:spatial wd:Q25263 .
+
+wd:Q565290 wdt:P6324 "4206";
+  wdt:P625 "Point(-25.433333333 37.716666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Vila Franca do Campo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4301> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4301> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4301> owl:sameAs wd:Q193677;
+  dct:spatial wd:Q25263 .
+
+wd:Q193677 wdt:P6324 "4301";
+  wdt:P625 "Point(-27.215277777 38.655833333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Angra do Heroísmo"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4302> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4302> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4302> owl:sameAs wd:Q73046;
+  dct:spatial wd:Q25263 .
+
+wd:Q73046 wdt:P6324 "4302";
+  wdt:P625 "Point(-27.066666666 38.733333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Praia da Vitória"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4401> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4401> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4401> owl:sameAs wd:Q1010463;
+  dct:spatial wd:Q25263 .
+
+wd:Q1010463 wdt:P6324 "4401";
+  wdt:P625 "Point(-28.016666666 39.083333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Santa Cruz da Graciosa"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4501> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4501> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4501> owl:sameAs wd:Q1019047;
+  dct:spatial wd:Q25263 .
+
+wd:Q1019047 wdt:P6324 "4501";
+  wdt:P625 "Point(-28.016666666 38.6)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Calheta"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4502> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4502> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4502> owl:sameAs wd:Q1010468;
+  dct:spatial wd:Q25263 .
+
+wd:Q1010468 wdt:P6324 "4502";
+  wdt:P625 "Point(-28.207944444 38.681722222)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Velas"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4601> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4601> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4601> owl:sameAs wd:Q1019053;
+  dct:spatial wd:Q25263 .
+
+wd:Q1019053 wdt:P6324 "4601";
+  wdt:P625 "Point(-28.25 38.4)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Lajes do Pico"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4602> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4602> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4602> owl:sameAs wd:Q1002565;
+  dct:spatial wd:Q25263 .
+
+wd:Q1002565 wdt:P6324 "4602";
+  wdt:P625 "Point(-28.52343 38.53559)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Madalena"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4603> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4603> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4603> owl:sameAs wd:Q1019042;
+  dct:spatial wd:Q25263 .
+
+wd:Q1019042 wdt:P6324 "4603";
+  wdt:P625 "Point(-28.316666666 38.516666666)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "São Roque do Pico"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4701> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4701> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4701> owl:sameAs wd:Q990385;
+  dct:spatial wd:Q25263 .
+
+wd:Q990385 wdt:P6324 "4701";
+  wdt:P625 "Point(-28.633333333 38.533333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Horta"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4801> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4801> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4801> owl:sameAs wd:Q1021452;
+  dct:spatial wd:Q25263 .
+
+wd:Q1021452 wdt:P6324 "4801";
+  wdt:P625 "Point(-31.166666666 39.383333333)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Lajes das Flores"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4802> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4802> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4802> owl:sameAs wd:Q1003134;
+  dct:spatial wd:Q25263 .
+
+wd:Q1003134 wdt:P6324 "4802";
+  wdt:P625 "Point(-31.116666666 39.45)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Santa Cruz das Flores"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4901> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4901> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4901> owl:sameAs wd:Q1006836;
+  dct:spatial wd:Q25263 .
+
+wd:Q1006836 wdt:P6324 "4901";
+  wdt:P625 "Point(-31.1125 39.673055555)"^^<http://www.opengis.net/ont/geosparql#wktLiteral>;
+  wdt:P131 wd:Q25263;
+  wdt:P31 wd:Q13217644;
+  rdfs:label "Município do Corvo"@pt .

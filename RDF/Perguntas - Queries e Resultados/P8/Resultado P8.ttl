@@ -1,0 +1,235 @@
+@prefix ws: <https://w3id.org/ws-megsi-g7/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf4j: <http://rdf4j.org/schema/rdf4j#> .
+@prefix sesame: <http://www.openrdf.org/schema/sesame#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix fn: <http://www.w3.org/2005/xpath-functions#> .
+
+ws:catalogo-enriquecimento a dcat:Catalog;
+  dcat:dataset <https://w3id.org/ws-megsi-g7/dataset/ine-populacao-residente>, <https://w3id.org/ws-megsi-g7/dataset/ine-densidade-populacional>,
+    <https://w3id.org/ws-megsi-g7/dataset/wikidata-municipios> .
+
+<https://w3id.org/ws-megsi-g7/dataset/ine-populacao-residente> a dcat:Dataset;
+  dct:title "População residente por município 2017–2019"@pt;
+  dct:publisher <https://w3id.org/ws-megsi-g7/agente/ine>;
+  dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/ine-populacao-residente-csv>,
+    <https://w3id.org/ws-megsi-g7/distribuicao/ine-populacao-residente-rdf> .
+
+<https://w3id.org/ws-megsi-g7/agente/ine> foaf:name "Instituto Nacional de Estatística"@pt .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/ine-populacao-residente-csv> a dcat:Distribution;
+  dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+  dcat:downloadURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/csv/PopulacaoResidente-2017-2019.csv> .
+
+ws:catalogo a dcat:Catalog;
+  dcat:dataset <https://dados.gov.pt/datasets/despesas-municipais-2017>, <https://dados.gov.pt/datasets/despesas-municipais-2018-1>,
+    <https://dados.gov.pt/datasets/despesas-municipais-2019>, <https://dados.gov.pt/datasets/qualidade-gestao-publica-2017-1>,
+    <https://dados.gov.pt/datasets/qualidade-gestao-publica-2018-1>, <https://dados.gov.pt/datasets/qualidade-gestao-publica-2019>,
+    <https://dados.gov.pt/datasets/receitas-municipais-2017>, <https://dados.gov.pt/datasets/receitas-municipais-2018-1>,
+    <https://dados.gov.pt/datasets/receitas-municipais-2019>, <https://dados.gov.pt/datasets/recursos-humanos-2017>,
+    <https://dados.gov.pt/datasets/recursos-humanos-2018-1>, <https://dados.gov.pt/datasets/recursos-humanos-2019> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/ine-populacao-residente-rdf> a dcat:Distribution;
+  dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+  dcat:downloadURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/rdf/populacao-residente-2017-2019.ttl> .
+
+<https://w3id.org/ws-megsi-g7/dataset/ine-densidade-populacional> a dcat:Dataset;
+  dct:title "Densidade populacional por município 2017–2019"@pt;
+  dct:publisher <https://w3id.org/ws-megsi-g7/agente/ine>;
+  dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/ine-densidade-populacional-csv>,
+    <https://w3id.org/ws-megsi-g7/distribuicao/ine-densidade-populacional-rdf> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/ine-densidade-populacional-csv> a dcat:Distribution;
+  dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+  dcat:downloadURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/csv/DensidadePopulacional-2017-2019.csv> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/ine-densidade-populacional-rdf> a dcat:Distribution;
+  dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+  dcat:downloadURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/rdf/densidade-populacional-2017-2019.ttl> .
+
+<https://w3id.org/ws-megsi-g7/dataset/wikidata-municipios> a dcat:Dataset;
+  dct:title "Municípios portugueses na Wikidata"@pt;
+  dct:publisher <https://w3id.org/ws-megsi-g7/agente/wikidata>;
+  dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/wikidata-municipios-rdf>,
+    <https://w3id.org/ws-megsi-g7/distribuicao/wikidata-municipios-ligacoes> .
+
+<https://w3id.org/ws-megsi-g7/agente/wikidata> foaf:name "Wikidata (Wikimedia Foundation)"@pt .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/wikidata-municipios-rdf> a dcat:Distribution;
+  dct:license <http://publications.europa.eu/resource/authority/licence/CC0>;
+  dcat:downloadURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/rdf/wikidata-municipios.ttl> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/wikidata-municipios-ligacoes> a dcat:Distribution;
+  dct:license <http://publications.europa.eu/resource/authority/licence/CC0>;
+  dcat:downloadURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/rdf/ligacoes-wikidata.ttl> .
+
+<https://dados.gov.pt/datasets/despesas-municipais-2017> dct:title "Despesas Municipais 2017"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/despesas-municipais/2017/T4/4801> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/despesas-municipais-2017>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4801>;
+  ws:ano "2017"^^xsd:gYear .
+
+<https://w3id.org/ws-megsi-g7/registo/populacao/2017/4801> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4801>;
+  ws:ano "2017"^^xsd:gYear;
+  <https://w3id.org/ws-megsi-g7/indicador/demografia/populacao_residente> 1439 .
+
+<https://w3id.org/ws-megsi-g7/indicador/demografia/populacao_residente> dct:source
+    <https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008273&lang=PT> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4801> owl:sameAs <http://www.wikidata.org/entity/Q1021452> .
+
+<https://w3id.org/ws-megsi-g7/registo/densidade/2017/4801> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4801>;
+  ws:ano "2017"^^xsd:gYear;
+  <https://w3id.org/ws-megsi-g7/indicador/demografia/densidade_populacional> 20.5 .
+
+<https://w3id.org/ws-megsi-g7/indicador/demografia/densidade_populacional> dct:source
+    <https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008337&lang=PT> .
+
+<https://dados.gov.pt/datasets/despesas-municipais-2018-1> dct:title "Despesas Municipais 2018"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/despesas-municipais/2018/T4/4901> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/despesas-municipais-2018-1>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4901>;
+  ws:ano "2018"^^xsd:gYear .
+
+<https://w3id.org/ws-megsi-g7/registo/populacao/2018/4901> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4901>;
+  ws:ano "2018"^^xsd:gYear;
+  <https://w3id.org/ws-megsi-g7/indicador/demografia/populacao_residente> 387 .
+
+<https://w3id.org/ws-megsi-g7/municipio/4901> owl:sameAs <http://www.wikidata.org/entity/Q1006836> .
+
+<https://w3id.org/ws-megsi-g7/registo/densidade/2018/4901> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4901>;
+  ws:ano "2018"^^xsd:gYear;
+  <https://w3id.org/ws-megsi-g7/indicador/demografia/densidade_populacional> 22.6 .
+
+<https://dados.gov.pt/datasets/despesas-municipais-2019> dct:title "Despesas Municipais 2019"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/despesas-municipais/2019/T4/4901> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/despesas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4901>;
+  ws:ano "2019"^^xsd:gYear .
+
+<https://w3id.org/ws-megsi-g7/registo/populacao/2019/4901> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4901>;
+  ws:ano "2019"^^xsd:gYear;
+  <https://w3id.org/ws-megsi-g7/indicador/demografia/populacao_residente> 380 .
+
+<https://w3id.org/ws-megsi-g7/registo/densidade/2019/4901> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4901>;
+  ws:ano "2019"^^xsd:gYear;
+  <https://w3id.org/ws-megsi-g7/indicador/demografia/densidade_populacional> 22.2 .
+
+<https://dados.gov.pt/datasets/qualidade-gestao-publica-2017-1> dct:title "Qualidade da Gestão Pública e Sustentabilidade Financeira 2017"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/qualidade-gestao-publica/2017/T4/4901> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/qualidade-gestao-publica-2017-1>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4901>;
+  ws:ano "2017"^^xsd:gYear .
+
+<https://w3id.org/ws-megsi-g7/registo/populacao/2017/4901> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4901>;
+  ws:ano "2017"^^xsd:gYear;
+  <https://w3id.org/ws-megsi-g7/indicador/demografia/populacao_residente> 388 .
+
+<https://w3id.org/ws-megsi-g7/registo/densidade/2017/4901> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4901>;
+  ws:ano "2017"^^xsd:gYear;
+  <https://w3id.org/ws-megsi-g7/indicador/demografia/densidade_populacional> 22.7 .
+
+<https://dados.gov.pt/datasets/qualidade-gestao-publica-2018-1> dct:title "Qualidade da Gestão Pública e Sustentabilidade Financeira 2018"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/qualidade-gestao-publica/2018/T4/4901> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/qualidade-gestao-publica-2018-1>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4901>;
+  ws:ano "2018"^^xsd:gYear .
+
+<https://dados.gov.pt/datasets/qualidade-gestao-publica-2019> dct:title "Qualidade da Gestão Pública e Sustentabilidade Financeira 2019"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/qualidade-gestao-publica/2019/T4/4901> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/qualidade-gestao-publica-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4901>;
+  ws:ano "2019"^^xsd:gYear .
+
+<https://dados.gov.pt/datasets/receitas-municipais-2017> dct:title "Receitas Municipais 2017"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2017/T4/4901> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2017>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4901>;
+  ws:ano "2017"^^xsd:gYear .
+
+<https://dados.gov.pt/datasets/receitas-municipais-2018-1> dct:title "Receitas Municipais 2018"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2018/T4/4802> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2018-1>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4802>;
+  ws:ano "2018"^^xsd:gYear .
+
+<https://w3id.org/ws-megsi-g7/registo/populacao/2018/4802> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4802>;
+  ws:ano "2018"^^xsd:gYear;
+  <https://w3id.org/ws-megsi-g7/indicador/demografia/populacao_residente> 2049 .
+
+<https://w3id.org/ws-megsi-g7/municipio/4802> owl:sameAs <http://www.wikidata.org/entity/Q1003134> .
+
+<https://w3id.org/ws-megsi-g7/registo/densidade/2018/4802> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4802>;
+  ws:ano "2018"^^xsd:gYear;
+  <https://w3id.org/ws-megsi-g7/indicador/demografia/densidade_populacional> 28.9 .
+
+<https://dados.gov.pt/datasets/receitas-municipais-2019> dct:title "Receitas Municipais 2019"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4802> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4802>;
+  ws:ano "2019"^^xsd:gYear .
+
+<https://w3id.org/ws-megsi-g7/registo/populacao/2019/4802> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4802>;
+  ws:ano "2019"^^xsd:gYear;
+  <https://w3id.org/ws-megsi-g7/indicador/demografia/populacao_residente> 2023 .
+
+<https://w3id.org/ws-megsi-g7/registo/densidade/2019/4802> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4802>;
+  ws:ano "2019"^^xsd:gYear;
+  <https://w3id.org/ws-megsi-g7/indicador/demografia/densidade_populacional> 28.5 .
+
+<https://dados.gov.pt/datasets/recursos-humanos-2017> dct:title "Recursos Humanos dos Municípios 2017"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/recursos-humanos/2017/A/4901> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/recursos-humanos-2017>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4901>;
+  ws:ano "2017"^^xsd:gYear .
+
+<https://dados.gov.pt/datasets/recursos-humanos-2018-1> dct:title "Recursos Humanos dos Municípios 2018"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/recursos-humanos/2018/T4/4801> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/recursos-humanos-2018-1>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4801>;
+  ws:ano "2018"^^xsd:gYear .
+
+<https://w3id.org/ws-megsi-g7/registo/populacao/2018/4801> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4801>;
+  ws:ano "2018"^^xsd:gYear;
+  <https://w3id.org/ws-megsi-g7/indicador/demografia/populacao_residente> 1420 .
+
+<https://w3id.org/ws-megsi-g7/registo/densidade/2018/4801> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4801>;
+  ws:ano "2018"^^xsd:gYear;
+  <https://w3id.org/ws-megsi-g7/indicador/demografia/densidade_populacional> 20.3 .
+
+<https://dados.gov.pt/datasets/recursos-humanos-2019> dct:title "Recursos Humanos dos Municípios 2019"@pt .
+
+<https://w3id.org/ws-megsi-g7/registo/recursos-humanos/2019/T4/4901> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/recursos-humanos-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4901>;
+  ws:ano "2019"^^xsd:gYear .

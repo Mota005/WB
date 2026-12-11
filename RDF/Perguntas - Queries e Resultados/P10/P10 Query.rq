@@ -1,0 +1,72 @@
+# P10 — Municipios da DGAL com ligacoes Wikidata e informacao geografica.
+# Um registo DGAL por municipio: receitas-municipais-2019, periodo T4.
+# A Wikidata fornece P6324 (codigo INE), P625 (coordenadas),
+# P131 (unidades administrativas) e P31 (tipo de entidade).
+# dct:spatial e opcional, pois pertence ao enriquecimento territorial adicional.
+# O resultado e um grafo RDF (CONSTRUCT), exportavel em Turtle.
+
+PREFIX ws:   <https://w3id.org/ws-megsi-g7/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX wd:   <http://www.wikidata.org/entity/>
+PREFIX wdt:  <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+CONSTRUCT {
+  ws:catalogo dcat:dataset <https://dados.gov.pt/datasets/receitas-municipais-2019> .
+
+  ?registoDGAL a ws:RegistoMunicipal ;
+               dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019> ;
+               ws:municipio ?municipio .
+
+  ?municipio owl:sameAs ?entidadeWikidata ;
+             dct:spatial ?territorio .
+
+  ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                   wdt:P625 ?coordenadas ;
+                   wdt:P131 ?unidadeAdministrativa ;
+                   wdt:P31 ?tipoMunicipio ;
+                   rdfs:label ?nomeMunicipio .
+
+  ?unidadeAdministrativa rdfs:label ?nomeUnidade ;
+                         wdt:P31 ?tipoUnidade .
+  ?territorio rdfs:label ?nomeTerritorio .
+}
+WHERE {
+  ws:catalogo dcat:dataset <https://dados.gov.pt/datasets/receitas-municipais-2019> .
+
+  ?registoDGAL a ws:RegistoMunicipal ;
+               dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019> ;
+               ws:municipio ?municipio ;
+               ws:ano "2019"^^xsd:gYear ;
+               ws:periodo "T4" .
+
+  ?municipio owl:sameAs ?entidadeWikidata .
+  ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                   wdt:P625 ?coordenadas .
+
+  FILTER(STR(?codigoINE) = STRAFTER(STR(?municipio), "/municipio/"))
+
+  OPTIONAL {
+    ?entidadeWikidata rdfs:label ?nomeMunicipio .
+    FILTER(LANG(?nomeMunicipio) = "pt")
+  }
+  OPTIONAL { ?entidadeWikidata wdt:P31 ?tipoMunicipio . }
+  OPTIONAL {
+    ?entidadeWikidata wdt:P131 ?unidadeAdministrativa .
+    OPTIONAL {
+      ?unidadeAdministrativa rdfs:label ?nomeUnidade .
+      FILTER(LANG(?nomeUnidade) = "pt")
+    }
+    OPTIONAL { ?unidadeAdministrativa wdt:P31 ?tipoUnidade . }
+  }
+  OPTIONAL {
+    ?municipio dct:spatial ?territorio .
+    OPTIONAL {
+      ?territorio rdfs:label ?nomeTerritorio .
+      FILTER(LANG(?nomeTerritorio) = "pt")
+    }
+  }
+}

@@ -1,0 +1,288 @@
+@prefix ws: <https://w3id.org/ws-megsi-g7/> .
+@prefix rec: <https://w3id.org/ws-megsi-g7/indicador/receitas-municipais/> .
+@prefix demo: <https://w3id.org/ws-megsi-g7/indicador/demografia/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix wdt: <http://www.wikidata.org/prop/direct/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf4j: <http://rdf4j.org/schema/rdf4j#> .
+@prefix sesame: <http://www.openrdf.org/schema/sesame#> .
+@prefix fn: <http://www.w3.org/2005/xpath-functions#> .
+
+ws:catalogo dcat:dataset <https://dados.gov.pt/datasets/receitas-municipais-2019> .
+
+<https://w3id.org/ws-megsi-g7/resultado/receitas-por-habitante-2019/4901> a prov:Entity;
+  dct:title "Município do Corvo"@pt;
+  dct:identifier "4901";
+  dct:description "Receitas totais por habitante em 2019 (EUR/habitante), usando receitas T4 da DGAL e populacao residente do INE."@pt;
+  dct:subject <https://w3id.org/ws-megsi-g7/municipio/4901>;
+  dct:source <https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4901>,
+    <https://w3id.org/ws-megsi-g7/registo/populacao/2019/4901>;
+  dct:date "2019"^^xsd:gYear;
+  rdf:value 5565.19 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4901> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4901>;
+  ws:ano "2019"^^xsd:gYear;
+  ws:periodo "T4";
+  rec:receitas_totais 2114771.08 .
+
+<https://w3id.org/ws-megsi-g7/registo/populacao/2019/4901> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4901>;
+  ws:ano "2019"^^xsd:gYear;
+  demo:populacao_residente 380 .
+
+demo:populacao_residente dct:source <https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008273&lang=PT> .
+
+<https://w3id.org/ws-megsi-g7/municipio/4901> owl:sameAs <http://www.wikidata.org/entity/Q1006836> .
+
+<http://www.wikidata.org/entity/Q1006836> wdt:P6324 "4901";
+  rdfs:label "Município do Corvo"@pt .
+
+<https://w3id.org/ws-megsi-g7/resultado/receitas-por-habitante-2019/0708> a prov:Entity;
+  dct:title "Mourão"@pt;
+  dct:identifier "0708";
+  dct:description "Receitas totais por habitante em 2019 (EUR/habitante), usando receitas T4 da DGAL e populacao residente do INE."@pt;
+  dct:subject <https://w3id.org/ws-megsi-g7/municipio/0708>;
+  dct:source <https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0708>,
+    <https://w3id.org/ws-megsi-g7/registo/populacao/2019/0708>;
+  dct:date "2019"^^xsd:gYear;
+  rdf:value 4426.82 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0708> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0708>;
+  ws:ano "2019"^^xsd:gYear;
+  ws:periodo "T4";
+  rec:receitas_totais 10478291.36 .
+
+<https://w3id.org/ws-megsi-g7/registo/populacao/2019/0708> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0708>;
+  ws:ano "2019"^^xsd:gYear;
+  demo:populacao_residente 2367 .
+
+<https://w3id.org/ws-megsi-g7/municipio/0708> owl:sameAs <http://www.wikidata.org/entity/Q1005121> .
+
+<http://www.wikidata.org/entity/Q1005121> wdt:P6324 "0708";
+  rdfs:label "Mourão"@pt .
+
+<https://w3id.org/ws-megsi-g7/resultado/receitas-por-habitante-2019/0404> a prov:Entity;
+  dct:title "Freixo de Espada à Cinta"@pt;
+  dct:identifier "0404";
+  dct:description "Receitas totais por habitante em 2019 (EUR/habitante), usando receitas T4 da DGAL e populacao residente do INE."@pt;
+  dct:subject <https://w3id.org/ws-megsi-g7/municipio/0404>;
+  dct:source <https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0404>,
+    <https://w3id.org/ws-megsi-g7/registo/populacao/2019/0404>;
+  dct:date "2019"^^xsd:gYear;
+  rdf:value 4300.34 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0404> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0404>;
+  ws:ano "2019"^^xsd:gYear;
+  ws:periodo "T4";
+  rec:receitas_totais 14427650.54 .
+
+<https://w3id.org/ws-megsi-g7/registo/populacao/2019/0404> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0404>;
+  ws:ano "2019"^^xsd:gYear;
+  demo:populacao_residente 3355 .
+
+<https://w3id.org/ws-megsi-g7/municipio/0404> owl:sameAs <http://www.wikidata.org/entity/Q551684> .
+
+<http://www.wikidata.org/entity/Q551684> wdt:P6324 "0404";
+  rdfs:label "Freixo de Espada à Cinta"@pt .
+
+<https://w3id.org/ws-megsi-g7/resultado/receitas-por-habitante-2019/0612> a prov:Entity;
+  dct:title "Pampilhosa da Serra"@pt;
+  dct:identifier "0612";
+  dct:description "Receitas totais por habitante em 2019 (EUR/habitante), usando receitas T4 da DGAL e populacao residente do INE."@pt;
+  dct:subject <https://w3id.org/ws-megsi-g7/municipio/0612>;
+  dct:source <https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0612>,
+    <https://w3id.org/ws-megsi-g7/registo/populacao/2019/0612>;
+  dct:date "2019"^^xsd:gYear;
+  rdf:value 3878.37 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0612> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0612>;
+  ws:ano "2019"^^xsd:gYear;
+  ws:periodo "T4";
+  rec:receitas_totais 15920728.27 .
+
+<https://w3id.org/ws-megsi-g7/registo/populacao/2019/0612> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0612>;
+  ws:ano "2019"^^xsd:gYear;
+  demo:populacao_residente 4105 .
+
+<https://w3id.org/ws-megsi-g7/municipio/0612> owl:sameAs <http://www.wikidata.org/entity/Q1000099> .
+
+<http://www.wikidata.org/entity/Q1000099> wdt:P6324 "0612";
+  rdfs:label "Pampilhosa da Serra"@pt .
+
+<https://w3id.org/ws-megsi-g7/resultado/receitas-por-habitante-2019/0802> a prov:Entity;
+  dct:title "Alcoutim"@pt;
+  dct:identifier "0802";
+  dct:description "Receitas totais por habitante em 2019 (EUR/habitante), usando receitas T4 da DGAL e populacao residente do INE."@pt;
+  dct:subject <https://w3id.org/ws-megsi-g7/municipio/0802>;
+  dct:source <https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0802>,
+    <https://w3id.org/ws-megsi-g7/registo/populacao/2019/0802>;
+  dct:date "2019"^^xsd:gYear;
+  rdf:value 3759.2 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0802> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0802>;
+  ws:ano "2019"^^xsd:gYear;
+  ws:periodo "T4";
+  rec:receitas_totais 9725062.18 .
+
+<https://w3id.org/ws-megsi-g7/registo/populacao/2019/0802> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0802>;
+  ws:ano "2019"^^xsd:gYear;
+  demo:populacao_residente 2587 .
+
+<https://w3id.org/ws-megsi-g7/municipio/0802> owl:sameAs <http://www.wikidata.org/entity/Q1000041> .
+
+<http://www.wikidata.org/entity/Q1000041> wdt:P6324 "0802";
+  rdfs:label "Alcoutim"@pt .
+
+<https://w3id.org/ws-megsi-g7/resultado/receitas-por-habitante-2019/0506> a prov:Entity;
+  dct:title "Oleiros"@pt;
+  dct:identifier "0506";
+  dct:description "Receitas totais por habitante em 2019 (EUR/habitante), usando receitas T4 da DGAL e populacao residente do INE."@pt;
+  dct:subject <https://w3id.org/ws-megsi-g7/municipio/0506>;
+  dct:source <https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0506>,
+    <https://w3id.org/ws-megsi-g7/registo/populacao/2019/0506>;
+  dct:date "2019"^^xsd:gYear;
+  rdf:value 3075.06 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0506> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0506>;
+  ws:ano "2019"^^xsd:gYear;
+  ws:periodo "T4";
+  rec:receitas_totais 14883268.0 .
+
+<https://w3id.org/ws-megsi-g7/registo/populacao/2019/0506> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0506>;
+  ws:ano "2019"^^xsd:gYear;
+  demo:populacao_residente 4840 .
+
+<https://w3id.org/ws-megsi-g7/municipio/0506> owl:sameAs <http://www.wikidata.org/entity/Q1012719> .
+
+<http://www.wikidata.org/entity/Q1012719> wdt:P6324 "0506";
+  rdfs:label "Oleiros"@pt .
+
+<https://w3id.org/ws-megsi-g7/resultado/receitas-por-habitante-2019/4801> a prov:Entity;
+  dct:title "Lajes das Flores"@pt;
+  dct:identifier "4801";
+  dct:description "Receitas totais por habitante em 2019 (EUR/habitante), usando receitas T4 da DGAL e populacao residente do INE."@pt;
+  dct:subject <https://w3id.org/ws-megsi-g7/municipio/4801>;
+  dct:source <https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4801>,
+    <https://w3id.org/ws-megsi-g7/registo/populacao/2019/4801>;
+  dct:date "2019"^^xsd:gYear;
+  rdf:value 2876.3 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4801> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4801>;
+  ws:ano "2019"^^xsd:gYear;
+  ws:periodo "T4";
+  rec:receitas_totais 4078596.99 .
+
+<https://w3id.org/ws-megsi-g7/registo/populacao/2019/4801> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4801>;
+  ws:ano "2019"^^xsd:gYear;
+  demo:populacao_residente 1418 .
+
+<https://w3id.org/ws-megsi-g7/municipio/4801> owl:sameAs <http://www.wikidata.org/entity/Q1021452> .
+
+<http://www.wikidata.org/entity/Q1021452> wdt:P6324 "4801";
+  rdfs:label "Lajes das Flores"@pt .
+
+<https://w3id.org/ws-megsi-g7/resultado/receitas-por-habitante-2019/0209> a prov:Entity;
+  dct:title "Mértola"@pt;
+  dct:identifier "0209";
+  dct:description "Receitas totais por habitante em 2019 (EUR/habitante), usando receitas T4 da DGAL e populacao residente do INE."@pt;
+  dct:subject <https://w3id.org/ws-megsi-g7/municipio/0209>;
+  dct:source <https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0209>,
+    <https://w3id.org/ws-megsi-g7/registo/populacao/2019/0209>;
+  dct:date "2019"^^xsd:gYear;
+  rdf:value 2826.58 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0209> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0209>;
+  ws:ano "2019"^^xsd:gYear;
+  ws:periodo "T4";
+  rec:receitas_totais 17830039.57 .
+
+<https://w3id.org/ws-megsi-g7/registo/populacao/2019/0209> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0209>;
+  ws:ano "2019"^^xsd:gYear;
+  demo:populacao_residente 6308 .
+
+<https://w3id.org/ws-megsi-g7/municipio/0209> owl:sameAs <http://www.wikidata.org/entity/Q551056> .
+
+<http://www.wikidata.org/entity/Q551056> wdt:P6324 "0209";
+  rdfs:label "Mértola"@pt .
+
+<https://w3id.org/ws-megsi-g7/resultado/receitas-por-habitante-2019/4206> a prov:Entity;
+  dct:title "Vila Franca do Campo"@pt;
+  dct:identifier "4206";
+  dct:description "Receitas totais por habitante em 2019 (EUR/habitante), usando receitas T4 da DGAL e populacao residente do INE."@pt;
+  dct:subject <https://w3id.org/ws-megsi-g7/municipio/4206>;
+  dct:source <https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4206>,
+    <https://w3id.org/ws-megsi-g7/registo/populacao/2019/4206>;
+  dct:date "2019"^^xsd:gYear;
+  rdf:value 2810.47 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/4206> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4206>;
+  ws:ano "2019"^^xsd:gYear;
+  ws:periodo "T4";
+  rec:receitas_totais 29153007.79 .
+
+<https://w3id.org/ws-megsi-g7/registo/populacao/2019/4206> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/4206>;
+  ws:ano "2019"^^xsd:gYear;
+  demo:populacao_residente 10373 .
+
+<https://w3id.org/ws-megsi-g7/municipio/4206> owl:sameAs <http://www.wikidata.org/entity/Q565290> .
+
+<http://www.wikidata.org/entity/Q565290> wdt:P6324 "4206";
+  rdfs:label "Vila Franca do Campo"@pt .
+
+<https://w3id.org/ws-megsi-g7/resultado/receitas-por-habitante-2019/0204> a prov:Entity;
+  dct:title "Barrancos"@pt;
+  dct:identifier "0204";
+  dct:description "Receitas totais por habitante em 2019 (EUR/habitante), usando receitas T4 da DGAL e populacao residente do INE."@pt;
+  dct:subject <https://w3id.org/ws-megsi-g7/municipio/0204>;
+  dct:source <https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0204>,
+    <https://w3id.org/ws-megsi-g7/registo/populacao/2019/0204>;
+  dct:date "2019"^^xsd:gYear;
+  rdf:value 2729.41 .
+
+<https://w3id.org/ws-megsi-g7/registo/receitas-municipais/2019/T4/0204> a ws:RegistoMunicipal;
+  dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019>;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0204>;
+  ws:ano "2019"^^xsd:gYear;
+  ws:periodo "T4";
+  rec:receitas_totais 4219660.39 .
+
+<https://w3id.org/ws-megsi-g7/registo/populacao/2019/0204> a ws:RegistoDemografico;
+  ws:municipio <https://w3id.org/ws-megsi-g7/municipio/0204>;
+  ws:ano "2019"^^xsd:gYear;
+  demo:populacao_residente 1546 .
+
+<https://w3id.org/ws-megsi-g7/municipio/0204> owl:sameAs <http://www.wikidata.org/entity/Q368867> .
+
+<http://www.wikidata.org/entity/Q368867> wdt:P6324 "0204";
+  rdfs:label "Barrancos"@pt .

@@ -1,0 +1,96 @@
+PREFIX ws:   <https://w3id.org/ws-megsi-g7/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+
+# P8: fontes externas documentadas no catalogo de enriquecimento
+# e exemplos de ligacoes aos registos da DGAL (uma testemunha por dataset).
+# Nao cria uma relacao direta entre os dois catalogos.
+CONSTRUCT {
+  ws:catalogo-enriquecimento a dcat:Catalog ;
+      dcat:dataset ?datasetExterno .
+
+  ?datasetExterno a dcat:Dataset ;
+      dct:title ?tituloExterno ;
+      dct:publisher ?publicador ;
+      dcat:distribution ?distribuicao .
+
+  ?publicador foaf:name ?nomePublicador .
+  ?distribuicao a dcat:Distribution ;
+      dct:license ?licenca ;
+      dcat:downloadURL ?downloadURL .
+
+  ws:catalogo a dcat:Catalog ;
+      dcat:dataset ?datasetDGAL .
+
+  ?datasetDGAL dct:title ?tituloDGAL .
+
+  ?registoDGAL a ws:RegistoMunicipal ;
+      dct:isPartOf ?datasetDGAL ;
+      ws:municipio ?municipio ;
+      ws:ano ?ano .
+
+  ?registoINE a ws:RegistoDemografico ;
+      ws:municipio ?municipio ;
+      ws:ano ?ano ;
+      ?indicador ?valor .
+
+  ?indicador dct:source ?fonteINE .
+  ?municipio owl:sameAs ?entidadeWikidata .
+}
+WHERE {
+  {
+    # Metadados das tres fontes (dois datasets INE, um Wikidata).
+    ws:catalogo-enriquecimento a dcat:Catalog ;
+        dcat:dataset ?datasetExterno .
+
+    ?datasetExterno a dcat:Dataset ;
+        dct:title ?tituloExterno ;
+        dct:publisher ?publicador ;
+        dcat:distribution ?distribuicao .
+
+    ?publicador foaf:name ?nomePublicador .
+    ?distribuicao a dcat:Distribution ;
+        dct:license ?licenca .
+
+    OPTIONAL { ?distribuicao dcat:downloadURL ?downloadURL . }
+    FILTER(LANGMATCHES(LANG(?tituloExterno), "pt"))
+  }
+  UNION
+  {
+    # Um registo DGAL por dataset, para demonstrar com triplos reais
+    # o percurso DGAL -> municipio e ano -> INE / Wikidata.
+    {
+      SELECT ?datasetDGAL (SAMPLE(?registoCandidato) AS ?registoDGAL)
+      WHERE {
+        ws:catalogo dcat:dataset ?datasetDGAL .
+        ?registoCandidato a ws:RegistoMunicipal ;
+            dct:isPartOf ?datasetDGAL .
+      }
+      GROUP BY ?datasetDGAL
+    }
+
+    ?datasetDGAL dct:title ?tituloDGAL .
+    FILTER(LANGMATCHES(LANG(?tituloDGAL), "pt"))
+
+    ?registoDGAL a ws:RegistoMunicipal ;
+        dct:isPartOf ?datasetDGAL ;
+        ws:municipio ?municipio ;
+        ws:ano ?ano .
+
+    VALUES ?indicador {
+      <https://w3id.org/ws-megsi-g7/indicador/demografia/populacao_residente>
+      <https://w3id.org/ws-megsi-g7/indicador/demografia/densidade_populacional>
+    }
+
+    ?registoINE a ws:RegistoDemografico ;
+        ws:municipio ?municipio ;
+        ws:ano ?ano ;
+        ?indicador ?valor .
+
+    ?indicador dct:source ?fonteINE .
+
+    OPTIONAL { ?municipio owl:sameAs ?entidadeWikidata . }
+  }
+}

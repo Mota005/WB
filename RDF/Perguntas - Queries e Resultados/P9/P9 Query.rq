@@ -1,0 +1,86 @@
+# P9 — Top 10 municipios com maiores receitas totais por habitante em 2019.
+# DGAL: receitas totais no T4 de 2019; INE: populacao residente em 2019.
+# O resultado e um grafo RDF (CONSTRUCT) com os valores calculados e a sua proveniencia.
+# Os triplos Turtle nao preservam ordem: a selecao dos 10 maiores e feita na subquery.
+
+PREFIX ws:   <https://w3id.org/ws-megsi-g7/>
+PREFIX rec:  <https://w3id.org/ws-megsi-g7/indicador/receitas-municipais/>
+PREFIX demo: <https://w3id.org/ws-megsi-g7/indicador/demografia/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX wdt:  <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+CONSTRUCT {
+  ws:catalogo dcat:dataset <https://dados.gov.pt/datasets/receitas-municipais-2019> .
+
+  ?resultado a prov:Entity ;
+             dct:title ?nome ;
+             dct:identifier ?codigoINE ;
+             dct:description "Receitas totais por habitante em 2019 (EUR/habitante), usando receitas T4 da DGAL e populacao residente do INE."@pt ;
+             dct:subject ?municipio ;
+             dct:source ?regReceitas, ?regPopulacao ;
+             dct:date "2019"^^xsd:gYear ;
+             rdf:value ?eurosPorHabitante .
+
+  ?regReceitas a ws:RegistoMunicipal ;
+               dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019> ;
+               ws:municipio ?municipio ;
+               ws:ano "2019"^^xsd:gYear ;
+               ws:periodo "T4" ;
+               rec:receitas_totais ?receitasTotais .
+
+  ?regPopulacao a ws:RegistoDemografico ;
+                ws:municipio ?municipio ;
+                ws:ano "2019"^^xsd:gYear ;
+                demo:populacao_residente ?populacao .
+
+  demo:populacao_residente dct:source ?fonteINE .
+  ?municipio owl:sameAs ?entidadeWikidata .
+  ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                   rdfs:label ?nome .
+}
+WHERE {
+  {
+    SELECT ?municipio ?entidadeWikidata ?codigoINE ?nome
+           ?regReceitas ?regPopulacao ?receitasTotais ?populacao
+           ?eurosPorHabitante
+    WHERE {
+      ws:catalogo dcat:dataset <https://dados.gov.pt/datasets/receitas-municipais-2019> .
+
+      ?regReceitas a ws:RegistoMunicipal ;
+                   dct:isPartOf <https://dados.gov.pt/datasets/receitas-municipais-2019> ;
+                   ws:municipio ?municipio ;
+                   ws:ano "2019"^^xsd:gYear ;
+                   ws:periodo "T4" ;
+                   rec:receitas_totais ?receitasTotais .
+
+      ?regPopulacao a ws:RegistoDemografico ;
+                    ws:municipio ?municipio ;
+                    ws:ano "2019"^^xsd:gYear ;
+                    demo:populacao_residente ?populacao .
+
+      ?municipio owl:sameAs ?entidadeWikidata .
+      ?entidadeWikidata wdt:P6324 ?codigoINE ;
+                       rdfs:label ?nome .
+
+      FILTER(LANG(?nome) = "pt" && ?populacao > 0)
+
+      BIND(xsd:decimal(?receitasTotais) / xsd:decimal(?populacao)
+           AS ?valorExato)
+      BIND(ROUND(?valorExato * 100) / 100 AS ?eurosPorHabitante)
+    }
+    ORDER BY DESC(?valorExato) ?codigoINE
+    LIMIT 10
+  }
+
+  demo:populacao_residente dct:source ?fonteINE .
+  BIND(IRI(CONCAT(
+    "https://w3id.org/ws-megsi-g7/resultado/receitas-por-habitante-2019/",
+    ENCODE_FOR_URI(STR(?codigoINE))
+  )) AS ?resultado)
+}

@@ -1,85 +1,48 @@
-# P2: Evolucao dos trabalhadores e despesas com pessoal (2017–2019)
-# Trabalhadores: registos anuais (A); despesas com pessoal: T4 nos 3 anos.
-
 PREFIX ws:   <https://w3id.org/ws-megsi-g7/>
-PREFIX rh:   <https://w3id.org/ws-megsi-g7/indicador/recursos-humanos/>
-PREFIX desp: <https://w3id.org/ws-megsi-g7/indicador/despesas-municipais/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
 PREFIX dct:  <http://purl.org/dc/terms/>
-PREFIX owl:  <http://www.w3.org/2002/07/owl#>
-PREFIX wdt:  <http://www.wikidata.org/prop/direct/>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
 
-SELECT ?codigoINE ?municipio
-       ?trabalhadores2017 ?trabalhadores2018 ?trabalhadores2019
-       ?despesaPessoal2017 ?despesaPessoal2018 ?despesaPessoal2019
-       ?variacaoTrabalhadores ?variacaoTrabalhadoresPct
-       ?variacaoDespesaPessoalEUR ?variacaoDespesaPessoalPct
-WHERE {
-  # Usar codigo INE para distinguir municipios com o mesmo nome.
-  ?municipioURI owl:sameAs ?entidadeWikidata .
-  ?entidadeWikidata wdt:P6324 ?codigoINE ;
-                   rdfs:label ?municipio .
-  FILTER(LANG(?municipio) = "pt")
+# P2 — Reconstruir em RDF as relacoes entre catalogo, datasets, series e periodos.
+# Executar e escolher Download as -> Turtle no GraphDB.
+CONSTRUCT {
+  ws:catalogo a dcat:Catalog ;
+              dcat:dataset ?dataset .
 
-  # Para testar apenas Braga, retirar o # da proxima linha:
-  # FILTER(?codigoINE = "0303")
+  ?dataset a dcat:Dataset ;
+           dct:title ?tituloDataset ;
+           dcat:inSeries ?serie ;
+           dct:temporal ?periodoDataset .
 
-  # Recursos humanos: 2017, 2018 e 2019 — periodo anual (A).
-  OPTIONAL {
-    ?rh2017 dct:isPartOf <https://dados.gov.pt/datasets/recursos-humanos-2017> ;
-            ws:municipio ?municipioURI ;
-            ws:ano "2017"^^xsd:gYear ;
-            ws:periodo "A" ;
-            rh:totalrh ?trabalhadores2017 .
-  }
-  OPTIONAL {
-    ?rh2018 dct:isPartOf <https://dados.gov.pt/datasets/recursos-humanos-2018-1> ;
-            ws:municipio ?municipioURI ;
-            ws:ano "2018"^^xsd:gYear ;
-            ws:periodo "A" ;
-            rh:totalrh ?trabalhadores2018 .
-  }
-  OPTIONAL {
-    ?rh2019 dct:isPartOf <https://dados.gov.pt/datasets/recursos-humanos-2019> ;
-            ws:municipio ?municipioURI ;
-            ws:ano "2019"^^xsd:gYear ;
-            ws:periodo "A" ;
-            rh:totalrh ?trabalhadores2019 .
-  }
+  ?periodoDataset a dct:PeriodOfTime ;
+                  dcat:startDate ?inicio ;
+                  dcat:endDate ?fim .
 
-  # Despesas municipais com pessoal: quarto trimestre (T4) dos tres anos.
-  OPTIONAL {
-    ?dp2017 dct:isPartOf <https://dados.gov.pt/datasets/despesas-municipais-2017> ;
-            ws:municipio ?municipioURI ;
-            ws:ano "2017"^^xsd:gYear ;
-            ws:periodo "T4" ;
-            desp:despesa_com_pessoal ?despesaPessoal2017 .
-  }
-  OPTIONAL {
-    ?dp2018 dct:isPartOf <https://dados.gov.pt/datasets/despesas-municipais-2018-1> ;
-            ws:municipio ?municipioURI ;
-            ws:ano "2018"^^xsd:gYear ;
-            ws:periodo "T4" ;
-            desp:despesa_com_pessoal ?despesaPessoal2018 .
-  }
-  OPTIONAL {
-    ?dp2019 dct:isPartOf <https://dados.gov.pt/datasets/despesas-municipais-2019> ;
-            ws:municipio ?municipioURI ;
-            ws:ano "2019"^^xsd:gYear ;
-            ws:periodo "T4" ;
-            desp:despesa_com_pessoal ?despesaPessoal2019 .
-  }
+  ?serie a dcat:DatasetSeries ;
+         dct:title ?nomeSerie ;
+         dct:temporal ?periodoSerie .
 
-  # Diferencas absolutas entre 2017 e 2019.
-  BIND(?trabalhadores2019 - ?trabalhadores2017 AS ?variacaoTrabalhadores)
-  BIND(?despesaPessoal2019 - ?despesaPessoal2017 AS ?variacaoDespesaPessoalEUR)
-
-  # Percentagens com duas casas decimais. Sem valor inicial, ou se
-  # for zero, a expressao nao produz valor e a celula fica vazia.
-  BIND(ROUND(10000 * (?trabalhadores2019 - ?trabalhadores2017) / ?trabalhadores2017) / 100
-       AS ?variacaoTrabalhadoresPct)
-  BIND(ROUND(10000 * (?despesaPessoal2019 - ?despesaPessoal2017) / ?despesaPessoal2017) / 100
-       AS ?variacaoDespesaPessoalPct)
+  ?periodoSerie a dct:PeriodOfTime ;
+                dcat:startDate ?inicioSerie ;
+                dcat:endDate ?fimSerie .
 }
-ORDER BY ?codigoINE
+WHERE {
+  ws:catalogo a dcat:Catalog ;
+              dcat:dataset ?dataset .
+
+  ?dataset a dcat:Dataset ;
+           dcat:inSeries ?serie ;
+           dct:title ?tituloDataset ;
+           dct:temporal ?periodoDataset .
+
+  ?serie a dcat:DatasetSeries ;
+         dct:title ?nomeSerie ;
+         dct:temporal ?periodoSerie .
+
+  ?periodoDataset dcat:startDate ?inicio ;
+                  dcat:endDate ?fim .
+
+  ?periodoSerie dcat:startDate ?inicioSerie ;
+                dcat:endDate ?fimSerie .
+
+  FILTER(LANG(?tituloDataset) = "pt" && LANG(?nomeSerie) = "pt")
+}

@@ -1,69 +1,32 @@
-# P7
-# Pergunta: Que diferenças existiram nas despesas municipais com infraestruturas
-# basicas por habitante entre municipios com diferentes densidades populacionais?
-# Metodologia:
-# - euros por habitante = infraestruturas_basicas (T4) / populacao do mesmo ano
-# - grupos FIXOS pela densidade de 2017, para seguir os mesmos municipios:
-#   Baixa (<100 hab./km2), Intermedia (100 a <500), Alta (>=500)
-# - limites definidos para esta analise, nao uma classificacao oficial.
-# - media nao ponderada: cada municipio tem o mesmo peso.
-# - valores em falta nao sao substituidos por zero.
-# Resultado esperado: 9 linhas, 6 colunas.
-# Correcao V2: evita VALUES com duas variaveis (erro de leitura no GraphDB).
-# Em 2017, ha 304 municipios com despesas T4; em 2018/2019, 308.
-
 PREFIX ws:   <https://w3id.org/ws-megsi-g7/>
-PREFIX desp: <https://w3id.org/ws-megsi-g7/indicador/despesas-municipais/>
-PREFIX demo: <https://w3id.org/ws-megsi-g7/indicador/demografia/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
 PREFIX dct:  <http://purl.org/dc/terms/>
-PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
 
-SELECT ?ano ?grupoDensidade
-       (COUNT(DISTINCT ?municipio) AS ?municipiosComDados)
-       (ROUND(AVG(?eurosPorHabitante) * 100) / 100 AS ?mediaEURporHabitante)
-       (ROUND(MIN(?eurosPorHabitante) * 100) / 100 AS ?minimoEURporHabitante)
-       (ROUND(MAX(?eurosPorHabitante) * 100) / 100 AS ?maximoEURporHabitante)
-WHERE {
-  # Apenas os tres datasets de despesas do periodo estudado.
-  # O ano e obtido diretamente dos registos RDF (ws:ano).
-  VALUES ?datasetDespesas {
-    <https://dados.gov.pt/datasets/despesas-municipais-2017>
-    <https://dados.gov.pt/datasets/despesas-municipais-2018-1>
-    <https://dados.gov.pt/datasets/despesas-municipais-2019>
-  }
+CONSTRUCT {
+  ws:catalogo a dcat:Catalog ;
+              dcat:dataset ?dataset .
 
-  # Densidade de 2017: define grupos fixos para comparacao temporal.
-  ?regDensidade a ws:RegistoDemografico ;
-      ws:municipio ?municipio ;
-      ws:ano "2017"^^xsd:gYear ;
-      demo:densidade_populacional ?densidade2017 .
+  ?dataset a dcat:Dataset ;
+           dct:title ?titulo ;
+           dct:accessRights ?condicaoAcesso ;
+           dcat:distribution ?distribuicao .
 
-  # Populacao residente do ano analisado.
-  ?regPopulacao a ws:RegistoDemografico ;
-      ws:municipio ?municipio ;
-      ws:ano ?ano ;
-      demo:populacao_residente ?populacao .
-
-  # Despesas municipais com infraestruturas basicas (T4 do ano).
-  ?regDespesas a ws:RegistoMunicipal ;
-      dct:isPartOf ?datasetDespesas ;
-      ws:municipio ?municipio ;
-      ws:ano ?ano ;
-      ws:periodo "T4" ;
-      desp:infraestruturas_basicas ?despesaInfraestruturas .
-
-  FILTER(?populacao > 0)
-  FILTER(?ano IN (
-    "2017"^^xsd:gYear,
-    "2018"^^xsd:gYear,
-    "2019"^^xsd:gYear
-  ))
-
-  BIND(IF(?densidade2017 < 100, "Baixa (<100 hab./km2)",
-          IF(?densidade2017 < 500, "Intermedia (100-<500 hab./km2)",
-             "Alta (>=500 hab./km2)")) AS ?grupoDensidade)
-
-  BIND(?despesaInfraestruturas / ?populacao AS ?eurosPorHabitante)
+  ?distribuicao a dcat:Distribution ;
+                dct:license ?licenca .
 }
-GROUP BY ?ano ?grupoDensidade
-ORDER BY ?ano ?grupoDensidade
+WHERE {
+  ws:catalogo a dcat:Catalog ;
+              dcat:dataset ?dataset .
+
+  ?dataset a dcat:Dataset ;
+           dct:accessRights ?condicaoAcesso ;
+           dcat:distribution ?distribuicao .
+
+  ?distribuicao a dcat:Distribution ;
+                dct:license ?licenca .
+
+  OPTIONAL {
+    ?dataset dct:title ?titulo .
+    FILTER(LANGMATCHES(LANG(?titulo), "pt"))
+  }
+}

@@ -1,0 +1,94 @@
+@prefix ws: <https://w3id.org/ws-megsi-g7/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf4j: <http://rdf4j.org/schema/rdf4j#> .
+@prefix sesame: <http://www.openrdf.org/schema/sesame#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix fn: <http://www.w3.org/2005/xpath-functions#> .
+
+ws:catalogo a dcat:Catalog;
+  dcat:dataset <https://dados.gov.pt/datasets/despesas-municipais-2017>, <https://dados.gov.pt/datasets/despesas-municipais-2018-1>,
+    <https://dados.gov.pt/datasets/despesas-municipais-2019>, <https://dados.gov.pt/datasets/qualidade-gestao-publica-2017-1>,
+    <https://dados.gov.pt/datasets/qualidade-gestao-publica-2018-1>, <https://dados.gov.pt/datasets/qualidade-gestao-publica-2019>,
+    <https://dados.gov.pt/datasets/receitas-municipais-2017>, <https://dados.gov.pt/datasets/receitas-municipais-2018-1>,
+    <https://dados.gov.pt/datasets/receitas-municipais-2019>, <https://dados.gov.pt/datasets/recursos-humanos-2017>,
+    <https://dados.gov.pt/datasets/recursos-humanos-2018-1>, <https://dados.gov.pt/datasets/recursos-humanos-2019> .
+
+<https://dados.gov.pt/datasets/despesas-municipais-2017> a dcat:Dataset;
+  dct:title "Despesas Municipais 2017"@pt;
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>;
+  dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2017> .
+
+<http://publications.europa.eu/resource/authority/data-theme/ECON> skos:prefLabel
+    "Economia e Finanças"@pt .
+
+<https://w3id.org/ws-megsi-g7/intervalo/2017> dcat:startDate "2017-01-01"^^xsd:date;
+  dcat:endDate "2017-12-31"^^xsd:date .
+
+<https://dados.gov.pt/datasets/despesas-municipais-2018-1> a dcat:Dataset;
+  dct:title "Despesas Municipais 2018"@pt;
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>;
+  dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2018> .
+
+<https://w3id.org/ws-megsi-g7/intervalo/2018> dcat:startDate "2018-01-01"^^xsd:date;
+  dcat:endDate "2018-12-31"^^xsd:date .
+
+<https://dados.gov.pt/datasets/despesas-municipais-2019> a dcat:Dataset;
+  dct:title "Despesas Municipais 2019"@pt;
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>;
+  dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2019> .
+
+<https://w3id.org/ws-megsi-g7/intervalo/2019> dcat:startDate "2019-01-01"^^xsd:date;
+  dcat:endDate "2019-12-31"^^xsd:date .
+
+<https://dados.gov.pt/datasets/qualidade-gestao-publica-2017-1> a dcat:Dataset;
+  dct:title "Qualidade da Gestão Pública e Sustentabilidade Financeira 2017"@pt;
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>, <http://publications.europa.eu/resource/authority/data-theme/GOVE>;
+  dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2017> .
+
+<http://publications.europa.eu/resource/authority/data-theme/GOVE> skos:prefLabel
+    "Governo e Setor Público"@pt .
+
+<https://dados.gov.pt/datasets/qualidade-gestao-publica-2018-1> a dcat:Dataset;
+  dct:title "Qualidade da Gestão Pública e Sustentabilidade Financeira 2018"@pt;
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>, <http://publications.europa.eu/resource/authority/data-theme/GOVE>;
+  dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2018> .
+
+<https://dados.gov.pt/datasets/qualidade-gestao-publica-2019> a dcat:Dataset;
+  dct:title "Qualidade da Gestão Pública e Sustentabilidade Financeira 2019"@pt;
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>, <http://publications.europa.eu/resource/authority/data-theme/GOVE>;
+  dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2019> .
+
+<https://dados.gov.pt/datasets/receitas-municipais-2017> a dcat:Dataset;
+  dct:title "Receitas Municipais 2017"@pt;
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>;
+  dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2017> .
+
+<https://dados.gov.pt/datasets/receitas-municipais-2018-1> a dcat:Dataset;
+  dct:title "Receitas Municipais 2018"@pt;
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>;
+  dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2018> .
+
+<https://dados.gov.pt/datasets/receitas-municipais-2019> a dcat:Dataset;
+  dct:title "Receitas Municipais 2019"@pt;
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>;
+  dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2019> .
+
+<https://dados.gov.pt/datasets/recursos-humanos-2017> a dcat:Dataset;
+  dct:title "Recursos Humanos dos Municípios 2017"@pt;
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/GOVE>;
+  dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2017> .
+
+<https://dados.gov.pt/datasets/recursos-humanos-2018-1> a dcat:Dataset;
+  dct:title "Recursos Humanos dos Municípios 2018"@pt;
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/GOVE>;
+  dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2018> .
+
+<https://dados.gov.pt/datasets/recursos-humanos-2019> a dcat:Dataset;
+  dct:title "Recursos Humanos dos Municípios 2019"@pt;
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/GOVE>;
+  dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2019> .

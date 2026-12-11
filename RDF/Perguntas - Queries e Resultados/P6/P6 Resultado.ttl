@@ -1,0 +1,165 @@
+@prefix ws: <https://w3id.org/ws-megsi-g7/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf4j: <http://rdf4j.org/schema/rdf4j#> .
+@prefix sesame: <http://www.openrdf.org/schema/sesame#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix fn: <http://www.w3.org/2005/xpath-functions#> .
+
+ws:catalogo a dcat:Catalog;
+  dcat:dataset <https://dados.gov.pt/datasets/despesas-municipais-2017>, <https://dados.gov.pt/datasets/despesas-municipais-2018-1>,
+    <https://dados.gov.pt/datasets/despesas-municipais-2019>, <https://dados.gov.pt/datasets/qualidade-gestao-publica-2017-1>,
+    <https://dados.gov.pt/datasets/qualidade-gestao-publica-2018-1>, <https://dados.gov.pt/datasets/qualidade-gestao-publica-2019>,
+    <https://dados.gov.pt/datasets/receitas-municipais-2017>, <https://dados.gov.pt/datasets/receitas-municipais-2018-1>,
+    <https://dados.gov.pt/datasets/receitas-municipais-2019>, <https://dados.gov.pt/datasets/recursos-humanos-2017>,
+    <https://dados.gov.pt/datasets/recursos-humanos-2018-1>, <https://dados.gov.pt/datasets/recursos-humanos-2019> .
+
+<https://dados.gov.pt/datasets/despesas-municipais-2017> a dcat:Dataset;
+  dct:title "Despesas Municipais 2017"@pt;
+  dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-despesas-municipais-2017-csv>;
+  dcat:landingPage <https://dados.gov.pt/datasets/despesas-municipais-2017> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-despesas-municipais-2017-csv> a dcat:Distribution;
+  dct:title "AIIIDM2017.csv"@pt;
+  dct:format <http://publications.europa.eu/resource/authority/file-type/CSV>;
+  dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv>;
+  dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/e0d4ca61-f71a-4e17-a880-2a9476dd3a00>;
+  dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/e0d4ca61-f71a-4e17-a880-2a9476dd3a00> .
+
+<https://dados.gov.pt/datasets/despesas-municipais-2018-1> a dcat:Dataset;
+  dct:title "Despesas Municipais 2018"@pt;
+  dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-despesas-municipais-2018-csv>;
+  dcat:landingPage <https://dados.gov.pt/datasets/despesas-municipais-2018-1> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-despesas-municipais-2018-csv> a dcat:Distribution;
+  dct:title "despesasmunicipais-2018.csv"@pt;
+  dct:format <http://publications.europa.eu/resource/authority/file-type/CSV>;
+  dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv>;
+  dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/5a8f604d-d9b5-4628-a4b3-016b4a8ae095>;
+  dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/5a8f604d-d9b5-4628-a4b3-016b4a8ae095> .
+
+<https://dados.gov.pt/datasets/despesas-municipais-2019> a dcat:Dataset;
+  dct:title "Despesas Municipais 2019"@pt;
+  dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-despesas-municipais-2019-csv>;
+  dcat:landingPage <https://dados.gov.pt/datasets/despesas-municipais-2019> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-despesas-municipais-2019-csv> a dcat:Distribution;
+  dct:title "despesasmunicipais-2019.csv"@pt;
+  dct:format <http://publications.europa.eu/resource/authority/file-type/CSV>;
+  dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv>;
+  dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/c8381a50-808f-495f-af3c-932a37d60c52>;
+  dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/c8381a50-808f-495f-af3c-932a37d60c52> .
+
+<https://dados.gov.pt/datasets/qualidade-gestao-publica-2017-1> a dcat:Dataset;
+  dct:title "Qualidade da Gestão Pública e Sustentabilidade Financeira 2017"@pt;
+  dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-qualidade-gestao-publica-2017-xlsx>;
+  dcat:landingPage <https://dados.gov.pt/datasets/qualidade-gestao-publica-2017-1> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-qualidade-gestao-publica-2017-xlsx>
+  a dcat:Distribution;
+  dct:title "aiqgp2017.xlsx"@pt;
+  dct:format <http://publications.europa.eu/resource/authority/file-type/XLSX>;
+  dcat:mediaType <http://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet>;
+  dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/b7fcb49a-1fcd-45a0-a35b-6e85d241062a>;
+  dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/b7fcb49a-1fcd-45a0-a35b-6e85d241062a> .
+
+<https://dados.gov.pt/datasets/qualidade-gestao-publica-2018-1> a dcat:Dataset;
+  dct:title "Qualidade da Gestão Pública e Sustentabilidade Financeira 2018"@pt;
+  dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-qualidade-gestao-publica-2018-xlsx>;
+  dcat:landingPage <https://dados.gov.pt/datasets/qualidade-gestao-publica-2018-1> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-qualidade-gestao-publica-2018-xlsx>
+  a dcat:Distribution;
+  dct:title "aiqgp2018.xlsx"@pt;
+  dct:format <http://publications.europa.eu/resource/authority/file-type/XLSX>;
+  dcat:mediaType <http://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet>;
+  dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/5b70a071-d088-4908-9990-a3f4495176e7>;
+  dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/5b70a071-d088-4908-9990-a3f4495176e7> .
+
+<https://dados.gov.pt/datasets/qualidade-gestao-publica-2019> a dcat:Dataset;
+  dct:title "Qualidade da Gestão Pública e Sustentabilidade Financeira 2019"@pt;
+  dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-qualidade-gestao-publica-2019-xlsx>;
+  dcat:landingPage <https://dados.gov.pt/datasets/qualidade-gestao-publica-2019> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-qualidade-gestao-publica-2019-xlsx>
+  a dcat:Distribution;
+  dct:title "aiqgp2019.xlsx"@pt;
+  dct:format <http://publications.europa.eu/resource/authority/file-type/XLSX>;
+  dcat:mediaType <http://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet>;
+  dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/41f1f224-4372-4a55-bf94-5a47435d8d0f>;
+  dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/41f1f224-4372-4a55-bf94-5a47435d8d0f> .
+
+<https://dados.gov.pt/datasets/receitas-municipais-2017> a dcat:Dataset;
+  dct:title "Receitas Municipais 2017"@pt;
+  dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-receitas-municipais-2017-csv>;
+  dcat:landingPage <https://dados.gov.pt/datasets/receitas-municipais-2017> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-receitas-municipais-2017-csv> a dcat:Distribution;
+  dct:title "AIIRM2017.csv"@pt;
+  dct:format <http://publications.europa.eu/resource/authority/file-type/CSV>;
+  dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv>;
+  dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/c86a8476-5b0f-4cfd-84f0-70746d56b982>;
+  dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/c86a8476-5b0f-4cfd-84f0-70746d56b982> .
+
+<https://dados.gov.pt/datasets/receitas-municipais-2018-1> a dcat:Dataset;
+  dct:title "Receitas Municipais 2018"@pt;
+  dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-receitas-municipais-2018-csv>;
+  dcat:landingPage <https://dados.gov.pt/datasets/receitas-municipais-2018-1> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-receitas-municipais-2018-csv> a dcat:Distribution;
+  dct:title "aiirmano-anual-2018.csv"@pt;
+  dct:format <http://publications.europa.eu/resource/authority/file-type/CSV>;
+  dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv>;
+  dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/0a08e931-f7d1-4923-b115-0c741b4078bd>;
+  dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/0a08e931-f7d1-4923-b115-0c741b4078bd> .
+
+<https://dados.gov.pt/datasets/receitas-municipais-2019> a dcat:Dataset;
+  dct:title "Receitas Municipais 2019"@pt;
+  dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-receitas-municipais-2019-csv>;
+  dcat:landingPage <https://dados.gov.pt/datasets/receitas-municipais-2019> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-receitas-municipais-2019-csv> a dcat:Distribution;
+  dct:title "aiirmano-anual-2019.csv"@pt;
+  dct:format <http://publications.europa.eu/resource/authority/file-type/CSV>;
+  dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv>;
+  dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/13a1d379-448d-46cd-980f-5230ad78cf82>;
+  dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/13a1d379-448d-46cd-980f-5230ad78cf82> .
+
+<https://dados.gov.pt/datasets/recursos-humanos-2017> a dcat:Dataset;
+  dct:title "Recursos Humanos dos Municípios 2017"@pt;
+  dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-recursos-humanos-2017-xlsx>;
+  dcat:landingPage <https://dados.gov.pt/datasets/recursos-humanos-2017> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-recursos-humanos-2017-xlsx> a dcat:Distribution;
+  dct:title "AIVRH2017.xlsx"@pt;
+  dct:format <http://publications.europa.eu/resource/authority/file-type/XLSX>;
+  dcat:mediaType <http://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet>;
+  dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/43e9f0c8-c00a-4708-afdc-fbc094e45c28>;
+  dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/43e9f0c8-c00a-4708-afdc-fbc094e45c28> .
+
+<https://dados.gov.pt/datasets/recursos-humanos-2018-1> a dcat:Dataset;
+  dct:title "Recursos Humanos dos Municípios 2018"@pt;
+  dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-recursos-humanos-2018-xlsx>;
+  dcat:landingPage <https://dados.gov.pt/datasets/recursos-humanos-2018-1> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-recursos-humanos-2018-xlsx> a dcat:Distribution;
+  dct:title "Recursos Humanos"@pt;
+  dct:format <http://publications.europa.eu/resource/authority/file-type/XLSX>;
+  dcat:mediaType <http://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet>;
+  dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/6097cef5-ad43-41e2-9c46-3e54165dc0ff>;
+  dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/6097cef5-ad43-41e2-9c46-3e54165dc0ff> .
+
+<https://dados.gov.pt/datasets/recursos-humanos-2019> a dcat:Dataset;
+  dct:title "Recursos Humanos dos Municípios 2019"@pt;
+  dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/dgal-recursos-humanos-2019-xlsx>;
+  dcat:landingPage <https://dados.gov.pt/datasets/recursos-humanos-2019> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/dgal-recursos-humanos-2019-xlsx> a dcat:Distribution;
+  dct:title "Recursos Humanos 2019"@pt;
+  dct:format <http://publications.europa.eu/resource/authority/file-type/XLSX>;
+  dcat:mediaType <http://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet>;
+  dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/c7b98edd-21fd-4218-87da-ec195674d2f2>;
+  dcat:downloadURL <https://dados.gov.pt/api/1/datasets/r/c7b98edd-21fd-4218-87da-ec195674d2f2> .

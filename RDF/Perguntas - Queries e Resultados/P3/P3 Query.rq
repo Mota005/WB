@@ -1,94 +1,48 @@
-# P3: maiores alteracoes na divida total e no prazo medio de pagamento (2017–2019)
-# Indicadores: qgp:total_divida (euros) e qgp:pmp (dias)
-# Periodo: A (anual) nos 3 anos — nao confundir com os registos T4.
-# Retorna 10 municipios com maiores alteracoes em valor absoluto por indicador (20 linhas).
-# Inclui aumentos e diminuicoes; usa o codigo INE para distinguir municipios homonimos.
-# Para valores de 2017 iguais a zero, a variacao percentual fica vazia.
+PREFIX ws:    <https://w3id.org/ws-megsi-g7/>
+PREFIX dcat:  <http://www.w3.org/ns/dcat#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX foaf:  <http://xmlns.com/foaf/0.1/>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
 
-PREFIX ws:   <https://w3id.org/ws-megsi-g7/>
-PREFIX qgp:  <https://w3id.org/ws-megsi-g7/indicador/qualidade-gestao-publica/>
-PREFIX dct:  <http://purl.org/dc/terms/>
-PREFIX owl:  <http://www.w3.org/2002/07/owl#>
-PREFIX wdt:  <http://www.wikidata.org/prop/direct/>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+CONSTRUCT {
+  ws:catalogo dcat:dataset ?dataset .
 
-SELECT ?indicador ?codigoINE ?municipio
-       ?valor2017 ?valor2018 ?valor2019
-       ?variacaoAbsoluta ?variacaoPercentual ?sentido
-WHERE {
-  {
-    SELECT ?indicador ?municipioURI
-           ?valor2017 ?valor2018 ?valor2019
-           ?variacaoAbsoluta ?variacaoPercentual ?sentido
-    WHERE {
-      ?r2017 dct:isPartOf <https://dados.gov.pt/datasets/qualidade-gestao-publica-2017-1> ;
-             ws:municipio ?municipioURI ;
-             ws:ano "2017"^^xsd:gYear ;
-             ws:periodo "A" ;
-             qgp:total_divida ?valor2017 .
+  ?dataset a dcat:Dataset ;
+           dct:title ?titulo ;
+           dct:publisher ?publicador ;
+           dcat:contactPoint ?contacto .
 
-      ?r2018 dct:isPartOf <https://dados.gov.pt/datasets/qualidade-gestao-publica-2018-1> ;
-             ws:municipio ?municipioURI ;
-             ws:ano "2018"^^xsd:gYear ;
-             ws:periodo "A" ;
-             qgp:total_divida ?valor2018 .
+  ?publicador a ?tipoPublicador ;
+              foaf:name ?nomePublicador ;
+              foaf:homepage ?paginaPublicador ;
+              dct:type ?categoriaPublicador .
 
-      ?r2019 dct:isPartOf <https://dados.gov.pt/datasets/qualidade-gestao-publica-2019> ;
-             ws:municipio ?municipioURI ;
-             ws:ano "2019"^^xsd:gYear ;
-             ws:periodo "A" ;
-             qgp:total_divida ?valor2019 .
-
-      BIND("Dívida total (€)" AS ?indicador)
-      BIND(?valor2019 - ?valor2017 AS ?variacaoAbsoluta)
-      BIND(ROUND(10000 * (?valor2019 - ?valor2017) / ?valor2017) / 100
-           AS ?variacaoPercentual)
-      BIND(IF(?variacaoAbsoluta > 0, "Aumento",
-              IF(?variacaoAbsoluta < 0, "Diminuição", "Sem alteração")) AS ?sentido)
-    }
-    ORDER BY DESC(ABS(?variacaoAbsoluta)) ?municipioURI
-    LIMIT 10
-  }
-  UNION
-  {
-    SELECT ?indicador ?municipioURI
-           ?valor2017 ?valor2018 ?valor2019
-           ?variacaoAbsoluta ?variacaoPercentual ?sentido
-    WHERE {
-      ?r2017 dct:isPartOf <https://dados.gov.pt/datasets/qualidade-gestao-publica-2017-1> ;
-             ws:municipio ?municipioURI ;
-             ws:ano "2017"^^xsd:gYear ;
-             ws:periodo "A" ;
-             qgp:pmp ?valor2017 .
-
-      ?r2018 dct:isPartOf <https://dados.gov.pt/datasets/qualidade-gestao-publica-2018-1> ;
-             ws:municipio ?municipioURI ;
-             ws:ano "2018"^^xsd:gYear ;
-             ws:periodo "A" ;
-             qgp:pmp ?valor2018 .
-
-      ?r2019 dct:isPartOf <https://dados.gov.pt/datasets/qualidade-gestao-publica-2019> ;
-             ws:municipio ?municipioURI ;
-             ws:ano "2019"^^xsd:gYear ;
-             ws:periodo "A" ;
-             qgp:pmp ?valor2019 .
-
-      BIND("Prazo médio de pagamento (dias)" AS ?indicador)
-      BIND(?valor2019 - ?valor2017 AS ?variacaoAbsoluta)
-      BIND(ROUND(10000 * (?valor2019 - ?valor2017) / ?valor2017) / 100
-           AS ?variacaoPercentual)
-      BIND(IF(?variacaoAbsoluta > 0, "Aumento",
-              IF(?variacaoAbsoluta < 0, "Diminuição", "Sem alteração")) AS ?sentido)
-    }
-    ORDER BY DESC(ABS(?variacaoAbsoluta)) ?municipioURI
-    LIMIT 10
-  }
-
-  # Nome do municipio e codigo INE a partir dos dados de enriquecimento Wikidata.
-  ?municipioURI owl:sameAs ?entidadeWikidata .
-  ?entidadeWikidata wdt:P6324 ?codigoINE ;
-                   rdfs:label ?municipio .
-  FILTER(LANG(?municipio) = "pt")
+  ?contacto a ?tipoContacto ;
+           vcard:fn ?nomeContacto ;
+           vcard:hasEmail ?email ;
+           vcard:hasURL ?paginaContacto .
 }
-ORDER BY ?indicador DESC(ABS(?variacaoAbsoluta)) ?codigoINE
+WHERE {
+  ws:catalogo a dcat:Catalog ;
+              dcat:dataset ?dataset .
+
+  ?dataset a dcat:Dataset ;
+           dct:publisher ?publicador .
+
+  OPTIONAL {
+    ?dataset dct:title ?titulo .
+    FILTER(LANGMATCHES(LANG(?titulo), "pt"))
+  }
+  OPTIONAL { ?publicador a ?tipoPublicador . }
+  OPTIONAL { ?publicador foaf:name ?nomePublicador . }
+  OPTIONAL { ?publicador foaf:homepage ?paginaPublicador . }
+  OPTIONAL { ?publicador dct:type ?categoriaPublicador . }
+
+  OPTIONAL {
+    ?dataset dcat:contactPoint ?contacto .
+    OPTIONAL { ?contacto a ?tipoContacto . }
+    OPTIONAL { ?contacto vcard:fn ?nomeContacto . }
+    OPTIONAL { ?contacto vcard:hasEmail ?email . }
+    OPTIONAL { ?contacto vcard:hasURL ?paginaContacto . }
+  }
+}

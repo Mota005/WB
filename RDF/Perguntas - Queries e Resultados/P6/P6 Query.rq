@@ -1,71 +1,40 @@
-# P6 - Que diferenças se verificaram no grau de independência financeira 
-# entre municípios com diferentes dimensões populacionais, de 2017 a 2019?
-# Metodologia: grupos fixos pela população de 2017, para comparar os mesmos
-# municípios nos três anos. Limites analíticos, não classificação oficial:
-#   Pequenos: <20 000 habitantes
-#   Médios:   20 000 a 99 999 habitantes
-#   Grandes:  >=100 000 habitantes
-# O grau é apresentado em percentagem; a variação é em pontos percentuais.
-# Resultado esperado: 3 linhas, 6 colunas; 189, 95 e 24 municípios.
-
 PREFIX ws:   <https://w3id.org/ws-megsi-g7/>
-PREFIX qgp:  <https://w3id.org/ws-megsi-g7/indicador/qualidade-gestao-publica/>
-PREFIX demo: <https://w3id.org/ws-megsi-g7/indicador/demografia/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
 PREFIX dct:  <http://purl.org/dc/terms/>
-PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
 
-SELECT ?dimensao ?municipios
-       (ROUND(?mediaBruta2017 * 100) / 100 AS ?media2017)
-       (ROUND(?mediaBruta2018 * 100) / 100 AS ?media2018)
-       (ROUND(?mediaBruta2019 * 100) / 100 AS ?media2019)
-       (ROUND((?mediaBruta2019 - ?mediaBruta2017) * 100) / 100
-         AS ?variacaoPontosPercentuais2017a2019)
-WHERE {
-  {
-    SELECT ?dimensao ?ordem
-           (COUNT(DISTINCT ?municipioURI) AS ?municipios)
-           (AVG(?independencia2017) AS ?mediaBruta2017)
-           (AVG(?independencia2018) AS ?mediaBruta2018)
-           (AVG(?independencia2019) AS ?mediaBruta2019)
-    WHERE {
-      # População de 2017: define grupos fixos ao longo dos três anos.
-      ?regPop a ws:RegistoDemografico ;
-              ws:municipio ?municipioURI ;
-              ws:ano "2017"^^xsd:gYear ;
-              demo:populacao_residente ?populacao2017 .
-      FILTER(?populacao2017 > 0)
+CONSTRUCT {
+  ws:catalogo a dcat:Catalog ;
+              dcat:dataset ?dataset .
 
-      # Indicador anual (A) em cada um dos três datasets da DGAL.
-      ?reg2017 dct:isPartOf
-            <https://dados.gov.pt/datasets/qualidade-gestao-publica-2017-1> ;
-               ws:municipio ?municipioURI ;
-               ws:ano "2017"^^xsd:gYear ;
-               ws:periodo "A" ;
-               qgp:grau_independencia_financeira ?independencia2017 .
+  ?dataset a dcat:Dataset ;
+           dct:title ?tituloDataset ;
+           dcat:distribution ?distribuicao ;
+           dcat:landingPage ?paginaDataset .
 
-      ?reg2018 dct:isPartOf
-            <https://dados.gov.pt/datasets/qualidade-gestao-publica-2018-1> ;
-               ws:municipio ?municipioURI ;
-               ws:ano "2018"^^xsd:gYear ;
-               ws:periodo "A" ;
-               qgp:grau_independencia_financeira ?independencia2018 .
-
-      ?reg2019 dct:isPartOf
-            <https://dados.gov.pt/datasets/qualidade-gestao-publica-2019> ;
-               ws:municipio ?municipioURI ;
-               ws:ano "2019"^^xsd:gYear ;
-               ws:periodo "A" ;
-               qgp:grau_independencia_financeira ?independencia2019 .
-
-      BIND(IF(?populacao2017 < 20000,
-              "Pequenos (<20 mil hab.)",
-              IF(?populacao2017 < 100000,
-                 "Medios (20 mil a <100 mil hab.)",
-                 "Grandes (>=100 mil hab.)")) AS ?dimensao)
-      BIND(IF(?populacao2017 < 20000, 1,
-              IF(?populacao2017 < 100000, 2, 3)) AS ?ordem)
-    }
-    GROUP BY ?dimensao ?ordem
-  }
+  ?distribuicao a dcat:Distribution ;
+                dct:title ?tituloDistribuicao ;
+                dct:format ?formato ;
+                dcat:mediaType ?mediaType ;
+                dcat:accessURL ?urlConsulta ;
+                dcat:downloadURL ?urlDescarregamento .
 }
-ORDER BY ?ordem
+WHERE {
+  ws:catalogo a dcat:Catalog ;
+              dcat:dataset ?dataset .
+
+  ?dataset a dcat:Dataset ;
+           dcat:distribution ?distribuicao .
+
+  ?distribuicao a dcat:Distribution .
+
+  OPTIONAL {
+    ?dataset dct:title ?tituloDataset .
+    FILTER(LANGMATCHES(LANG(?tituloDataset), "pt"))
+  }
+  OPTIONAL { ?dataset dcat:landingPage ?paginaDataset . }
+  OPTIONAL { ?distribuicao dct:title ?tituloDistribuicao . }
+  OPTIONAL { ?distribuicao dct:format ?formato . }
+  OPTIONAL { ?distribuicao dcat:mediaType ?mediaType . }
+  OPTIONAL { ?distribuicao dcat:accessURL ?urlConsulta . }
+  OPTIONAL { ?distribuicao dcat:downloadURL ?urlDescarregamento . }
+}

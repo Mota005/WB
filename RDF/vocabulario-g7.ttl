@@ -1,0 +1,292 @@
+# Vocabulário local do Grupo 7 — DGAL (2017–2019)
+# Termos extraídos do converter_dados.py e dos ficheiros RDF de enriquecimento.
+# Este ficheiro documenta o modelo EXISTENTE; não altera os dados nem o catálogo DCAT-AP.
+# Os URIs w3id.org são os utilizados pelo projeto; a sua resolubilidade depende de registo/configuração externa.
+
+@prefix ws: <https://w3id.org/ws-megsi-g7/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# 1. Identificação do vocabulário
+ws:vocabulario a owl:Ontology ;
+    dct:title "Vocabulário local do Grupo 7 para os dados municipais da DGAL"@pt ;
+    dct:description "Classes e propriedades específicas usadas na conversão RDF dos dados municipais da DGAL e no enriquecimento demográfico do INE."@pt .
+
+# 2. Classes locais já utilizadas nos dados RDF
+ws:RegistoMunicipal a rdfs:Class ;
+    rdfs:label "Registo municipal"@pt ;
+    rdfs:comment "Registo individual de um ficheiro de dados municipais da DGAL, identificado por município, ano e período."@pt .
+
+ws:RegistoDemografico a rdfs:Class ;
+    rdfs:label "Registo demográfico"@pt ;
+    rdfs:comment "Registo individual de um indicador demográfico obtido do INE, associado a um município e a um ano."@pt .
+
+# 3. Propriedades locais comuns e próprias dos registos municipais
+ws:municipio a rdf:Property ;
+    rdfs:label "Município a que o registo diz respeito"@pt ;
+    rdfs:comment "Relaciona um registo com o recurso RDF do município correspondente."@pt .
+
+ws:ano a rdf:Property ;
+    rdfs:label "Ano a que o registo diz respeito"@pt ;
+    rdfs:range xsd:gYear .
+
+ws:periodo a rdf:Property ;
+    rdfs:label "Período indicado na fonte (A, T1, T2, T3 ou T4)"@pt .
+
+ws:chaveFonte a rdf:Property ;
+    rdfs:label "Identificador ldk existente no ficheiro original"@pt .
+
+# 4. Propriedades de indicadores DGAL derivadas dos cabeçalhos reais dos CSV/XLSX
+# rdf:Property e rdfs:range são os mesmos tipos usados pelo converter_dados.py.
+
+# receitas-municipais — 11 indicadores
+<https://w3id.org/ws-megsi-g7/indicador/receitas-municipais/derrama_irc> a rdf:Property ;
+    rdfs:label "DERRAMA_IRC"@pt ;
+    dct:identifier "DERRAMA_IRC" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/receitas-municipais/financiamento_uniao_europeia> a rdf:Property ;
+    rdfs:label "FINANCIAMENTO_UNIAO_EUROPEIA"@pt ;
+    dct:identifier "FINANCIAMENTO_UNIAO_EUROPEIA" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/receitas-municipais/imi> a rdf:Property ;
+    rdfs:label "IMI"@pt ;
+    dct:identifier "IMI" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/receitas-municipais/impostos_municipais> a rdf:Property ;
+    rdfs:label "IMPOSTOS_MUNICIPAIS"@pt ;
+    dct:identifier "IMPOSTOS_MUNICIPAIS" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/receitas-municipais/imt> a rdf:Property ;
+    rdfs:label "IMT"@pt ;
+    dct:identifier "IMT" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/receitas-municipais/iuc> a rdf:Property ;
+    rdfs:label "IUC"@pt ;
+    dct:identifier "IUC" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/receitas-municipais/outras_receitas> a rdf:Property ;
+    rdfs:label "OUTRAS_RECEITAS"@pt ;
+    dct:identifier "OUTRAS_RECEITAS" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/receitas-municipais/receitas_totais> a rdf:Property ;
+    rdfs:label "RECEITAS_TOTAIS"@pt ;
+    dct:identifier "RECEITAS_TOTAIS" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/receitas-municipais/taxas_multas_outros_impostos> a rdf:Property ;
+    rdfs:label "TAXAS_MULTAS_OUTROS_IMPOSTOS"@pt ;
+    dct:identifier "TAXAS_MULTAS_OUTROS_IMPOSTOS" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/receitas-municipais/transferencias_orcamento_estado> a rdf:Property ;
+    rdfs:label "TRANSFERENCIAS_ORCAMENTO_ESTADO"@pt ;
+    dct:identifier "TRANSFERENCIAS_ORCAMENTO_ESTADO" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/receitas-municipais/venda_bens_servicos> a rdf:Property ;
+    rdfs:label "VENDA_BENS_SERVICOS"@pt ;
+    dct:identifier "VENDA_BENS_SERVICOS" ;
+    rdfs:range xsd:decimal .
+
+
+# despesas-municipais — 13 indicadores
+<https://w3id.org/ws-megsi-g7/indicador/despesas-municipais/acessibilidades> a rdf:Property ;
+    rdfs:label "ACESSIBILIDADES"@pt ;
+    dct:identifier "ACESSIBILIDADES" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/despesas-municipais/despesa_aquisicao_bens> a rdf:Property ;
+    rdfs:label "DESPESA_AQUISICAO_BENS"@pt ;
+    dct:identifier "DESPESA_AQUISICAO_BENS" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/despesas-municipais/despesa_com_pessoal> a rdf:Property ;
+    rdfs:label "DESPESA_COM_PESSOAL"@pt ;
+    dct:identifier "DESPESA_COM_PESSOAL" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/despesas-municipais/despesa_corrente> a rdf:Property ;
+    rdfs:label "DESPESA_CORRENTE"@pt ;
+    dct:identifier "DESPESA_CORRENTE" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/despesas-municipais/despesa_total> a rdf:Property ;
+    rdfs:label "DESPESA_TOTAL"@pt ;
+    dct:identifier "DESPESA_TOTAL" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/despesas-municipais/edificios> a rdf:Property ;
+    rdfs:label "EDIFICIOS"@pt ;
+    dct:identifier "EDIFICIOS" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/despesas-municipais/infraestruturas_basicas> a rdf:Property ;
+    rdfs:label "INFRAESTRUTURAS_BASICAS"@pt ;
+    dct:identifier "INFRAESTRUTURAS_BASICAS" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/despesas-municipais/investimentos_outros_investimentos_bens_de_capital> a rdf:Property ;
+    rdfs:label "INVESTIMENTOS_OUTROS_INVESTIMENTOS_BENS_DE_CAPITAL"@pt ;
+    dct:identifier "INVESTIMENTOS_OUTROS_INVESTIMENTOS_BENS_DE_CAPITAL" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/despesas-municipais/juros_encargos> a rdf:Property ;
+    rdfs:label "JUROS_ENCARGOS"@pt ;
+    dct:identifier "JUROS_ENCARGOS" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/despesas-municipais/outros_investimentos_bens_de_capital> a rdf:Property ;
+    rdfs:label "OUTROS_INVESTIMENTOS_BENS_DE_CAPITAL"@pt ;
+    dct:identifier "OUTROS_INVESTIMENTOS_BENS_DE_CAPITAL" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/despesas-municipais/terrenos_habitacoes> a rdf:Property ;
+    rdfs:label "TERRENOS_HABITACOES"@pt ;
+    dct:identifier "TERRENOS_HABITACOES" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/despesas-municipais/transferencias_correntes> a rdf:Property ;
+    rdfs:label "TRANSFERENCIAS_CORRENTES"@pt ;
+    dct:identifier "TRANSFERENCIAS_CORRENTES" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/despesas-municipais/transferencias_outras_despesas_capital> a rdf:Property ;
+    rdfs:label "TRANSFERENCIAS_OUTRAS_DESPESAS_CAPITAL"@pt ;
+    dct:identifier "TRANSFERENCIAS_OUTRAS_DESPESAS_CAPITAL" ;
+    rdfs:range xsd:decimal .
+
+
+# qualidade-gestao-publica — 11 indicadores
+<https://w3id.org/ws-megsi-g7/indicador/qualidade-gestao-publica/grau_endividamento> a rdf:Property ;
+    rdfs:label "GRAU_ENDIVIDAMENTO"@pt ;
+    dct:identifier "GRAU_ENDIVIDAMENTO" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/qualidade-gestao-publica/grau_execucao_despesa_orcamentada> a rdf:Property ;
+    rdfs:label "GRAU_EXECUCAO_DESPESA_ORCAMENTADA"@pt ;
+    dct:identifier "GRAU_EXECUCAO_DESPESA_ORCAMENTADA" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/qualidade-gestao-publica/grau_execucao_receita_orcamentada> a rdf:Property ;
+    rdfs:label "GRAU_EXECUCAO_RECEITA_ORCAMENTADA"@pt ;
+    dct:identifier "GRAU_EXECUCAO_RECEITA_ORCAMENTADA" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/qualidade-gestao-publica/grau_independencia_financeira> a rdf:Property ;
+    rdfs:label "GRAU_INDEPENDENCIA_FINANCEIRA"@pt ;
+    dct:identifier "GRAU_INDEPENDENCIA_FINANCEIRA" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/qualidade-gestao-publica/pagamentos_em_atraso> a rdf:Property ;
+    rdfs:label "PAGAMENTOS_EM_ATRASO"@pt ;
+    dct:identifier "PAGAMENTOS_EM_ATRASO" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/qualidade-gestao-publica/pmp> a rdf:Property ;
+    rdfs:label "PMP"@pt ;
+    dct:identifier "PMP" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/qualidade-gestao-publica/saldo_orcamental> a rdf:Property ;
+    rdfs:label "SALDO_ORCAMENTAL"@pt ;
+    dct:identifier "SALDO_ORCAMENTAL" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/qualidade-gestao-publica/total_despesa> a rdf:Property ;
+    rdfs:label "TOTAL_DESPESA"@pt ;
+    dct:identifier "TOTAL_DESPESA" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/qualidade-gestao-publica/total_divida> a rdf:Property ;
+    rdfs:label "TOTAL_DIVIDA"@pt ;
+    dct:identifier "TOTAL_DIVIDA" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/qualidade-gestao-publica/total_receita> a rdf:Property ;
+    rdfs:label "TOTAL_RECEITA"@pt ;
+    dct:identifier "TOTAL_RECEITA" ;
+    rdfs:range xsd:decimal .
+
+<https://w3id.org/ws-megsi-g7/indicador/qualidade-gestao-publica/total_receita_efetiva> a rdf:Property ;
+    rdfs:label "TOTAL_RECEITA_EFETIVA"@pt ;
+    dct:identifier "TOTAL_RECEITA_EFETIVA" ;
+    rdfs:range xsd:decimal .
+
+
+# recursos-humanos — 11 indicadores
+<https://w3id.org/ws-megsi-g7/indicador/recursos-humanos/cargosmandatospoliticos> a rdf:Property ;
+    rdfs:label "cargosmandatospoliticos"@pt ;
+    dct:identifier "cargosmandatospoliticos" ;
+    rdfs:range xsd:integer .
+
+<https://w3id.org/ws-megsi-g7/indicador/recursos-humanos/representanteseleitos> a rdf:Property ;
+    rdfs:label "representanteseleitos"@pt ;
+    dct:identifier "representanteseleitos" ;
+    rdfs:range xsd:integer .
+
+<https://w3id.org/ws-megsi-g7/indicador/recursos-humanos/totalcomissaodeservico> a rdf:Property ;
+    rdfs:label "totalcomissaodeservico"@pt ;
+    dct:identifier "totalcomissaodeservico" ;
+    rdfs:range xsd:integer .
+
+<https://w3id.org/ws-megsi-g7/indicador/recursos-humanos/totalcomvinculopermanente> a rdf:Property ;
+    rdfs:label "totalcomvinculopermanente"@pt ;
+    dct:identifier "totalcomvinculopermanente" ;
+    rdfs:range xsd:integer .
+
+<https://w3id.org/ws-megsi-g7/indicador/recursos-humanos/totaldirigentes> a rdf:Property ;
+    rdfs:label "totaldirigentes"@pt ;
+    dct:identifier "totaldirigentes" ;
+    rdfs:range xsd:integer .
+
+<https://w3id.org/ws-megsi-g7/indicador/recursos-humanos/totalfuncionariosnaosuperiores> a rdf:Property ;
+    rdfs:label "totalfuncionariosnaosuperiores"@pt ;
+    dct:identifier "totalfuncionariosnaosuperiores" ;
+    rdfs:range xsd:integer .
+
+<https://w3id.org/ws-megsi-g7/indicador/recursos-humanos/totalportipologia> a rdf:Property ;
+    rdfs:label "totalportipologia"@pt ;
+    dct:identifier "totalportipologia" ;
+    rdfs:range xsd:integer .
+
+<https://w3id.org/ws-megsi-g7/indicador/recursos-humanos/totalporvinculo> a rdf:Property ;
+    rdfs:label "totalporvinculo"@pt ;
+    dct:identifier "totalporvinculo" ;
+    rdfs:range xsd:integer .
+
+<https://w3id.org/ws-megsi-g7/indicador/recursos-humanos/totalrh> a rdf:Property ;
+    rdfs:label "totalrh"@pt ;
+    dct:identifier "totalrh" ;
+    rdfs:range xsd:integer .
+
+<https://w3id.org/ws-megsi-g7/indicador/recursos-humanos/totalsemvinculopermanente> a rdf:Property ;
+    rdfs:label "totalsemvinculopermanente"@pt ;
+    dct:identifier "totalsemvinculopermanente" ;
+    rdfs:range xsd:integer .
+
+<https://w3id.org/ws-megsi-g7/indicador/recursos-humanos/totaltecnicossuperiores> a rdf:Property ;
+    rdfs:label "totaltecnicossuperiores"@pt ;
+    dct:identifier "totaltecnicossuperiores" ;
+    rdfs:range xsd:integer .
+
+# 5. Propriedades de enriquecimento demográfico do INE
+# As fontes e tipos de dados foram copiados das declarações nos dois ficheiros TTL.
+<https://w3id.org/ws-megsi-g7/indicador/demografia/densidade_populacional> a rdf:Property ;
+    rdfs:label "Densidade populacional (hab./km²)"@pt ;
+    dct:source <https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008337&lang=PT> ;
+    rdfs:range <http://www.w3.org/2001/XMLSchema#decimal> .
+
+<https://w3id.org/ws-megsi-g7/indicador/demografia/populacao_residente> a rdf:Property ;
+    rdfs:label "População residente"@pt ;
+    dct:source <https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008273&lang=PT> ;
+    rdfs:range <http://www.w3.org/2001/XMLSchema#integer> .

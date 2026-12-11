@@ -1,0 +1,183 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix spdx: <http://spdx.org/rdf/terms#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ws: <https://w3id.org/ws-megsi-g7/> .
+
+ws:catalogo-enriquecimento a dcat:Catalog ;
+    dct:title "Catálogo de enriquecimento — seleção Grupo 7"@pt ;
+    dct:description "Dados externos usados para enriquecer os conjuntos de dados da DGAL: população e densidade do INE e municípios da Wikidata."@pt ;
+    dct:publisher <https://w3id.org/ws-megsi-g7/agente/grupo-7> ;
+    dct:language <http://publications.europa.eu/resource/authority/language/POR> ;
+    dcat:themeTaxonomy <http://publications.europa.eu/resource/authority/data-theme> ;
+    dcat:dataset <https://w3id.org/ws-megsi-g7/dataset/ine-populacao-residente>,
+        <https://w3id.org/ws-megsi-g7/dataset/ine-densidade-populacional>,
+        <https://w3id.org/ws-megsi-g7/dataset/wikidata-municipios> .
+
+<https://w3id.org/ws-megsi-g7/agente/grupo-7> a foaf:Agent ; foaf:name "Grupo 7"@pt .
+<https://w3id.org/ws-megsi-g7/intervalo/2017-2019> a dct:PeriodOfTime ;
+    dcat:startDate "2017-01-01"^^xsd:date ; dcat:endDate "2019-12-31"^^xsd:date .
+<http://publications.europa.eu/resource/authority/data-theme> a skos:ConceptScheme ;
+    dct:title "Temas de dados da UE"@pt .
+<http://publications.europa.eu/resource/authority/data-theme/SOCI> a skos:Concept ;
+    skos:inScheme <http://publications.europa.eu/resource/authority/data-theme> ;
+    skos:notation "SOCI" ; skos:prefLabel "População e Sociedade"@pt .
+<http://publications.europa.eu/resource/authority/data-theme/GOVE> a skos:Concept ;
+    skos:inScheme <http://publications.europa.eu/resource/authority/data-theme> ;
+    skos:notation "GOVE" ; skos:prefLabel "Governo e Setor Público"@pt .
+
+<https://w3id.org/ws-megsi-g7/agente/ine> a foaf:Agent ; foaf:name "Instituto Nacional de Estatística"@pt ;
+    foaf:homepage <https://www.ine.pt/> .
+<https://w3id.org/ws-megsi-g7/agente/wikidata> a foaf:Agent ; foaf:name "Wikidata (Wikimedia Foundation)"@pt ;
+    foaf:homepage <https://www.wikidata.org/> .
+<https://w3id.org/ws-megsi-g7/contacto/ine> a vcard:Kind ; vcard:fn "Serviço de Apoio a Utilizadores do INE"@pt ;
+    vcard:hasEmail <mailto:info@ine.pt> ; vcard:hasURL <https://www.ine.pt/> .
+<https://w3id.org/ws-megsi-g7/contacto/wikidata> a vcard:Kind ; vcard:fn "Contacto Wikidata"@pt ;
+    vcard:hasURL <https://www.wikidata.org/wiki/Wikidata:Contact_us> .
+
+<https://w3id.org/ws-megsi-g7/dataset/serie-demografia> a dcat:DatasetSeries ;
+    dct:title "População e densidade dos municípios (INE)"@pt ;
+    dct:description "Indicadores demográficos do INE por município, 2017–2019."@pt ;
+    dct:publisher <https://w3id.org/ws-megsi-g7/agente/grupo-7> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2017-2019> .
+<https://w3id.org/ws-megsi-g7/dataset/serie-wikidata-municipios> a dcat:DatasetSeries ;
+    dct:title "Municípios na Wikidata"@pt ;
+    dct:description "Dados dos municípios portugueses na Wikidata e ligações aos municípios do Grupo 7."@pt ;
+    dct:publisher <https://w3id.org/ws-megsi-g7/agente/grupo-7> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2026-12-07> .
+<https://w3id.org/ws-megsi-g7/intervalo/2026-12-07> a dct:PeriodOfTime ;
+    dcat:startDate "2026-12-07"^^xsd:date ; dcat:endDate "2026-12-07"^^xsd:date .
+
+<https://w3id.org/ws-megsi-g7/dataset/ine-populacao-residente> a dcat:Dataset ;
+    dct:title "População residente por município 2017–2019"@pt ;
+    dct:description "População residente em cada município, em 2017, 2018 e 2019, obtida do INE (indicador 0008273)."@pt ;
+    dct:publisher <https://w3id.org/ws-megsi-g7/agente/ine> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2017-2019> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcat:inSeries <https://w3id.org/ws-megsi-g7/dataset/serie-demografia> ;
+    dcat:contactPoint <https://w3id.org/ws-megsi-g7/contacto/ine> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    dcat:keyword "população"@pt, "demografia"@pt, "INE"@pt ;
+    dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/ine-populacao-residente-csv>, <https://w3id.org/ws-megsi-g7/distribuicao/ine-populacao-residente-rdf> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/ine-populacao-residente-csv> a dcat:Distribution ;
+    dct:title "PopulacaoResidente-2017-2019.csv"@pt ;
+    dct:description "CSV extraído da API do INE (indicador 0008273), sexo e idade em total."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv> ;
+    dcat:accessURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/csv/PopulacaoResidente-2017-2019.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/csv/PopulacaoResidente-2017-2019.csv> ;
+    dcat:byteSize "29931"^^xsd:nonNegativeInteger ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/ine-populacao-residente-csv-sha256> .
+<https://w3id.org/ws-megsi-g7/checksum/ine-populacao-residente-csv-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "743cd9b03ef4314cb018ae2f06940642d367866c7e3ed8d13976aefb3638a698"^^xsd:hexBinary .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/ine-populacao-residente-rdf> a dcat:Distribution ;
+    dct:title "populacao-residente-2017-2019.ttl"@pt ;
+    dct:description "Conversão do CSV para RDF/Turtle pelo Grupo 7."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/text/turtle> ;
+    dcat:accessURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/rdf/populacao-residente-2017-2019.ttl> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/rdf/populacao-residente-2017-2019.ttl> ;
+    dcat:byteSize "259104"^^xsd:nonNegativeInteger ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/ine-populacao-residente-rdf-sha256> .
+<https://w3id.org/ws-megsi-g7/checksum/ine-populacao-residente-rdf-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "b0154a1c06309849b2808d7cf5351be820d570e617b9053b09ebf210e401aeae"^^xsd:hexBinary .
+
+<https://w3id.org/ws-megsi-g7/dataset/ine-densidade-populacional> a dcat:Dataset ;
+    dct:title "Densidade populacional por município 2017–2019"@pt ;
+    dct:description "Densidade populacional (hab./km²) em cada município, em 2017, 2018 e 2019, obtida do INE (indicador 0008337)."@pt ;
+    dct:publisher <https://w3id.org/ws-megsi-g7/agente/ine> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2017-2019> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcat:inSeries <https://w3id.org/ws-megsi-g7/dataset/serie-demografia> ;
+    dcat:contactPoint <https://w3id.org/ws-megsi-g7/contacto/ine> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    dcat:keyword "densidade"@pt, "demografia"@pt, "INE"@pt ;
+    dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/ine-densidade-populacional-csv>, <https://w3id.org/ws-megsi-g7/distribuicao/ine-densidade-populacional-rdf> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/ine-densidade-populacional-csv> a dcat:Distribution ;
+    dct:title "DensidadePopulacional-2017-2019.csv"@pt ;
+    dct:description "CSV extraído da API do INE (indicador 0008337)."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv> ;
+    dcat:accessURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/csv/DensidadePopulacional-2017-2019.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/csv/DensidadePopulacional-2017-2019.csv> ;
+    dcat:byteSize "25776"^^xsd:nonNegativeInteger ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/ine-densidade-populacional-csv-sha256> .
+<https://w3id.org/ws-megsi-g7/checksum/ine-densidade-populacional-csv-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "d5497cf537a91e19668915122d6d482825018cee491aace75b5b075717da05e6"^^xsd:hexBinary .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/ine-densidade-populacional-rdf> a dcat:Distribution ;
+    dct:title "densidade-populacional-2017-2019.ttl"@pt ;
+    dct:description "Conversão do CSV para RDF/Turtle pelo Grupo 7."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/text/turtle> ;
+    dcat:accessURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/rdf/densidade-populacional-2017-2019.ttl> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/rdf/densidade-populacional-2017-2019.ttl> ;
+    dcat:byteSize "261441"^^xsd:nonNegativeInteger ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/ine-densidade-populacional-rdf-sha256> .
+<https://w3id.org/ws-megsi-g7/checksum/ine-densidade-populacional-rdf-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "88bdf77cd18f6db5522cac532292e69b504ceee18d9d723e8c9e8920025cab1b"^^xsd:hexBinary .
+
+<https://w3id.org/ws-megsi-g7/dataset/wikidata-municipios> a dcat:Dataset ;
+    dct:title "Municípios portugueses na Wikidata"@pt ;
+    dct:description "Municípios portugueses com código do INE (P6324), coordenadas e distrito ou região, em RDF obtido diretamente da Wikidata em 2026-12-07, e ligação aos municípios do Grupo 7 por owl:sameAs."@pt ;
+    dct:publisher <https://w3id.org/ws-megsi-g7/agente/wikidata> ;
+    dct:temporal <https://w3id.org/ws-megsi-g7/intervalo/2026-12-07> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/PRT> ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcat:inSeries <https://w3id.org/ws-megsi-g7/dataset/serie-wikidata-municipios> ;
+    dcat:contactPoint <https://w3id.org/ws-megsi-g7/contacto/wikidata> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
+    dcat:keyword "municípios"@pt, "Wikidata"@pt, "ligações"@pt ;
+    dcat:distribution <https://w3id.org/ws-megsi-g7/distribuicao/wikidata-municipios-rdf>, <https://w3id.org/ws-megsi-g7/distribuicao/wikidata-municipios-ligacoes> .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/wikidata-municipios-rdf> a dcat:Distribution ;
+    dct:title "wikidata-municipios.ttl"@pt ;
+    dct:description "RDF obtido por CONSTRUCT ao serviço SPARQL da Wikidata, sem conversão."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC0> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/text/turtle> ;
+    dcat:accessURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/rdf/wikidata-municipios.ttl> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/rdf/wikidata-municipios.ttl> ;
+    dcat:byteSize "84136"^^xsd:nonNegativeInteger ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/wikidata-municipios-rdf-sha256> .
+<https://w3id.org/ws-megsi-g7/checksum/wikidata-municipios-rdf-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "be25e0151f98e0404a9924c5b74d66ac30b051d23ab2ca1c5acdc4230965c0f9"^^xsd:hexBinary .
+
+<https://w3id.org/ws-megsi-g7/distribuicao/wikidata-municipios-ligacoes> a dcat:Distribution ;
+    dct:title "ligacoes-wikidata.ttl"@pt ;
+    dct:description "Ligações owl:sameAs entre os municípios do Grupo 7 e a Wikidata, criadas pelo Grupo 7."@pt ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
+    dct:license <http://publications.europa.eu/resource/authority/licence/CC0> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/text/turtle> ;
+    dcat:accessURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/rdf/ligacoes-wikidata.ttl> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/Mota005/WB/main/RDF/enriquecimento/rdf/ligacoes-wikidata.ttl> ;
+    dcat:byteSize "21963"^^xsd:nonNegativeInteger ;
+    spdx:checksum <https://w3id.org/ws-megsi-g7/checksum/wikidata-municipios-ligacoes-sha256> .
+<https://w3id.org/ws-megsi-g7/checksum/wikidata-municipios-ligacoes-sha256> a spdx:Checksum ;
+    spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+    spdx:checksumValue "2e140353f2b8d94f4c653f6e4fb47705ad246d3cbee72c0d052354bfc8783c85"^^xsd:hexBinary .
+
+<http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> a dct:LicenseDocument .
+<http://publications.europa.eu/resource/authority/licence/CC0> a dct:LicenseDocument .
+<https://w3id.org/ws-megsi-g7/dataset/ine-populacao-residente> dct:issued "2026-12-05"^^xsd:date .
+<https://w3id.org/ws-megsi-g7/dataset/ine-densidade-populacional> dct:issued "2026-12-05"^^xsd:date .
+<https://w3id.org/ws-megsi-g7/dataset/wikidata-municipios> dct:issued "2026-12-07"^^xsd:date .
